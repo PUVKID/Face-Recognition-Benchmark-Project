@@ -1,5 +1,13 @@
 {
   "schema_version": 1,
   "repository": "PUVKID/Face-Recognition-Benchmark-Project",
-  "entries": []
+  "entries": [
+    {
+      "id": "face-stage1-revision3",
+      "date": "2026-12-04",
+      "not_before": "2026-12-04T09:00:00+09:00",
+      "payload_commit": "6bdaea35952d38f38ebbcb8b29a3b9c85cf69d1a",
+      "payload_sha256": "3692acce49f2c29eaf8c209d58c23b9facf038aafc0b2fe5d0bcc055e195c3cb"
+    }
+  ]
 }
