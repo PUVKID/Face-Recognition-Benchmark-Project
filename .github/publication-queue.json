@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "repository": "PUVKID/Face-CT-Transfer-Project",
+  "entries": [
+    {
+      "id": "face-stage1-revision3",
+      "date": "2026-12-04",
+      "not_before": "2026-12-04T09:00:00+09:00",
+      "payload_commit": "661e09cb959e60b7908d93239334d3b01dc041ec",
+      "payload_sha256": "e3633be5f67d5591717b245155b08a8a8bf518cd7db5027aeef275740344a3d4"
+    }
+  ]
+}
