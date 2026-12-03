@@ -1,0 +1,887 @@
+xt-primary))}
++  .x1gb3s7i:not(#\#):not(#\#):not(#\#){color:var(--_item-description-color,var(--color-text-secondary))}
++  .x5tbw38:not(#\#):not(#\#):not(#\#){color:var(--_item-label-color,var(--color-text-primary))}
++  .xqwr325:not(#\#):not(#\#):not(#\#){color:var(--color-accent)}
++  .xrkvqaz:not(#\#):not(#\#):not(#\#){color:var(--color-background-surface)}
++  .x1fns2mt:not(#\#):not(#\#):not(#\#){color:var(--color-icon-blue)}
++  .x157w0xa:not(#\#):not(#\#):not(#\#){color:var(--color-icon-cyan)}
++  .xqa6c3m:not(#\#):not(#\#):not(#\#){color:var(--color-icon-disabled)}
++  .xskb5cx:not(#\#):not(#\#):not(#\#){color:var(--color-icon-error)}
++  .x1eyinzz:not(#\#):not(#\#):not(#\#){color:var(--color-icon-gray)}
++  .xmxeech:not(#\#):not(#\#):not(#\#){color:var(--color-icon-green)}
++  .x1gc9m53:not(#\#):not(#\#):not(#\#){color:var(--color-icon-info)}
++  .xxu74a4:not(#\#):not(#\#):not(#\#){color:var(--color-icon-orange)}
++  .x1kxxfg5:not(#\#):not(#\#):not(#\#){color:var(--color-icon-pink)}
++  .xtbr613:not(#\#):not(#\#):not(#\#){color:var(--color-icon-primary)}
++  .xzdw94u:not(#\#):not(#\#):not(#\#){color:var(--color-icon-purple)}
++  .xeffzf7:not(#\#):not(#\#):not(#\#){color:var(--color-icon-red)}
++  .xv9yike:not(#\#):not(#\#):not(#\#){color:var(--color-icon-secondary)}
++  .x1vau044:not(#\#):not(#\#):not(#\#){color:var(--color-icon-success)}
++  .x1f3zxcb:not(#\#):not(#\#):not(#\#){color:var(--color-icon-teal)}
++  .x4z9hng:not(#\#):not(#\#):not(#\#){color:var(--color-icon-warning)}
++  .x1g6zdft:not(#\#):not(#\#):not(#\#){color:var(--color-icon-yellow)}
++  .x17wrial:not(#\#):not(#\#):not(#\#){color:var(--color-on-accent)}
++  .x9e3rv5:not(#\#):not(#\#):not(#\#){color:var(--color-on-dark)}
++  .xl8t7bd:not(#\#):not(#\#):not(#\#){color:var(--color-on-error-muted)}
++  .x1m024r3:not(#\#):not(#\#):not(#\#){color:var(--color-on-error)}
++  .x1w9aomi:not(#\#):not(#\#):not(#\#){color:var(--color-on-info-muted)}
++  .x1jxcxwi:not(#\#):not(#\#):not(#\#){color:var(--color-on-info)}
++  .xvchut:not(#\#):not(#\#):not(#\#){color:var(--color-on-success-muted)}
++  .xri61p4:not(#\#):not(#\#):not(#\#){color:var(--color-on-success)}
++  .xfy1f8t:not(#\#):not(#\#):not(#\#){color:var(--color-on-warning-muted)}
++  .xrebv38:not(#\#):not(#\#):not(#\#){color:var(--color-on-warning)}
++  .x1wxerb0:not(#\#):not(#\#):not(#\#){color:var(--color-syntax-added-marker)}
++  .x1mjzq1q:not(#\#):not(#\#):not(#\#){color:var(--color-syntax-comment)}
++  .xt5rlkq:not(#\#):not(#\#):not(#\#){color:var(--color-syntax-punctuation)}
++  .x103bwea:not(#\#):not(#\#):not(#\#){color:var(--color-syntax-removed-marker)}
++  .xdfisg:not(#\#):not(#\#):not(#\#){color:var(--color-syntax-variable)}
++  .xjse4m1:not(#\#):not(#\#):not(#\#){color:var(--color-text-accent)}
++  .x1vvqiwl:not(#\#):not(#\#):not(#\#){color:var(--color-text-blue)}
++  .x1txnczv:not(#\#):not(#\#):not(#\#){color:var(--color-text-cyan)}
++  .xnbbluu:not(#\#):not(#\#):not(#\#){color:var(--color-text-disabled)}
++  .x1wj83wy:not(#\#):not(#\#):not(#\#){color:var(--color-text-error)}
++  .xru1t7f:not(#\#):not(#\#):not(#\#){color:var(--color-text-gray)}
++  .xltfdvo:not(#\#):not(#\#):not(#\#){color:var(--color-text-green)}
++  .xm47u9q:not(#\#):not(#\#):not(#\#){color:var(--color-text-orange)}
++  .xiuofww:not(#\#):not(#\#):not(#\#){color:var(--color-text-pink)}
++  .x1tgivj0:not(#\#):not(#\#):not(#\#){color:var(--color-text-primary)}
++  .x1m9wyeb:not(#\#):not(#\#):not(#\#){color:var(--color-text-purple)}
++  .x1joocv1:not(#\#):not(#\#):not(#\#){color:var(--color-text-red)}
++  .xv1l7n4:not(#\#):not(#\#):not(#\#){color:var(--color-text-secondary)}
++  .x1caiuuo:not(#\#):not(#\#):not(#\#){color:var(--color-text-success)}
++  .x9x0lbs:not(#\#):not(#\#):not(#\#){color:var(--color-text-teal)}
++  .xdhq94a:not(#\#):not(#\#):not(#\#){color:var(--color-text-yellow)}
++  .x14rh7hd:not(#\#):not(#\#):not(#\#){color:var(--x-color)}
++  .xntwwlm:not(#\#):not(#\#):not(#\#){color-scheme:dark}
++  .x108lcm5:not(#\#):not(#\#):not(#\#){color-scheme:light dark}
++  .x19aimcq:not(#\#):not(#\#):not(#\#){color-scheme:light}
++  .x1o1pmfc:not(#\#):not(#\#):not(#\#){column-gap:0}
++  .xf5zn4v:not(#\#):not(#\#):not(#\#){column-gap:calc(var(--spacing-3) + var(--border-width) + var(--spacing-4))}
++  .x1kihgfc:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-0-5)}
++  .x1o57wo1:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-0)}
++  .x1thn6ci:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-1-5)}
++  .x1lfs0n9:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-1)}
++  .x1p37tyl:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-10)}
++  .xak3so:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-2)}
++  .xewh9hi:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-3)}
++  .xty4p9g:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-4)}
++  .x1eqhezk:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-5)}
++  .x3qlgwd:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-6)}
++  .xicv188:not(#\#):not(#\#):not(#\#){column-gap:var(--spacing-8)}
++  .xawy1a7:not(#\#):not(#\#):not(#\#){contain:layout style}
++  .x12h1iku:not(#\#):not(#\#):not(#\#){container-type:inline-size}
++  .xpqogu8:not(#\#):not(#\#):not(#\#){container-type:size}
++  .xb5mbof:not(#\#):not(#\#):not(#\#){content-visibility:auto}
++  .xdps06:not(#\#):not(#\#):not(#\#){content-visibility:hidden}
++  .xfrknyr:not(#\#):not(#\#):not(#\#){counter-increment:astryx-list}
++  .xif0320:not(#\#):not(#\#):not(#\#){counter-reset:astryx-list}
++  .x1khind5:not(#\#):not(#\#):not(#\#){counter-reset:var(--x-counterReset)}
++  .xicojor:not(#\#):not(#\#):not(#\#){cursor:col-resize}
++  .xt0e3qv:not(#\#):not(#\#):not(#\#){cursor:default}
++  .x7eptgl:not(#\#):not(#\#):not(#\#){cursor:ew-resize}
++  .x1jm3nie:not(#\#):not(#\#):not(#\#){cursor:grab}
++  .xmper1u:not(#\#):not(#\#):not(#\#){cursor:inherit}
++  .x1ypdohk:not(#\#):not(#\#):not(#\#){cursor:pointer}
++  .xyozgr7:not(#\#):not(#\#):not(#\#){cursor:row-resize}
++  .x1ed109x:not(#\#):not(#\#):not(#\#){cursor:text}
++  .x129wrhd:not(#\#):not(#\#):not(#\#){direction:var(--_codeblock-direction)}
++  .x104kibb:not(#\#):not(#\#):not(#\#){display:-webkit-box}
++  .x1lliihq:not(#\#):not(#\#):not(#\#){display:block}
++  .xjp7ctv:not(#\#):not(#\#):not(#\#){display:contents}
++  .x78zum5:not(#\#):not(#\#):not(#\#){display:flex}
++  .xufnvkl:not(#\#):not(#\#):not(#\#){display:flow-root}
++  .xrvj5dj:not(#\#):not(#\#):not(#\#){display:grid}
++  .x1rg5ohu:not(#\#):not(#\#):not(#\#){display:inline-block}
++  .x3nfvp2:not(#\#):not(#\#):not(#\#){display:inline-flex}
++  .xwz0xwf:not(#\#):not(#\#):not(#\#){display:inline-grid}
++  .xt0psk2:not(#\#):not(#\#):not(#\#){display:inline}
++  .x1s85apg:not(#\#):not(#\#):not(#\#){display:none}
++  .x11ke7fs:not(#\#):not(#\#):not(#\#){display:var(--separator-display)}
++  .xbh8q5q:not(#\#):not(#\#):not(#\#){fill:none}
++  .xj12m9j:not(#\#):not(#\#):not(#\#){filter:opacity(.5)}
++  .x1r8uery:not(#\#):not(#\#):not(#\#){flex-basis:0}
++  .x1t1x2f9:not(#\#):not(#\#):not(#\#){flex-basis:0%}
++  .x1l7klhg:not(#\#):not(#\#):not(#\#){flex-basis:100%}
++  .xrjwirl:not(#\#):not(#\#):not(#\#){flex-basis:196px}
++  .xjpgo6f:not(#\#):not(#\#):not(#\#){flex-basis:200px}
++  .xchdapg:not(#\#):not(#\#):not(#\#){flex-basis:300px}
++  .xgualba:not(#\#):not(#\#):not(#\#){flex-basis:8rem}
++  .xdl72j9:not(#\#):not(#\#):not(#\#){flex-basis:auto}
++  .x1rnznto:not(#\#):not(#\#):not(#\#){flex-basis:min-content}
++  .x3ieub6:not(#\#):not(#\#):not(#\#){flex-direction:column-reverse}
++  .xdt5ytf:not(#\#):not(#\#):not(#\#){flex-direction:column}
++  .x1beo9mf:not(#\#):not(#\#):not(#\#){flex-direction:inherit}
++  .x15zctf7:not(#\#):not(#\#):not(#\#){flex-direction:row-reverse}
++  .x1q0g3np:not(#\#):not(#\#):not(#\#){flex-direction:row}
++  .x1c4vz4f:not(#\#):not(#\#):not(#\#){flex-grow:0}
++  .x1iyjqo2:not(#\#):not(#\#):not(#\#){flex-grow:1}
++  .x1ui36gj:not(#\#):not(#\#):not(#\#){flex-grow:1000}
++  .xq3h3fj:not(#\#):not(#\#):not(#\#){flex-grow:1000000}
++  .xgyuaek:not(#\#):not(#\#):not(#\#){flex-grow:2}
++  .x2lah0s:not(#\#):not(#\#):not(#\#){flex-shrink:0}
++  .xs83m0k:not(#\#):not(#\#):not(#\#){flex-shrink:1}
++  .x1g3ib7:not(#\#):not(#\#):not(#\#){flex-shrink:10}
++  .x1vdjht5:not(#\#):not(#\#):not(#\#){flex-shrink:1000000}
++  .x18qz0cn:not(#\#):not(#\#):not(#\#){flex-wrap:inherit}
++  .xozqiw3:not(#\#):not(#\#):not(#\#){flex-wrap:nowrap}
++  .x8hhl5t:not(#\#):not(#\#):not(#\#){flex-wrap:wrap-reverse}
++  .x1a02dak:not(#\#):not(#\#):not(#\#){flex-wrap:wrap}
++  .x18mqm2i:not(#\#):not(#\#):not(#\#){float:right}
++  .xjb2p0i:not(#\#):not(#\#):not(#\#){font-family:inherit}
++  .x9ynric:not(#\#):not(#\#):not(#\#){font-family:var(--font-family-body)}
++  .x9m5x89:not(#\#):not(#\#):not(#\#){font-family:var(--font-family-code)}
++  .x1g81bgm:not(#\#):not(#\#):not(#\#){font-family:var(--font-family-heading)}
++  .xboafo0:not(#\#):not(#\#):not(#\#){font-size:.75rem}
++  .x1603h9y:not(#\#):not(#\#):not(#\#){font-size:1.25rem}
++  .xngnso2:not(#\#):not(#\#):not(#\#){font-size:1.5rem}
++  .x1k6wstc:not(#\#):not(#\#):not(#\#){font-size:10px}
++  .xfifm61:not(#\#):not(#\#):not(#\#){font-size:12px}
++  .xif65rj:not(#\#):not(#\#):not(#\#){font-size:14px}
++  .x1jchvi3:not(#\#):not(#\#):not(#\#){font-size:1rem}
++  .x1qlqyl8:not(#\#):not(#\#):not(#\#){font-size:inherit}
++  .x1uq1jy3:not(#\#):not(#\#):not(#\#){font-size:min(var(--_icon-width,.75rem),var(--_icon-height,.75rem))}
++  .xhhwgqx:not(#\#):not(#\#):not(#\#){font-size:min(var(--_icon-width,1.25rem),var(--_icon-height,1.25rem))}
++  .x14nqahd:not(#\#):not(#\#):not(#\#){font-size:min(var(--_icon-width,1.5rem),var(--_icon-height,1.5rem))}
++  .x1qzu985:not(#\#):not(#\#):not(#\#){font-size:min(var(--_icon-width,1rem),var(--_icon-height,1rem))}
++  .xhs0kqb:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-2xl)}
++  .x16a80zy:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-2xs)}
++  .x10srzze:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-3xl)}
++  .x10p7juq:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-3xs)}
++  .xqcvi3d:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-4xl)}
++  .xxc45ev:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-4xs)}
++  .x1j29vfg:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-base)}
++  .xc7cgfe:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-lg)}
++  .x1eqnyfr:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-sm)}
++  .x1wqms48:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-xl)}
++  .x51wmvv:not(#\#):not(#\#):not(#\#){font-size:var(--font-size-xs)}
++  .xho7bvi:not(#\#):not(#\#):not(#\#){font-size:var(--spacing-4)}
++  .xjm74w1:not(#\#):not(#\#):not(#\#){font-size:var(--text-body-size)}
++  .xp03k98:not(#\#):not(#\#):not(#\#){font-size:var(--text-code-size)}
++  .xsub3ws:not(#\#):not(#\#):not(#\#){font-size:var(--text-display-1-size)}
++  .x1yego12:not(#\#):not(#\#):not(#\#){font-size:var(--text-display-2-size)}
++  .xlgnzhf:not(#\#):not(#\#):not(#\#){font-size:var(--text-display-3-size)}
++  .xcg7oai:not(#\#):not(#\#):not(#\#){font-size:var(--text-heading-1-size)}
++  .x1xvnhcw:not(#\#):not(#\#):not(#\#){font-size:var(--text-heading-2-size)}
++  .xii13ha:not(#\#):not(#\#):not(#\#){font-size:var(--text-heading-3-size)}
++  .x8tkxat:not(#\#):not(#\#):not(#\#){font-size:var(--text-heading-4-size)}
++  .xsgqta0:not(#\#):not(#\#):not(#\#){font-size:var(--text-heading-5-size)}
++  .xw5ohdf:not(#\#):not(#\#):not(#\#){font-size:var(--text-heading-6-size)}
++  .xcr08ib:not(#\#):not(#\#):not(#\#){font-size:var(--text-label-size)}
++  .x18juvz8:not(#\#):not(#\#):not(#\#){font-size:var(--text-large-size)}
++  .x141an7d:not(#\#):not(#\#):not(#\#){font-size:var(--text-supporting-size)}
++  .xdmh292:not(#\#):not(#\#):not(#\#){font-size:var(--x-fontSize)}
++  .x1j61x8r:not(#\#):not(#\#):not(#\#){font-style:normal}
++  .xss6m8b:not(#\#):not(#\#):not(#\#){font-variant-numeric:tabular-nums}
++  .xk50ysn:not(#\#):not(#\#):not(#\#){font-weight:500}
++  .x1s688f:not(#\#):not(#\#):not(#\#){font-weight:600}
++  .x1pd3egz:not(#\#):not(#\#):not(#\#){font-weight:inherit}
++  .x1lvx875:not(#\#):not(#\#):not(#\#){font-weight:var(--font-weight-bold)}
++  .x1e4wzip:not(#\#):not(#\#):not(#\#){font-weight:var(--font-weight-medium)}
++  .x1sodnla:not(#\#):not(#\#):not(#\#){font-weight:var(--font-weight-normal)}
++  .x2mo6ok:not(#\#):not(#\#):not(#\#){font-weight:var(--font-weight-semibold)}
++  .xxovm9e:not(#\#):not(#\#):not(#\#){font-weight:var(--text-body-weight)}
++  .xx3eeay:not(#\#):not(#\#):not(#\#){font-weight:var(--text-code-weight)}
++  .x1txul5o:not(#\#):not(#\#):not(#\#){font-weight:var(--text-display-1-weight)}
++  .x1y36c3f:not(#\#):not(#\#):not(#\#){font-weight:var(--text-display-2-weight)}
++  .x1on40hk:not(#\#):not(#\#):not(#\#){font-weight:var(--text-display-3-weight)}
++  .x1v68xuy:not(#\#):not(#\#):not(#\#){font-weight:var(--text-heading-1-weight)}
++  .x12yy4cs:not(#\#):not(#\#):not(#\#){font-weight:var(--text-heading-2-weight)}
++  .x1jcxfy8:not(#\#):not(#\#):not(#\#){font-weight:var(--text-heading-3-weight)}
++  .x2hcmsi:not(#\#):not(#\#):not(#\#){font-weight:var(--text-heading-4-weight)}
++  .xno150v:not(#\#):not(#\#):not(#\#){font-weight:var(--text-heading-5-weight)}
++  .x1pw4frv:not(#\#):not(#\#):not(#\#){font-weight:var(--text-heading-6-weight)}
++  .xmhvcl5:not(#\#):not(#\#):not(#\#){font-weight:var(--text-label-weight)}
++  .x149oux8:not(#\#):not(#\#):not(#\#){font-weight:var(--text-large-weight)}
++  .xv8on6e:not(#\#):not(#\#):not(#\#){font-weight:var(--text-supporting-weight)}
++  .x1kzknox:not(#\#):not(#\#):not(#\#){forced-color-adjust:none}
++  .xu6a5m6:not(#\#):not(#\#):not(#\#){grid-auto-columns:1fr}
++  .x1mt1orb:not(#\#):not(#\#):not(#\#){grid-auto-flow:column}
++  .xhij9v2:not(#\#):not(#\#):not(#\#){grid-auto-rows:var(--x-gridAutoRows)}
++  .xcrlgei:not(#\#):not(#\#):not(#\#){grid-column-start:1}
++  .x1agbcgv:not(#\#):not(#\#):not(#\#){grid-row-start:1}
++  .x1ftzfwy:not(#\#):not(#\#):not(#\#){grid-template-columns:100%}
++  .xrnahuw:not(#\#):not(#\#):not(#\#){grid-template-columns:1ch 1fr}
++  .x52fmzj:not(#\#):not(#\#):not(#\#){grid-template-columns:1fr auto}
++  .x1y6fwsi:not(#\#):not(#\#):not(#\#){grid-template-columns:1fr}
++  .x1g3yg12:not(#\#):not(#\#):not(#\#){grid-template-columns:auto 1fr auto}
++  .x1pmbctz:not(#\#):not(#\#):not(#\#){grid-template-columns:auto 1fr}
++  .x1rkzygb:not(#\#):not(#\#):not(#\#){grid-template-columns:auto minmax(0,1fr)}
++  .x1ul6qxn:not(#\#):not(#\#):not(#\#){grid-template-columns:auto minmax(calc(var(--spacing-7) + var(--spacing-1)),1fr)}
++  .xozlodm:not(#\#):not(#\#):not(#\#){grid-template-columns:auto minmax(min-content,1fr)}
++  .x1cehzfw:not(#\#):not(#\#):not(#\#){grid-template-columns:auto repeat(7,minmax(min-content,1fr))}
++  .x16lqc3j:not(#\#):not(#\#):not(#\#){grid-template-columns:max-content minmax(0,1fr)}
++  .xju1xpo:not(#\#):not(#\#):not(#\#){grid-template-columns:minmax(0,1fr) auto}
++  .x1mkdm3x:not(#\#):not(#\#):not(#\#){grid-template-columns:minmax(0,1fr)}
++  .x4jvqsr:not(#\#):not(#\#):not(#\#){grid-template-columns:minmax(calc(var(--spacing-7) + var(--spacing-1)),1fr)}
++  .x1njc046:not(#\#):not(#\#):not(#\#){grid-template-columns:minmax(min-content,1fr)}
++  .x1mzazjb:not(#\#):not(#\#):not(#\#){grid-template-columns:repeat(7,1fr)}
++  .xfx17su:not(#\#):not(#\#):not(#\#){grid-template-columns:repeat(7,minmax(min-content,1fr))}
++  .x189bvgu:not(#\#):not(#\#):not(#\#){grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
++  .x4w6khx:not(#\#):not(#\#):not(#\#){grid-template-columns:subgrid}
++  .x1xx4m37:not(#\#):not(#\#):not(#\#){grid-template-columns:var(--_codeblock-gutter-width) 1fr}
++  .x1v9b7p9:not(#\#):not(#\#):not(#\#){grid-template-columns:var(--_codeblock-gutter-width) auto 1fr}
++  .xqketvx:not(#\#):not(#\#):not(#\#){grid-template-columns:var(--x-gridTemplateColumns)}
++  .xihq33y:not(#\#):not(#\#):not(#\#){grid-template-rows:0fr}
++  .x1tu4anv:not(#\#):not(#\#):not(#\#){grid-template-rows:1fr}
++  .x1sx1omo:not(#\#):not(#\#):not(#\#){grid-template-rows:minmax(0,1fr) auto}
++  .x5o4joa:not(#\#):not(#\#):not(#\#){grid-template-rows:minmax(0,1fr)}
++  .xy8nx85:not(#\#):not(#\#):not(#\#){grid-template-rows:repeat(6, 1fr)}
++  .x1clt5hq:not(#\#):not(#\#):not(#\#){grid-template-rows:subgrid}
++  .xxydokm:not(#\#):not(#\#):not(#\#){hyphens:manual}
++  .xtijo5x:not(#\#):not(#\#):not(#\#){inset-inline-end:0}
++  .x1eu7cjg:not(#\#):not(#\#):not(#\#){inset-inline-end:100%}
++  .xz03a8w:not(#\#):not(#\#):not(#\#){inset-inline-end:2px}
++  .xt5bzs0:not(#\#):not(#\#):not(#\#){inset-inline-end:anchor(inside)}
++  .x1rmahmk:not(#\#):not(#\#):not(#\#){inset-inline-end:anchor(outside)}
++  .x1woyocn:not(#\#):not(#\#):not(#\#){inset-inline-end:auto}
++  .x1sii5lc:not(#\#):not(#\#):not(#\#){inset-inline-end:max(calc(var(--spacing-4) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px))),anchor(inside));inset-inline-end:max(calc(max(var(--spacing-4), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px))),anchor(inside))}
++  .x13oyzgk:not(#\#):not(#\#):not(#\#){inset-inline-end:var(--_textarea-inline-padding)}
++  .xu9ngte:not(#\#):not(#\#):not(#\#){inset-inline-end:var(--astryx-layer-inset-inline-end,0px)}
++  .xy3asu9:not(#\#):not(#\#):not(#\#){inset-inline-end:var(--spacing-1)}
++  .x72tfeb:not(#\#):not(#\#):not(#\#){inset-inline-end:var(--spacing-2)}
++  .x1mcfs9z:not(#\#):not(#\#):not(#\#){inset-inline-end:var(--spacing-3)}
++  .xqxgn94:not(#\#):not(#\#):not(#\#){inset-inline-end:var(--x-insetInlineEnd)}
++  .x1o0tod:not(#\#):not(#\#):not(#\#){inset-inline-start:0}
++  .x2hswfz:not(#\#):not(#\#):not(#\#){inset-inline-start:100%}
++  .x9p6ekw:not(#\#):not(#\#):not(#\#){inset-inline-start:14px}
++  .xaoy8p5:not(#\#):not(#\#):not(#\#){inset-inline-start:2px}
++  .xbudbmw:not(#\#):not(#\#):not(#\#){inset-inline-start:50%}
++  .x1hirqua:not(#\#):not(#\#):not(#\#){inset-inline-start:anchor(inside)}
++  .xgn968y:not(#\#):not(#\#):not(#\#){inset-inline-start:anchor(outside)}
++  .xhi6v0a:not(#\#):not(#\#):not(#\#){inset-inline-start:auto}
++  .xmt1zuk:not(#\#):not(#\#):not(#\#){inset-inline-start:calc(-1 * (var(--spacing-1) - 1px))}
++  .x94kg92:not(#\#):not(#\#):not(#\#){inset-inline-start:calc(50% - 10px)}
++  .xxlu9r6:not(#\#):not(#\#):not(#\#){inset-inline-start:calc(var(--_slider-progress) * (100cqi - 20px))}
++  .xjlsgp1:not(#\#):not(#\#):not(#\#){inset-inline-start:max(calc(var(--spacing-4) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px))),anchor(inside));inset-inline-start:max(calc(max(var(--spacing-4), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px))),anchor(inside))}
++  .x1kiyvbf:not(#\#):not(#\#):not(#\#){inset-inline-start:var(--_textarea-inline-padding)}
++  .xsrzrpt:not(#\#):not(#\#):not(#\#){inset-inline-start:var(--astryx-layer-inset-inline-start,0px)}
++  .x1mzz43t:not(#\#):not(#\#):not(#\#){inset-inline-start:var(--spacing-1)}
++  .x1ybfrjj:not(#\#):not(#\#):not(#\#){inset-inline-start:var(--spacing-3)}
++  .x1lxsm33:not(#\#):not(#\#):not(#\#){inset-inline-start:var(--x-insetInlineStart)}
++  .xc8icb0:not(#\#):not(#\#):not(#\#){isolation:isolate}
++  .xl56j7k:not(#\#):not(#\#):not(#\#){justify-content:center}
++  .x13a6bvl:not(#\#):not(#\#):not(#\#){justify-content:flex-end}
++  .x1nhvcw1:not(#\#):not(#\#):not(#\#){justify-content:flex-start}
++  .xarpa2k:not(#\#):not(#\#):not(#\#){justify-content:inherit}
++  .x1l1ennw:not(#\#):not(#\#):not(#\#){justify-content:space-around}
++  .x1qughib:not(#\#):not(#\#):not(#\#){justify-content:space-between}
++  .xaw8158:not(#\#):not(#\#):not(#\#){justify-content:space-evenly}
++  .xlqzeqv:not(#\#):not(#\#):not(#\#){justify-content:start}
++  .x1o2pa38:not(#\#):not(#\#):not(#\#){justify-items:center}
++  .x4xo5sw:not(#\#):not(#\#):not(#\#){justify-items:end}
++  .x619ttb:not(#\#):not(#\#):not(#\#){justify-items:start}
++  .xl4xnwh:not(#\#):not(#\#):not(#\#){justify-items:stretch}
++  .x7v7x1q:not(#\#):not(#\#):not(#\#){justify-self:center}
++  .x1lqcxt8:not(#\#):not(#\#):not(#\#){justify-self:start}
++  .x1i21sxh:not(#\#):not(#\#):not(#\#){letter-spacing:normal}
++  .x14ju556:not(#\#):not(#\#):not(#\#){line-height:0}
++  .xo5v014:not(#\#):not(#\#):not(#\#){line-height:1}
++  .x19v9tvf:not(#\#):not(#\#):not(#\#){line-height:22px}
++  .x15bjb6t:not(#\#):not(#\#):not(#\#){line-height:inherit}
++  .xkwxim8:not(#\#):not(#\#):not(#\#){line-height:max(min(var(--spacing-5),max(var(--size-element-lg) - 2 * var(--border-width),1.5em)),20px,1rem)}
++  .xe5am2i:not(#\#):not(#\#):not(#\#){line-height:max(min(var(--spacing-5),max(var(--size-element-md) - 2 * var(--border-width),1.5em)),20px,1rem)}
++  .x1j3cc6x:not(#\#):not(#\#):not(#\#){line-height:max(min(var(--spacing-5),max(var(--size-element-sm) - 2 * var(--border-width),1.5em)),20px,1rem)}
++  .x8vohu:not(#\#):not(#\#):not(#\#){line-height:max(var(--spacing-5),20px,1rem)}
++  .x1ojctns:not(#\#):not(#\#):not(#\#){line-height:var(--spacing-4)}
++  .x7acx1w:not(#\#):not(#\#):not(#\#){line-height:var(--spacing-5)}
++  .xw6l6zx:not(#\#):not(#\#):not(#\#){line-height:var(--text-body-leading)}
++  .x17iicif:not(#\#):not(#\#):not(#\#){line-height:var(--text-code-leading)}
++  .x112ttwr:not(#\#):not(#\#):not(#\#){line-height:var(--text-display-1-leading)}
++  .xh0iwvy:not(#\#):not(#\#):not(#\#){line-height:var(--text-display-2-leading)}
++  .x1ujwuaq:not(#\#):not(#\#):not(#\#){line-height:var(--text-display-3-leading)}
++  .xfmsba7:not(#\#):not(#\#):not(#\#){line-height:var(--text-heading-1-leading)}
++  .x1cpk1wn:not(#\#):not(#\#):not(#\#){line-height:var(--text-heading-2-leading)}
++  .xwjzt0u:not(#\#):not(#\#):not(#\#){line-height:var(--text-heading-3-leading)}
++  .xqerer:not(#\#):not(#\#):not(#\#){line-height:var(--text-heading-4-leading)}
++  .xo3gurs:not(#\#):not(#\#):not(#\#){line-height:var(--text-heading-5-leading)}
++  .xeixjfn:not(#\#):not(#\#):not(#\#){line-height:var(--text-heading-6-leading)}
++  .x1kq96og:not(#\#):not(#\#):not(#\#){line-height:var(--text-label-leading)}
++  .xf74fhv:not(#\#):not(#\#):not(#\#){line-height:var(--text-large-leading)}
++  .x1ltkj2j:not(#\#):not(#\#):not(#\#){line-height:var(--text-supporting-leading)}
++  .x3ct3a4:not(#\#):not(#\#):not(#\#){list-style-type:none}
++  .x14z9mp:not(#\#):not(#\#):not(#\#){margin-inline-end:0}
++  .x11t971q:not(#\#):not(#\#):not(#\#){margin-inline-end:auto}
++  .xewm6nw:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(-1 * min(8px,var(--_item-inset-inline,8px)))}
++  .x10xtbk5:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(-1 * var(--border-width))}
++  .x1fcf3bl:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(-1 * var(--container-padding-inline-end,0px))}
++  .x1kpg4um:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(-1 * var(--layout-padding-inner-x,var(--spacing-4)))}
++  .xkd40ry:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(-1 * var(--spacing-1))}
++  .x3kzqx6:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(-1 * var(--spacing-2))}
++  .x144kxal:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(calc(var(--spacing-4) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px))));margin-inline-end:calc(calc(max(var(--spacing-4), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px))))}
++  .xa3ewmy:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(max(var(--spacing-4), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px)))}
++  .x1cjqn1m:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(var(--focus-outline-offset) + var(--focus-outline-width))}
++  .xmequkd:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(var(--spacing-1) * -1)}
++  .xhg1dim:not(#\#):not(#\#):not(#\#){margin-inline-end:calc(var(--spacing-2) - calc(var(--spacing-1) - 1px))}
++  .x2gtn1o:not(#\#):not(#\#):not(#\#){margin-inline-end:max(var(--container-padding-inline-end,0px) - var(--_item-inset-inline),0px)}
++  .xnur1sd:not(#\#):not(#\#):not(#\#){margin-inline-end:var(--spacing-1)}
++  .x1pezmd8:not(#\#):not(#\#):not(#\#){margin-inline-end:var(--spacing-2)}
++  .x1c9tiao:not(#\#):not(#\#):not(#\#){margin-inline-end:var(--x-marginInlineEnd)}
++  .x1qfufaz:not(#\#):not(#\#):not(#\#){margin-inline-start:-8px}
++  .x1lziwak:not(#\#):not(#\#):not(#\#){margin-inline-start:0}
++  .xvc5jky:not(#\#):not(#\#):not(#\#){margin-inline-start:auto}
++  .xd10s4z:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(-1 * var(--border-width))}
++  .xojxgvx:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(-1 * var(--container-padding-inline-start,0px))}
++  .x1wim8z0:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(-1 * var(--layout-padding-inner-x,var(--spacing-4)))}
++  .x547jwd:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(-1 * var(--spacing-1))}
++  .x1s1akpx:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(-1 * var(--spacing-2))}
++  .x6n8pbd:not(#\#):not(#\#):not(#\#){margin-inline-start:calc((40px - min(var(--spacing-6),40px)) / 2 - var(--spacing-2))}
++  .xs69w1r:not(#\#):not(#\#):not(#\#){margin-inline-start:calc((40px - min(var(--spacing-6),40px)) / 2 - var(--spacing-3))}
++  .x1idpjx9:not(#\#):not(#\#):not(#\#){margin-inline-start:calc((40px - min(var(--spacing-6),40px)) / 2 - var(--spacing-4))}
++  .xpdk1p0:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(calc(var(--spacing-4) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px))));margin-inline-start:calc(calc(max(var(--spacing-4), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px))))}
++  .x1cytvie:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(max(var(--spacing-4), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px)) + max(var(--astryx-layer-inset-inline-start, 0px), var(--astryx-layer-inset-inline-end, 0px)))}
++  .x1nsdspy:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(var(--focus-outline-offset) + var(--focus-outline-width))}
++  .x1hyfu7y:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(var(--spacing-1) - 1px)}
++  .x1xrm450:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(var(--spacing-2) - var(--spacing-1) + 1px)}
++  .x6w1cxl:not(#\#):not(#\#):not(#\#){margin-inline-start:calc(var(--spacing-3) + var(--border-width) + var(--spacing-4))}
++  .xch736x:not(#\#):not(#\#):not(#\#){margin-inline-start:max(var(--container-padding-inline-start,0px) - var(--_item-inset-inline),0px)}
++  .x13hpdyo:not(#\#):not(#\#):not(#\#){margin-inline-start:var(--_avatar-group-overlap)}
++  .x1furv9r:not(#\#):not(#\#):not(#\#){margin-inline-start:var(--border-width)}
++  .xladpz9:not(#\#):not(#\#):not(#\#){margin-inline-start:var(--spacing-0-5)}
++  .x17lnmll:not(#\#):not(#\#):not(#\#){margin-inline-start:var(--spacing-1-5)}
++  .x11g1kdw:not(#\#):not(#\#):not(#\#){margin-inline-start:var(--spacing-1)}
++  .x6i7dpz:not(#\#):not(#\#):not(#\#){margin-inline-start:var(--spacing-3)}
++  .x1l10yog:not(#\#):not(#\#):not(#\#){margin-inline-start:var(--spacing-6)}
++  .x4lel18:not(#\#):not(#\#):not(#\#){margin-inline-start:var(--x-marginInlineStart)}
++  .xsshixw:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to bottom,rgb(0 0 0 / .7),rgb(0 0 0) 50%,rgb(0 0 0 / .7))}
++  .xkm2don:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to bottom,transparent,black 24px)}
++  .xw26lqc:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to bottom,transparent,black 36px)}
++  .xr5yg4x:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to bottom,transparent,black 48px)}
++  .xtdd0ob:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to left,transparent 0%,rgba(0,0,0,.3) 2px,black var(--spacing-1))}
++  .xoj6v2h:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to left,transparent var(--_tab-strip-bleed),black calc(var(--_tab-strip-bleed) + var(--spacing-8)))}
++  .x1b5cd1y:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.3) 2px,black var(--spacing-1),black calc(100% - var(--spacing-1)),rgba(0,0,0,.3) calc(100% - 2px),transparent 100%)}
++  .x1ujl4f5:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.3) 2px,black var(--spacing-1))}
++  .x1qwgxuj:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to right,transparent var(--_scroll-fade-start-0),black var(--_scroll-fade-start-1),black calc(100% - var(--_scroll-fade-end-1)),transparent calc(100% - var(--_scroll-fade-end-0)))}
++  .xq05pg6:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to right,transparent var(--_tab-strip-bleed),black calc(var(--_tab-strip-bleed) + var(--spacing-8)),black calc(100% - calc(var(--_tab-strip-bleed) + var(--spacing-8))),transparent calc(100% - var(--_tab-strip-bleed)))}
++  .x1hua2o0:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to right,transparent var(--_tab-strip-bleed),black calc(var(--_tab-strip-bleed) + var(--spacing-8)))}
++  .x1cb67k9:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(transparent,transparent)}
++  .xw4ya9i:not(#\#):not(#\#):not(#\#){mask-image:none}
++  .x19kjcj4:not(#\#):not(#\#):not(#\#){object-fit:contain}
++  .xl1xv1r:not(#\#):not(#\#):not(#\#){object-fit:cover}
++  .x1xyvc85:not(#\#):not(#\#):not(#\#){opacity:.15}
++  .xvpkmg4:not(#\#):not(#\#):not(#\#){opacity:.25}
++  .xuzhngd:not(#\#):not(#\#):not(#\#){opacity:.3}
++  .x3onkmb:not(#\#):not(#\#):not(#\#){opacity:.35}
++  .xbyyjgo:not(#\#):not(#\#):not(#\#){opacity:.5}
++  .x197sbye:not(#\#):not(#\#):not(#\#){opacity:.6}
++  .xg01cxk:not(#\#):not(#\#):not(#\#){opacity:0}
++  .x1hc1fzr:not(#\#):not(#\#):not(#\#){opacity:1}
++  .x1wnsjo:not(#\#):not(#\#):not(#\#){opacity:var(--_conceal-opacity,1)}
++  .xgsobzw:not(#\#):not(#\#):not(#\#){opacity:var(--_reveal-opacity,1)}
++  .x1i7u4iq:not(#\#):not(#\#):not(#\#){opacity:var(--_toast-swipe-opacity,1)}
++  .x1clqncf:not(#\#):not(#\#):not(#\#){order:-1}
++  .x1g77sc7:not(#\#):not(#\#):not(#\#){order:0}
++  .x19bwoy8:not(#\#):not(#\#):not(#\#){outline-color:var(--focus-outline-color)}
++  .x1wfwxd8:not(#\#):not(#\#):not(#\#){outline-offset:0}
++  .x1c097ug:not(#\#):not(#\#):not(#\#){outline-offset:calc(-1 * var(--focus-outline-width))}
++  .x1kvmbwa:not(#\#):not(#\#):not(#\#){outline-offset:var(--_focus-outline-offset,0)}
++  .x1eqjuhu:not(#\#):not(#\#):not(#\#){outline-offset:var(--focus-outline-offset)}
++  .x1t137rt:not(#\#):not(#\#):not(#\#){outline-style:none}
++  .x9ssot5:not(#\#):not(#\#):not(#\#){outline-style:var(--focus-outline-style)}
++  .x1k57tk5:not(#\#):not(#\#):not(#\#){outline-width:0}
++  .xak0ai5:not(#\#):not(#\#):not(#\#){outline-width:var(--focus-outline-width)}
++  .x9y5y3v:not(#\#):not(#\#):not(#\#){overflow-clip-margin:1px}
++  .xbs6e5j:not(#\#):not(#\#):not(#\#){overflow-clip-margin:2px}
++  .xj0a0fe:not(#\#):not(#\#):not(#\#){overflow-wrap:anywhere}
++  .x1mzt3pk:not(#\#):not(#\#):not(#\#){overflow-wrap:break-word}
++  .x1h4wwuj:not(#\#):not(#\#):not(#\#){overflow-wrap:normal}
++  .xh015us:not(#\#):not(#\#):not(#\#){overflow-wrap:var(--_astryx-text-overflow-wrap,break-word)}
++  .xyri2b:not(#\#):not(#\#):not(#\#){padding-inline-end:0}
++  .xx0flbe:not(#\#):not(#\#):not(#\#){padding-inline-end:calc(calc(var(--spacing-1) - 1px) + var(--_tokenizer-end-lane-reserve,0px))}
++  .xtvv6yu:not(#\#):not(#\#):not(#\#){padding-inline-end:calc(var(--_tab-strip-bleed,0px) + max(var(--container-padding-inline-end,0px) - var(--spacing-3),0px))}
++  .x1g2apga:not(#\#):not(#\#):not(#\#){padding-inline-end:calc(var(--_textarea-inline-padding) + var(--spacing-12))}
++  .xp2dy4z:not(#\#):not(#\#):not(#\#){padding-inline-end:calc(var(--_textarea-inline-padding) + var(--spacing-6))}
++  .x12frdag:not(#\#):not(#\#):not(#\#){padding-inline-end:calc(var(--container-padding-inline-end) - var(--border-width))}
++  .x180b3rg:not(#\#):not(#\#):not(#\#){padding-inline-end:env(safe-area-inset-right,0px)}
++  .x1ahicqp:not(#\#):not(#\#):not(#\#){padding-inline-end:max(var(--container-padding-inline-end,0px),calc((100cqi - var(--layout-alignment-width)) / 2 + var(--container-padding-inline-end,0px)))}
++  .xy07wb4:not(#\#):not(#\#):not(#\#){padding-inline-end:max(var(--container-padding-inline-end,0px),calc(100cqi - var(--layout-alignment-width) + var(--container-padding-inline-end,0px)))}
++  .x1pyz5s7:not(#\#):not(#\#):not(#\#){padding-inline-end:max(var(--container-padding-inline-end,0px),var(--_item-inset-inline))}
++  .x1g0rcpp:not(#\#):not(#\#):not(#\#){padding-inline-end:max(var(--spacing-4),env(safe-area-inset-right,0px))}
++  .x1p6hqjl:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--_tokenizer-end-lane-reserve,0px)}
++  .x1by8st6:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--astryx-dialog-padding-inline-end,var(--astryx-dialog-padding-inline,var(--astryx-dialog-padding,max(var(--spacing-4),env(safe-area-inset-right,0px)))))}
++  .x17sfb9:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--astryx-number-input-padding-inline-end,var(--astryx-number-input-padding-inline,var(--astryx-number-input-padding,var(--spacing-2))))}
++  .x64h4k7:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--container-padding-inline-end)}
++  .x1peupej:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--layout-padding-inner-x,var(--spacing-4))}
++  .x19eyx77:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--layout-padding-own-outer-x,var(--layout-padding-outer-x,var(--spacing-4)))}
++  .x1le3yxw:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-0-5)}
++  .x1s0aq8i:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-0)}
++  .x17hk9do:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-1-5)}
++  .x1nryj5t:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-1)}
++  .x160ivqr:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-10)}
++  .x1djylfy:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-2)}
++  .x1t818jl:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-3)}
++  .xnjyzlh:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-4)}
++  .xdbrk9v:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-5)}
++  .x1we12cn:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-6)}
++  .x1q91b2g:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--spacing-8)}
++  .x120eax6:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--x-paddingInlineEnd)}
++  .x1c1uobl:not(#\#):not(#\#):not(#\#){padding-inline-start:0}
++  .x12t6xex:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(-1 * var(--_avatar-group-overlap))}
++  .x1f43n9v:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(16px + var(--spacing-1-5))}
++  .x8oor0o:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(40px + var(--spacing-2))}
++  .xir64ve:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(40px + var(--spacing-3))}
++  .x19picz4:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(40px + var(--spacing-4))}
++  .xwb75os:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(var(--_tab-strip-bleed,0px) + max(var(--container-padding-inline-start,0px) - var(--spacing-3),0px))}
++  .x1b6te9z:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(var(--_textarea-inline-padding) + var(--spacing-6))}
++  .xs19ii7:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(var(--container-padding-inline-start) - var(--border-width))}
++  .x2a0j69:not(#\#):not(#\#):not(#\#){padding-inline-start:calc(var(--spacing-2) - var(--spacing-1) + 1px)}
++  .xs5q72w:not(#\#):not(#\#):not(#\#){padding-inline-start:env(safe-area-inset-left,0px)}
++  .xhlv5e7:not(#\#):not(#\#):not(#\#){padding-inline-start:max(var(--container-padding-inline-start,0px),calc((100cqi - var(--layout-alignment-width)) / 2 + var(--container-padding-inline-start,0px)))}
++  .xxjme2g:not(#\#):not(#\#):not(#\#){padding-inline-start:max(var(--container-padding-inline-start,0px),calc(100cqi - var(--layout-alignment-width) + var(--container-padding-inline-start,0px)))}
++  .xua885n:not(#\#):not(#\#):not(#\#){padding-inline-start:max(var(--container-padding-inline-start,0px),var(--_item-inset-inline))}
++  .xf4btlh:not(#\#):not(#\#):not(#\#){padding-inline-start:max(var(--spacing-4),env(safe-area-inset-left,0px))}
++  .xw2xrtw:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--_tree-indent,0px)}
++  .xqmdmw:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--astryx-dialog-padding-inline-start,var(--astryx-dialog-padding-inline,var(--astryx-dialog-padding,max(var(--spacing-4),env(safe-area-inset-left,0px)))))}
++  .x1jni19p:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--astryx-number-input-padding-inline-start,var(--astryx-number-input-padding-inline,var(--astryx-number-input-padding,var(--spacing-2))))}
++  .x1c35znw:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--container-padding-inline-start)}
++  .xwjyata:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--layout-padding-inner-x,var(--spacing-4))}
++  .xaku5ci:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--layout-padding-own-outer-x,var(--layout-padding-outer-x,var(--spacing-4)))}
++  .x138rykx:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-0-5)}
++  .x18gyask:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-0)}
++  .xfti1ec:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-1-5)}
++  .x1vsv5vr:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-1)}
++  .xqp078j:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-10)}
++  .xc8afjc:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-11)}
++  .x19b7t93:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-12)}
++  .x12gdq22:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-2)}
++  .x126nfab:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-3)}
++  .x1rey3nv:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-4)}
++  .x1blguxw:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-5)}
++  .x31w388:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-6)}
++  .xchaq28:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-7)}
++  .x1j3hnjz:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--spacing-8)}
++  .xnvo3vl:not(#\#):not(#\#):not(#\#){padding-inline-start:var(--x-paddingInlineStart)}
++  .x201tam:not(#\#):not(#\#):not(#\#){perspective:520px}
++  .x67bb7w:not(#\#):not(#\#):not(#\#){pointer-events:auto}
++  .x47corl:not(#\#):not(#\#):not(#\#){pointer-events:none}
++  .x10l6tqk:not(#\#):not(#\#):not(#\#){position:absolute}
++  .xixxii4:not(#\#):not(#\#):not(#\#){position:fixed}
++  .x1n2onr6:not(#\#):not(#\#):not(#\#){position:relative}
++  .x1uhb9sk:not(#\#):not(#\#):not(#\#){position:static}
++  .x7wzq59:not(#\#):not(#\#):not(#\#){position:sticky}
++  .x1mf7ja4:not(#\#):not(#\#):not(#\#){position:var(--_reveal-position,static)}
++  .x1tsffl5:not(#\#):not(#\#):not(#\#){position-anchor:--outline-active}
++  .xio8zfp:not(#\#):not(#\#):not(#\#){r:calc(var(--_spinner-ring-diameter) / 2)}
++  .xtt52l0:not(#\#):not(#\#):not(#\#){resize:none}
++  .x288g5:not(#\#):not(#\#):not(#\#){resize:vertical}
++  .xxs79tx:not(#\#):not(#\#):not(#\#){row-gap:0}
++  .xajebq8:not(#\#):not(#\#):not(#\#){row-gap:calc(var(--spacing-1) - 1px)}
++  .x1tw44j4:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-0-5)}
++  .x6yxi7o:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-0)}
++  .xhq53yo:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-1-5)}
++  .x1ngg2t4:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-1)}
++  .x1xpicb7:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-10)}
++  .x1x7z4sm:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-2)}
++  .x4olc9o:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-3)}
++  .xtx9w7w:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-4)}
++  .x1iu6piu:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-5)}
++  .xczp1bk:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-6)}
++  .xgx0vcf:not(#\#):not(#\#):not(#\#){row-gap:var(--spacing-8)}
++  .xkcv6ua:not(#\#):not(#\#):not(#\#){scroll-behavior:smooth}
++  .xrw9175:not(#\#):not(#\#):not(#\#){scroll-padding-block-end:48px}
++  .x1hdbdi8:not(#\#):not(#\#):not(#\#){scroll-snap-align:center}
++  .x1bhewko:not(#\#):not(#\#):not(#\#){scroll-snap-align:start}
++  .x19jbwzc:not(#\#):not(#\#):not(#\#){scrollbar-color:var(--color-neutral) transparent}
++  .x1rohswg:not(#\#):not(#\#):not(#\#){scrollbar-width:none}
++  .xx1nm32:not(#\#):not(#\#):not(#\#){shape-outside:inset(calc(100% - 1lh + .5px) 0 0 0)}
++  .xtve3lm:not(#\#):not(#\#):not(#\#){stroke:var(--spinner-color)}
++  .xalkhop:not(#\#):not(#\#):not(#\#){stroke:var(--spinner-track-color)}
++  .xdv9ggb:not(#\#):not(#\#):not(#\#){stroke-dasharray:calc(var(--_spinner-ring-diameter) * 3.141592653589793 * var(--spinner-arc-fraction)) calc(var(--_spinner-ring-diameter) * 3.141592653589793 * (1 - var(--spinner-arc-fraction)))}
++  .x1owpc8m:not(#\#):not(#\#):not(#\#){stroke-linecap:round}
++  .x7bo2k:not(#\#):not(#\#):not(#\#){stroke-opacity:.3}
++  .x1smxkh6:not(#\#):not(#\#):not(#\#){stroke-opacity:.302}
++  .x1g350g8:not(#\#):not(#\#):not(#\#){stroke-opacity:1}
++  .xgw3ha0:not(#\#):not(#\#):not(#\#){stroke-width:var(--_spinner-ring-stroke)}
++  .xeq4nuv:not(#\#):not(#\#):not(#\#){tab-size:2}
++  .x1drmoe9:not(#\#):not(#\#):not(#\#){table-layout:auto}
++  .x140o2bo:not(#\#):not(#\#):not(#\#){table-layout:fixed}
++  .x2b8uid:not(#\#):not(#\#):not(#\#){text-align:center}
++  .xp4054r:not(#\#):not(#\#):not(#\#){text-align:end}
++  .x16tdsg8:not(#\#):not(#\#):not(#\#){text-align:inherit}
++  .x1yc453h:not(#\#):not(#\#):not(#\#){text-align:start}
++  .x7ssn7h:not(#\#):not(#\#):not(#\#){text-align-last:auto}
++  .x1b2iylo:not(#\#):not(#\#):not(#\#){text-box-edge:cap alphabetic}
++  .xwgcxoh:not(#\#):not(#\#):not(#\#){text-box-trim:trim-both}
++  .xycaml9:not(#\#):not(#\#):not(#\#){text-decoration-color:var(--color-border-emphasized)}
++  .xujl8zx:not(#\#):not(#\#):not(#\#){text-decoration-line:underline}
++  .xev0dqp:not(#\#):not(#\#):not(#\#){text-decoration-style:dashed}
++  .xzugeeo:not(#\#):not(#\#):not(#\#){text-indent:0}
++  .xbrixnn:not(#\#):not(#\#):not(#\#){text-overflow:clip}
++  .xlyipyv:not(#\#):not(#\#):not(#\#){text-overflow:ellipsis}
++  .x19pm5ym:not(#\#):not(#\#):not(#\#){text-shadow:none}
++  .x6mezaz:not(#\#):not(#\#):not(#\#){text-transform:none}
++  .xtvhhri:not(#\#):not(#\#):not(#\#){text-transform:uppercase}
++  .xrys4gj:not(#\#):not(#\#):not(#\#){text-underline-offset:2px}
++  .x11b3rvo:not(#\#):not(#\#):not(#\#){text-underline-offset:var(--spacing-0-5)}
++  .x1w2vvpw:not(#\#):not(#\#):not(#\#){text-wrap:balance}
++  .xebhuq6:not(#\#):not(#\#):not(#\#){text-wrap:nowrap}
++  .x1fzhlzt:not(#\#):not(#\#):not(#\#){text-wrap:pretty}
++  .xk4td0m:not(#\#):not(#\#):not(#\#){text-wrap:wrap}
++  .x5ve5x3:not(#\#):not(#\#):not(#\#){touch-action:none}
++  .x1bblx7b:not(#\#):not(#\#):not(#\#){touch-action:pan-x}
++  .xge0x1e:not(#\#):not(#\#):not(#\#){touch-action:pan-y pinch-zoom}
++  .xx69xxh:not(#\#):not(#\#):not(#\#){touch-action:pan-y}
++  .x1j4r261:not(#\#):not(#\#):not(#\#){touch-action:pinch-zoom}
++  .x1c071of:not(#\#):not(#\#):not(#\#){transform:none}
++  .x9tu13d:not(#\#):not(#\#):not(#\#){transform:rotate(-90deg)}
++  .x7p49u4:not(#\#):not(#\#):not(#\#){transform:rotate(0deg)}
++  .x19jd1h0:not(#\#):not(#\#):not(#\#){transform:rotate(180deg)}
++  .x1iffjtl:not(#\#):not(#\#):not(#\#){transform:rotate(90deg)}
++  .x3oybdh:not(#\#):not(#\#):not(#\#){transform:scale(1)}
++  .x11lhmoz:not(#\#):not(#\#):not(#\#){transform:translate(-50%,-50%)}
++  .x1m9mm8y:not(#\#):not(#\#):not(#\#){transform:translate(-50%,50%)}
++  .xv8yid9:not(#\#):not(#\#):not(#\#){transform:translate(25%,25%)}
++  .x4v1no5:not(#\#):not(#\#):not(#\#){transform:translate(50%,50%)}
++  .x145au52:not(#\#):not(#\#):not(#\#){transform:translate3d(calc(-1 * var(--_item-swipe-travel,0px)),0,0)}
++  .xj2142y:not(#\#):not(#\#):not(#\#){transform:translate3d(calc(calc(var(--_item-swipe-pin,0px) - var(--_item-swipe-sign,1) * min(var(--_item-swipe-sign,1) * var(--_item-swipe-travel,0px),var(--_item-swipe-open,0px))) + var(--_item-swipe-slide,0px) * var(--_item-swipe-confirm,0)),0,0)}
++  .x1bdunyo:not(#\#):not(#\#):not(#\#){transform:translate3d(calc(var(--_item-swipe-pin,0px) - var(--_item-swipe-sign,1) * min(var(--_item-swipe-sign,1) * var(--_item-swipe-travel,0px),var(--_item-swipe-open,0px))),0,0)}
++  .x1kncwj0:not(#\#):not(#\#):not(#\#){transform:translate3d(var(--_item-swipe-travel,0px),0,0)}
++  .x5i6ehr:not(#\#):not(#\#):not(#\#){transform:translateX(-100%)}
++  .xuuh30:not(#\#):not(#\#):not(#\#){transform:translateX(-50%)}
++  .xbryuvx:not(#\#):not(#\#):not(#\#){transform:translateX(0)}
++  .xumwmo6:not(#\#):not(#\#):not(#\#){transform:translateX(100%)}
++  .x1gpo2fo:not(#\#):not(#\#):not(#\#){transform:translateX(calc(100cqi - 50cqb - 50%))}
++  .x1qqjn1x:not(#\#):not(#\#):not(#\#){transform:translateX(calc(50cqb - 50%))}
++  .x8mk83g:not(#\#):not(#\#):not(#\#){transform:translateX(calc(var(--_progress-bar-fill,0%) - 100%))}
++  .x105ttfm:not(#\#):not(#\#):not(#\#){transform:translateY(-100%)}
++  .x19xzu86:not(#\#):not(#\#):not(#\#){transform:translateY(-3px) scale(.985)}
++  .x1bvilyr:not(#\#):not(#\#):not(#\#){transform:translateY(-4px)}
++  .x1cb1t30:not(#\#):not(#\#):not(#\#){transform:translateY(-50%)}
++  .xp0htlv:not(#\#):not(#\#):not(#\#){transform:translateY(-6px) scale(.97)}
++  .xnn1q72:not(#\#):not(#\#):not(#\#){transform:translateY(0)}
++  .x1weeur4:not(#\#):not(#\#):not(#\#){transform:translateY(100%)}
++  .x131p8rn:not(#\#):not(#\#):not(#\#){transform:translateY(50%)}
++  .xfkfg1k:not(#\#):not(#\#):not(#\#){transform:translateY(calc(-1 * var(--spacing-2))) scale(.96)}
++  .xdo3dbm:not(#\#):not(#\#):not(#\#){transform:translateY(calc(-2 * var(--spacing-2))) scale(.92)}
++  .x149p1fo:not(#\#):not(#\#):not(#\#){transform:translateY(var(--_toast-swipe-exit-y,var(--_toast-swipe-y,var(--_toast-slide-y,var(--spacing-2))))) scale(var(--_toast-swipe-scale,1))}
++  .x1qk3xlt:not(#\#):not(#\#):not(#\#){transform:translateY(var(--_toast-swipe-y,0px)) scale(var(--_toast-swipe-scale,1))}
++  .xsqj5wx:not(#\#):not(#\#):not(#\#){transform:var(--x-transform)}
++  .x1764fhq:not(#\#):not(#\#):not(#\#){transform-box:fill-box}
++  .x1hj3fc7:not(#\#):not(#\#):not(#\#){transform-origin:0 0}
++  .x1fpg8nb:not(#\#):not(#\#):not(#\#){transform-origin:50% 0}
++  .x1g0ag68:not(#\#):not(#\#):not(#\#){transform-origin:center}
++  .x9r0mi6:not(#\#):not(#\#):not(#\#){transform-origin:var(--_astryx-layer-enter-origin,50% 50%)}
++  .x1oyok0e:not(#\#):not(#\#):not(#\#){transform-style:preserve-3d}
++  .xd00j3c:not(#\#):not(#\#):not(#\#){transition-behavior:allow-discrete}
++  .x5h36tt:not(#\#):not(#\#):not(#\#){transition-delay:.15s}
++  .xf1rc6:not(#\#):not(#\#):not(#\#){transition-delay:0s,0s}
++  .xostmdb:not(#\#):not(#\#):not(#\#){transition-delay:0s,var(--duration-medium)}
++  .x1ahifba:not(#\#):not(#\#):not(#\#){transition-delay:0s}
++  .x4avkj2:not(#\#):not(#\#):not(#\#){transition-delay:var(--_fade-delay,0s)}
++  .x1rq8cwj:not(#\#):not(#\#):not(#\#){transition-delay:var(--_reveal-delay,0s,0s)}
++  .x10b1n17:not(#\#):not(#\#):not(#\#){transition-delay:var(--duration-fast)}
++  .x8uwg2f:not(#\#):not(#\#):not(#\#){transition-duration:.01s,.2s}
++  .xpvlhck:not(#\#):not(#\#):not(#\#){transition-duration:.01s}
++  .x11bq7d0:not(#\#):not(#\#):not(#\#){transition-duration:.06s}
++  .xx6bhzk:not(#\#):not(#\#):not(#\#){transition-duration:.15s}
++  .xjd9b36:not(#\#):not(#\#):not(#\#){transition-duration:1ms}
++  .x2rcmwa:not(#\#):not(#\#):not(#\#){transition-duration:var(--duration-fast-max)}
++  .xkvfbh3:not(#\#):not(#\#):not(#\#){transition-duration:var(--duration-fast-min)}
++  .x1tw3moq:not(#\#):not(#\#):not(#\#){transition-duration:var(--duration-fast),0s}
++  .xuedmi6:not(#\#):not(#\#):not(#\#){transition-duration:var(--duration-fast)}
++  .xgneliz:not(#\#):not(#\#):not(#\#){transition-duration:var(--duration-medium-min)}
++  .x1eizr8u:not(#\#):not(#\#):not(#\#){transition-duration:var(--duration-medium),0s}
++  .x80gvsz:not(#\#):not(#\#):not(#\#){transition-duration:var(--duration-medium)}
++  .x1eaenvl:not(#\#):not(#\#):not(#\#){transition-property:background-color,border-color,color}
++  .xts7igz:not(#\#):not(#\#):not(#\#){transition-property:background-color,border-color}
++  .x106061f:not(#\#):not(#\#):not(#\#){transition-property:background-color,box-shadow}
++  .xzo0q3i:not(#\#):not(#\#):not(#\#){transition-property:background-color,color,border-color}
++  .xs2xxs2:not(#\#):not(#\#):not(#\#){transition-property:background-color,color}
++  .x1e8aii2:not(#\#):not(#\#):not(#\#){transition-property:background-color,opacity}
++  .x15406qy:not(#\#):not(#\#):not(#\#){transition-property:background-color}
++  .xrafxwg:not(#\#):not(#\#):not(#\#){transition-property:background-image,background-color,color,opacity,transform}
++  .x12qzo2w:not(#\#):not(#\#):not(#\#){transition-property:background-image}
++  .x1tv3a4w:not(#\#):not(#\#):not(#\#){transition-property:border-color,box-shadow,background-color}
++  .x12zzom9:not(#\#):not(#\#):not(#\#){transition-property:border-color,box-shadow}
++  .xshfolx:not(#\#):not(#\#):not(#\#){transition-property:border-color}
++  .x16mfhj0:not(#\#):not(#\#):not(#\#){transition-property:box-shadow,border-color}
++  .xkdsq27:not(#\#):not(#\#):not(#\#){transition-property:box-shadow}
++  .x1vix5yk:not(#\#):not(#\#):not(#\#){transition-property:color,background-color,box-shadow}
++  .x1gbuem2:not(#\#):not(#\#):not(#\#){transition-property:color,background-color}
++  .x1jbe559:not(#\#):not(#\#):not(#\#){transition-property:color,font-weight}
++  .x1mpt4pi:not(#\#):not(#\#):not(#\#){transition-property:color,text-decoration}
++  .xt3l3uh:not(#\#):not(#\#):not(#\#){transition-property:color}
++  .xrgi2yo:not(#\#):not(#\#):not(#\#){transition-property:display}
++  .x6kj92:not(#\#):not(#\#):not(#\#){transition-property:grid-template-rows,overflow}
++  .xjshnde:not(#\#):not(#\#):not(#\#){transition-property:grid-template-rows,padding}
++  .x1qn9uv2:not(#\#):not(#\#):not(#\#){transition-property:grid-template-rows}
++  .x157bb6t:not(#\#):not(#\#):not(#\#){transition-property:mask-image}
++  .x13b0p5u:not(#\#):not(#\#):not(#\#){transition-property:none}
++  .x1wbls7o:not(#\#):not(#\#):not(#\#){transition-property:opacity,background-color,transform}
++  .xnpjden:not(#\#):not(#\#):not(#\#){transition-property:opacity,background-color}
++  .xsm4mo9:not(#\#):not(#\#):not(#\#){transition-property:opacity,display,overlay}
++  .x1n1p2mu:not(#\#):not(#\#):not(#\#){transition-property:opacity,position}
++  .xrgg2z9:not(#\#):not(#\#):not(#\#){transition-property:opacity,transform,max-width,visibility}
++  .x4bbghf:not(#\#):not(#\#):not(#\#){transition-property:opacity,transform,overlay,display}
++  .x6o7n8i:not(#\#):not(#\#):not(#\#){transition-property:opacity,transform}
++  .xxup5nn:not(#\#):not(#\#):not(#\#){transition-property:opacity,visibility,transform}
++  .x1jl3cmp:not(#\#):not(#\#):not(#\#){transition-property:opacity,visibility}
++  .x19991ni:not(#\#):not(#\#):not(#\#){transition-property:opacity}
++  .x1xuz8iz:not(#\#):not(#\#):not(#\#){transition-property:top,height}
++  .x18dpk69:not(#\#):not(#\#):not(#\#){transition-property:transform,background-color}
++  .xwcsmn1:not(#\#):not(#\#):not(#\#){transition-property:transform,opacity}
++  .xh3q6i0:not(#\#):not(#\#):not(#\#){transition-property:transform,width,height}
++  .x11xpdln:not(#\#):not(#\#):not(#\#){transition-property:transform}
++  .x74b7sa:not(#\#):not(#\#):not(#\#){transition-property:visibility}
++  .x9lcvmn:not(#\#):not(#\#):not(#\#){transition-timing-function:ease-out}
++  .xwji4o3:not(#\#):not(#\#):not(#\#){transition-timing-function:ease}
++  .xcj1dhv:not(#\#):not(#\#):not(#\#){transition-timing-function:linear}
++  .x1j6inz:not(#\#):not(#\#):not(#\#){transition-timing-function:var(--ease-exit)}
++  .xlr8y92:not(#\#):not(#\#):not(#\#){transition-timing-function:var(--ease-standard)}
++  .x3sa99s:not(#\#):not(#\#):not(#\#){translate:0 -50%}
++  .x1p0n03b:not(#\#):not(#\#):not(#\#){translate:0 calc(-10px - var(--_slider-fill-start) * (100cqb - 20px))}
++  .x18n2uh1:not(#\#):not(#\#):not(#\#){translate:0 calc(100cqb - (var(--_slider-fill-end) - var(--_slider-fill-start)) * (100cqb - 20px))}
++  .x1hj1i93:not(#\#):not(#\#):not(#\#){translate:0 calc(100cqb - 10px - var(--_slider-fill-end) * (100cqb - 20px))}
++  .xqt2767:not(#\#):not(#\#):not(#\#){translate:0 calc(var(--_slider-progress) * (20px - 100cqb))}
++  .xhvvmt5:not(#\#):not(#\#):not(#\#){translate:calc((var(--_slider-fill-end) - var(--_slider-fill-start)) * (100cqi - 20px) - 100cqi) 0}
++  .x80n2h1:not(#\#):not(#\#):not(#\#){translate:calc(10px + var(--_slider-fill-end) * (100cqi - 20px) - 100cqi) 0}
++  .xwj4vw1:not(#\#):not(#\#):not(#\#){translate:calc(10px + var(--_slider-fill-start) * (100cqi - 20px)) 0}
++  .x1kfzoes:not(#\#):not(#\#):not(#\#){translate:calc(var(--_slider-progress) * (100cqi - 20px)) 0}
++  .x4ej8vm:not(#\#):not(#\#):not(#\#){unicode-bidi:isolate}
++  .x87ps6o:not(#\#):not(#\#):not(#\#){user-select:none}
++  .x3ajldb:not(#\#):not(#\#):not(#\#){vertical-align:bottom}
++  .xxymvpz:not(#\#):not(#\#):not(#\#){vertical-align:middle}
++  .x1v0h343:not(#\#):not(#\#):not(#\#){vertical-align:super}
++  .x16dsc37:not(#\#):not(#\#):not(#\#){vertical-align:top}
++  .xlshs6z:not(#\#):not(#\#):not(#\#){visibility:hidden}
++  .xnpuxes:not(#\#):not(#\#):not(#\#){visibility:visible}
++  .xeaf4i8:not(#\#):not(#\#):not(#\#){white-space:normal}
++  .xuxw1ft:not(#\#):not(#\#):not(#\#){white-space:nowrap}
++  .x126k92a:not(#\#):not(#\#):not(#\#){white-space:pre-wrap}
++  .x1sdyfia:not(#\#):not(#\#):not(#\#){white-space:pre}
++  .xfl0izk:not(#\#):not(#\#):not(#\#){white-space:var(--_table-header-white-space,normal)}
++  .x1q1rmc8:not(#\#):not(#\#):not(#\#){will-change:transform,opacity}
++  .x1so62im:not(#\#):not(#\#):not(#\#){will-change:transform}
++  .x1yn0g08:not(#\#):not(#\#):not(#\#){word-break:break-all}
++  .x13faqbe:not(#\#):not(#\#):not(#\#){word-break:break-word}
++  .x1lldw8n:not(#\#):not(#\#):not(#\#){word-break:normal}
++  .xh6pgkp:not(#\#):not(#\#):not(#\#){word-break:var(--_table-cell-word-break,normal)}
++  .xp3md9m:not(#\#):not(#\#):not(#\#){word-spacing:normal}
++  .x8knxv4:not(#\#):not(#\#):not(#\#){z-index:-1}
++  .x1ja2u2z:not(#\#):not(#\#):not(#\#){z-index:0}
++  .x1vjfegm:not(#\#):not(#\#):not(#\#){z-index:1}
++  .xfo81ep:not(#\#):not(#\#):not(#\#){z-index:1000}
++  .xhtitgo:not(#\#):not(#\#):not(#\#){z-index:2}
++  .xzkaem6:not(#\#):not(#\#):not(#\#){z-index:3}
++  .x6cuj84:not(#\#):not(#\#):not(#\#){z-index:500}
++  .x1q2oy4v:not(#\#):not(#\#):not(#\#){z-index:9999}
++  .x6tapwc:not(#\#):not(#\#):not(#\#){z-index:var(--_tree-focus-z,auto)}
++  .x1qwhovg[data-astryx-press="on"]:not(#\#):not(#\#):not(#\#){--_indicator-active-press:transparent}
++  .x858ff1[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#){--_indicator-active-press:transparent}
++  .x189o2zt[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#){--_indicator-press-image:var(--_press-paint-image)}
++  .x1dueop1[data-astryx-press="on"]:not(#\#):not(#\#):not(#\#){--_indicator-press-image:var(--_press-paint-image)}
++  .xcukuoe[data-astryx-menu-press-lit]:not(#\#):not(#\#):not(#\#){--_menu-row-active-paint:var(--color-overlay-pressed)}
++  .x1ar3rj9[data-astryx-menu-press-lit]:not(#\#):not(#\#):not(#\#){--_menu-row-focus-paint:var(--color-overlay-pressed)}
++  .x154w40m[data-astryx-travelling]:not([aria-selected="true"],[aria-current="true"],[data-selected]):not(#\#):not(#\#):not(#\#){--_travelling-surface:inset 0 0 0 100vmax var(--color-background-surface)}
++  .x11z29ks[data-astryx-press="on"]:not(#\#):not(#\#):not(#\#){--astryx-press-alpha:1}
++  .xli5ek3[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#){--astryx-press-alpha:1}
++  .x1v2claj.x1v2claj:where(.x84s7jz:focus-within *):not(#\#):not(#\#):not(#\#){opacity:1}
++  .x3730vf.x3730vf:where(.x84s7jz:focus-within *):not(#\#):not(#\#):not(#\#){pointer-events:auto}
++  .xuqivmr.xuqivmr:where(.x84s7jz:focus-within *):not(#\#):not(#\#):not(#\#){transform:translateY(0)}
++  .x7v6acp.x7v6acp:where(.x84s7jz:focus-within *):not(#\#):not(#\#):not(#\#){visibility:visible}
++  .x5um2zc.x5um2zc:where(.x1twag4g:first-child *):not(#\#):not(#\#):not(#\#){visibility:hidden}
++  .x1se5z8o.x1se5z8o:where(.x1twag4g:last-child *):not(#\#):not(#\#):not(#\#){visibility:hidden}
++  .x6ipy2d.x6ipy2d:where(.x1u3b27q:active *):not(#\#):not(#\#):not(#\#){background-color:var(--color-overlay-pressed)}
++  @supports (animation-timeline: view()){.x1trhrh1.x1trhrh1:not(#\#):not(#\#):not(#\#){animation-name:x18sn2u9-B}}
++  @supports (animation-timeline: view()){.xssvwzl.xssvwzl:not(#\#):not(#\#):not(#\#){animation-name:x1ofkhwi-B}}
++  @supports (animation-timeline: view()){.x1iu2jvn.x1iu2jvn:not(#\#):not(#\#):not(#\#){animation-name:x1tut0r7-B}}
++  @supports (container-type: scroll-state){.xafyuhj.xafyuhj:not(#\#):not(#\#):not(#\#){container-type:scroll-state}}
++  @supports (grid-template-columns: subgrid){.x1tx5i3l.x1tx5i3l:not(#\#):not(#\#):not(#\#){display:grid}}
++  .xa7ti9.xa7ti9:where(.x7rrw3w:focus-visible ~ *):not(#\#):not(#\#):not(#\#){outline-offset:var(--focus-outline-offset)}
++  .xixcm9l:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){animation-name:x12ghk8m-B}
++  .xfd3fxj:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){animation-name:x1c2q33o-B}
++  .x1g7o29q:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){animation-name:x1yqd01s-B}
++  .x1spg45b.x1spg45b:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:var(--color-accent)}
++  .x1wsdtp1:is([aria-pressed="true"]):not(#\#):not(#\#):not(#\#){background-color:var(--color-overlay-pressed)}
++  .x1vl4g35:active:not([data-astryx-press="on"]):not(#\#):not(#\#):not(#\#){background-size:0 0}
++  .xz46atp.xz46atp:where(.astryx-input-group > [data-astryx-input-group-item]):not(:nth-last-child(1 of :not([popover]):not(template):not(dialog))):not(#\#):not(#\#):not(#\#){border-end-end-radius:0}
++  .x1y3chn8.x1y3chn8:where(.astryx-input-group > [data-astryx-input-group-item]):not(:first-child):not(#\#):not(#\#):not(#\#){border-end-start-radius:0}
++  .x1lsh8a1.x1lsh8a1:where(.astryx-input-group > [data-astryx-input-group-item]):not(:nth-last-child(1 of :not([popover]):not(template):not(dialog))):not(#\#):not(#\#):not(#\#){border-start-end-radius:0}
++  .x132ell6.x132ell6:where(.astryx-input-group > [data-astryx-input-group-item]):not(:first-child):not(#\#):not(#\#):not(#\#){border-start-start-radius:0}
++  .x9a4xmf:focus-visible:not(#\#):not(#\#):not(#\#){border-start-start-radius:var(--radius-page)}
++  .x68aypm:focus-visible:not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px var(--color-accent-muted)}
++  .xuihb5h:focus-within:not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px var(--color-accent-muted)}
++  .x15ysqaf:focus-within:not(#\#):not(#\#):not(#\#){box-shadow:none}
++  .xyavpck:focus-within:not(#\#):not(#\#):not(#\#){box-shadow:var(--shadow-med)}
++  .xfnbp2s:focus-visible:not(#\#):not(#\#):not(#\#){clip:auto}
++  .x153f7d5:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){clip-path:inset(0 0 0 max(0px,min(var(--step-connector-gap,0px),var(--spacing-2))))}
++  .x7cmjge:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){clip-path:inset(0 max(0px,min(var(--step-connector-gap,0px),var(--spacing-2))) 0 0)}
++  .x10wafsz:focus-within:not(#\#):not(#\#):not(#\#){clip-path:none}
++  .xx1nkik:is([aria-disabled="true"]):not(#\#):not(#\#):not(#\#){color:var(--color-icon-disabled)}
++  .xy5bzlh.xy5bzlh:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){color:var(--color-icon-primary)}
++  .x1io8s0o:is([aria-pressed="true"]):not(#\#):not(#\#):not(#\#){color:var(--color-icon-secondary)}
++  .x9o1np9.x9o1np9:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){color:var(--color-text-primary)}
++  .x16khyan:is(:disabled,[aria-disabled="true"]):not(#\#):not(#\#):not(#\#){cursor:default}
++  .xvivl9a:is([aria-disabled="true"]):not(#\#):not(#\#):not(#\#){cursor:default}
++  .x1594u6p:is([data-astryx-reordering] *):not(#\#):not(#\#):not(#\#){cursor:grabbing}
++  .x5qf8wv:is([data-zoom-dragging]):not(#\#):not(#\#):not(#\#){cursor:grabbing}
++  .x1kjnscg:is([data-lightbox-over-photo]):not(#\#):not(#\#):not(#\#){cursor:zoom-in}
++  .x1y40yee:popover-open:not(#\#):not(#\#):not(#\#){display:flex}
++  .xl3jo06:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){float:left}
++  .x1vjmz92:is([aria-pressed="true"]):not(#\#):not(#\#):not(#\#){forced-color-adjust:none}
++  .x14ej1m0:placeholder-shown:focus:not(:read-only):not(#\#):not(#\#):not(#\#){margin-inline-end:calc(-1 * 2px)}
++  .x1rq9t4t:placeholder-shown:is(:not(:focus), :read-only):not(#\#):not(#\#):not(#\#){margin-inline-start:calc(-1 * var(--spacing-1))}
++  .x17xqekc:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to left,transparent 0%,rgba(0,0,0,.3) 2px,black var(--spacing-1))}
++  .x1nwey30:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to left,transparent var(--_tab-strip-bleed),black calc(var(--_tab-strip-bleed) + var(--spacing-8)))}
++  .x8ulde1:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.3) 2px,black var(--spacing-1))}
++  .x1rxa4r8:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to right,transparent var(--_tab-strip-bleed),black calc(var(--_tab-strip-bleed) + var(--spacing-8)))}
++  .x1f22jp:focus-visible:not(#\#):not(#\#):not(#\#){mask-image:none}
++  .x16lv2iq:not([stylex-hack]) > :is(img, video):not(#\#):not(#\#):not(#\#){object-fit:contain}
++  .x492jj3:not([stylex-hack]) > :is(img, video):not(#\#):not(#\#):not(#\#){object-fit:cover}
++  .x1euntei:focus-within:not(#\#):not(#\#):not(#\#){opacity:1}
++  .x25t5g8:focus-visible:not(#\#):not(#\#):not(#\#){opacity:1}
++  .xof6bs:is(th:hover *):not(#\#):not(#\#):not(#\#){opacity:1}
++  .xofkqq2:popover-open:not(#\#):not(#\#):not(#\#){opacity:1}
++  .x1e0x2sz:focus-visible:not(#\#):not(#\#):not(#\#){outline-color:var(--color-error)}
++  .xx47ajj:focus-visible:not(#\#):not(#\#):not(#\#){outline-color:var(--focus-outline-color)}
++  .x7s97pk:focus-visible:not(#\#):not(#\#):not(#\#){outline-offset:2px}
++  .xyk55c9:focus-visible:not(#\#):not(#\#):not(#\#){outline-offset:calc(-1 * (var(--focus-outline-width) + var(--border-width)))}
++  .x1nw7mhf:focus-visible:not(#\#):not(#\#):not(#\#){outline-offset:calc(-1 * var(--focus-outline-width))}
++  .x1l5jwag:focus-visible:not(#\#):not(#\#):not(#\#){outline-offset:calc(0px - var(--focus-outline-width))}
++  .x13aywxo:focus-visible:not(#\#):not(#\#):not(#\#){outline-offset:var(--button-focus-offset)}
++  .x1vwwbsn:focus-visible:not(#\#):not(#\#):not(#\#){outline-offset:var(--focus-outline-offset)}
++  .x1jhp3zv:focus-visible:not(#\#):not(#\#):not(#\#){outline-style:var(--focus-outline-style)}
++  .x1vidyx5:focus-visible:not(#\#):not(#\#):not(#\#){outline-width:var(--focus-outline-width)}
++  .x17h5b6w:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){padding-inline-end:env(safe-area-inset-left,0px)}
++  .x1n6uwha:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){padding-inline-end:max(var(--spacing-4),env(safe-area-inset-left,0px))}
++  .xtjjor6:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){padding-inline-end:var(--astryx-dialog-padding-inline-end,var(--astryx-dialog-padding-inline,var(--astryx-dialog-padding,max(var(--spacing-4),env(safe-area-inset-left,0px)))))}
++  .x1jwxvv4:placeholder-shown:is(:not(:focus), :read-only):not(#\#):not(#\#):not(#\#){padding-inline-start:0}
++  .xqbmqmu:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){padding-inline-start:env(safe-area-inset-right,0px)}
++  .x19efkpl:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){padding-inline-start:max(var(--spacing-4),env(safe-area-inset-right,0px))}
++  .x1i7f2ot:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){padding-inline-start:var(--astryx-dialog-padding-inline-start,var(--astryx-dialog-padding-inline,var(--astryx-dialog-padding,max(var(--spacing-4),env(safe-area-inset-right,0px)))))}
++  .xbt4iw:focus-within:not(#\#):not(#\#):not(#\#){pointer-events:auto}
++  .xs5wpqw:focus-visible:not(#\#):not(#\#):not(#\#){position:relative}
++  .xo74pv5:focus-within:not(#\#):not(#\#):not(#\#){position:static}
++  .x1g2qjg4:active:not(:has([aria-expanded="true"])):not(#\#):not(#\#):not(#\#){transform:scale(.98)}
++  .x1u44piu.x1u44piu:active:where(:not(:disabled,[aria-disabled="true"],[aria-expanded="true"][aria-haspopup]:not([aria-haspopup="false"]))):not(#\#):not(#\#):not(#\#){transform:scale(.98)}
++  .xaafvuh:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:scaleX(-1) rotate(0deg)}
++  .x1nxqau:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:scaleX(-1) rotate(90deg)}
++  .xgtlewx:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:scaleX(-1)}
++  .x10fxb7p:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:translate(-25%,25%)}
++  .xqgnvz5:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:translate(-50%,50%)}
++  .xoffwj3:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:translate(50%,-50%)}
++  .x1df3fe5:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:translateX(-100%)}
++  .xttggg:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:translateX(100%)}
++  .x1nyx83j:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:translateX(50%)}
++  .x1pcv4gy:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:translateX(calc(-1 * calc(100cqi - 50cqb - 50%)))}
++  .x820w0f:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:translateX(calc(-1 * calc(50cqb - 50%)))}
++  .x9cjr8z:popover-open:not(#\#):not(#\#):not(#\#){transform:translateY(0)}
++  .x1c34a00:is([data-zoom-dismissing]):not(#\#):not(#\#):not(#\#){z-index:1}
++  .x1pc0aet:focus-within:not(#\#):not(#\#):not(#\#){z-index:2}
++  .xf5goe6.xf5goe6:where(.astryx-input-group > [data-astryx-input-group-item]):focus-visible:not(#\#):not(#\#):not(#\#){z-index:2}
++  .x151j4nw:has(input[aria-disabled="true"]:focus-visible):not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px var(--color-accent-muted)}
++  .xwmge8v:has(> [aria-disabled="true"]:focus-visible):not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px var(--color-accent-muted)}
++  .xxsos93:has(input:focus):not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px var(--color-accent-muted)}
++  .x1btxeh5:has(input:focus-visible):not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px var(--color-accent)}
++  .xsw3flo:has(> div > .astryx-layout-content):not(#\#):not(#\#):not(#\#){container-type:inline-size}
++  .x6ptruj:has(~ [data-astryx-submenu-host] > [data-astryx-submenu-regions="view"]:not([hidden])):not(#\#):not(#\#):not(#\#){display:none}
++  .x57zk0b:has(> .astryx-overflow-list):not(#\#):not(#\#):not(#\#){flex-basis:0%}
++  .xrcub7i:has(> [data-astryx-edge-comp]:first-child):not(#\#):not(#\#):not(#\#){flex-basis:var(--x-1x09wtl)}
++  .xwycnqi:has(> [data-astryx-edge-comp]:first-child):has(> [data-astryx-edge-comp]:last-child):not(#\#):not(#\#):not(#\#){flex-basis:var(--x-bzn8up)}
++  .x4k7xt0:has(> [data-astryx-edge-comp]:last-child):not(#\#):not(#\#):not(#\#){flex-basis:var(--x-ggj8vv)}
++  .x870v7t:has(> .astryx-overflow-list):not(#\#):not(#\#):not(#\#){flex-grow:1}
++  .x1uad18n:has(> .astryx-overflow-list):not(#\#):not(#\#):not(#\#){flex-grow:1000000}
++  .x6npk1m:has(> .astryx-overflow-list):not(#\#):not(#\#):not(#\#){flex-wrap:nowrap}
++  .x92e2el:has(> [data-astryx-edge-comp]:last-child):not(#\#):not(#\#):not(#\#){margin-inline-end:var(--x-4drmnv)}
++  .x1kftj4p:has(> [data-astryx-edge-comp]:first-child):not(#\#):not(#\#):not(#\#){margin-inline-start:var(--x-126w13d)}
++  .x1sgrtkh:has(> [data-astryx-focus-owner]:focus-visible, > [data-astryx-focus-owner="group"] > [data-astryx-focus-owner]:focus-visible):not(#\#):not(#\#):not(#\#){outline-color:var(--focus-outline-color)}
++  .x1uy843r:has(:focus-visible):not(#\#):not(#\#):not(#\#){outline-color:var(--focus-outline-color)}
++  .x4jz7i8:has(> [role="combobox"]:focus-visible):not(#\#):not(#\#):not(#\#){outline-color:var(--focus-outline-color)}
++  .xf6o5tz:has(:focus-visible:not([data-astryx-own-ring])):not(#\#):not(#\#):not(#\#){outline-color:var(--focus-outline-color)}
++  .xobxmqy:has(> :first-child:focus-visible):not(#\#):not(#\#):not(#\#){outline-color:var(--focus-outline-color)}
++  .x1fz9cfn:has(> [role="combobox"]:focus-visible):not(#\#):not(#\#):not(#\#){outline-offset:var(--focus-outline-offset)}
++  .x1jumodi:has(:focus-visible):not(#\#):not(#\#):not(#\#){outline-offset:var(--focus-outline-offset)}
++  .x2vr5qc:has(> :first-child:focus-visible):not(#\#):not(#\#):not(#\#){outline-offset:var(--focus-outline-offset)}
++  .x7dehhw:has(:focus-visible:not([data-astryx-own-ring])):not(#\#):not(#\#):not(#\#){outline-offset:var(--focus-outline-offset)}
++  .xxrcyt7:has(> [data-astryx-focus-owner]:focus-visible, > [data-astryx-focus-owner="group"] > [data-astryx-focus-owner]:focus-visible):not(#\#):not(#\#):not(#\#){outline-offset:var(--focus-outline-offset)}
++  .x151uj7h:has(> [role="combobox"]:focus-visible):not(#\#):not(#\#):not(#\#){outline-style:var(--focus-outline-style)}
++  .x1kcvfb1:has(:focus-visible:not([data-astryx-own-ring])):not(#\#):not(#\#):not(#\#){outline-style:var(--focus-outline-style)}
++  .xciu248:has(:focus-visible):not(#\#):not(#\#):not(#\#){outline-style:var(--focus-outline-style)}
++  .xfd04fr:has(> :first-child:focus-visible):not(#\#):not(#\#):not(#\#){outline-style:var(--focus-outline-style)}
++  .xjop9y1:has(> [data-astryx-focus-owner]:focus-visible, > [data-astryx-focus-owner="group"] > [data-astryx-focus-owner]:focus-visible):not(#\#):not(#\#):not(#\#){outline-style:var(--focus-outline-style)}
++  .x11j6mr8:has(:focus-visible):not(#\#):not(#\#):not(#\#){outline-width:var(--focus-outline-width)}
++  .x1f8uy6n:has(:focus-visible:not([data-astryx-own-ring])):not(#\#):not(#\#):not(#\#){outline-width:var(--focus-outline-width)}
++  .x1ufq04b:has(> [role="combobox"]:focus-visible):not(#\#):not(#\#):not(#\#){outline-width:var(--focus-outline-width)}
++  .xmmisi4:has(> :first-child:focus-visible):not(#\#):not(#\#):not(#\#){outline-width:var(--focus-outline-width)}
++  .xt6iir6:has(> [data-astryx-focus-owner]:focus-visible, > [data-astryx-focus-owner="group"] > [data-astryx-focus-owner]:focus-visible):not(#\#):not(#\#):not(#\#){outline-width:var(--focus-outline-width)}
++  .xxdn8bs:has(> div > .astryx-layout-content):not(#\#):not(#\#):not(#\#){padding-inline-end:max(0px,calc((100% - var(--layout-content-width)) / 2))}
++  .xmnmr5y:has(.astryx-nav-icon):not(#\#):not(#\#):not(#\#){padding-inline-start:0}
++  .x1vvd0s7:has(> div > .astryx-layout-content):not(#\#):not(#\#):not(#\#){padding-inline-start:max(0px,calc((100% - var(--layout-content-width)) / 2))}
++  .xhu4vej:has([aria-expanded="true"]):not(#\#):not(#\#):not(#\#){transition-property:background-image,background-color,color,opacity}
++  .x3x83r7:has(:focus-visible):not(#\#):not(#\#):not(#\#){z-index:2}
++  .x1v34wvp:dir(rtl):not(#\#):not(#\#):not(#\#){border-end-end-radius:max(0px,calc(var(--_dropdown-menu-radius-end-end,var(--_dropdown-menu-radius-bottom-left,var(--_dropdown-menu-radius,var(--spacing-2)))) - var(--_dropdown-menu-padding,var(--spacing-1))))}
++  .xb6b8hi:dir(rtl):not(#\#):not(#\#):not(#\#){border-end-start-radius:max(0px,calc(var(--_dropdown-menu-radius-end-start,var(--_dropdown-menu-radius-bottom-right,var(--_dropdown-menu-radius,var(--spacing-2)))) - var(--_dropdown-menu-padding,var(--spacing-1))))}
++  .x7vg3tk:dir(rtl):not(#\#):not(#\#):not(#\#){border-start-end-radius:max(0px,calc(var(--_dropdown-menu-radius-start-end,var(--_dropdown-menu-radius-top-left,var(--_dropdown-menu-radius,var(--spacing-2)))) - var(--_dropdown-menu-padding,var(--spacing-1))))}
++  .x13kg4je:dir(rtl):not(#\#):not(#\#):not(#\#){border-start-start-radius:max(0px,calc(var(--_dropdown-menu-radius-start-start,var(--_dropdown-menu-radius-top-right,var(--_dropdown-menu-radius,var(--spacing-2)))) - var(--_dropdown-menu-padding,var(--spacing-1))))}
++  .xiw03rd:dir(rtl):not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to left,transparent var(--_scroll-fade-start-0),black var(--_scroll-fade-start-1),black calc(100% - var(--_scroll-fade-end-1)),transparent calc(100% - var(--_scroll-fade-end-0)))}
++  .xbw113y:dir(rtl):not(#\#):not(#\#):not(#\#){transform:translateX(-100%)}
++  .x1eqdj8u:dir(rtl):not(#\#):not(#\#):not(#\#){transform:translateX(100%)}
++  .x13s8k5t:dir(rtl):not(#\#):not(#\#):not(#\#){transform:translateX(calc(100% - var(--_progress-bar-fill,0%)))}
++  .x8re4u:dir(rtl):not(#\#):not(#\#):not(#\#){translate:calc(-10px - var(--_slider-fill-start) * (100cqi - 20px)) 0}
++  .x1pq48qv:dir(rtl):not(#\#):not(#\#):not(#\#){translate:calc(100cqi - (var(--_slider-fill-end) - var(--_slider-fill-start)) * (100cqi - 20px)) 0}
++  .x107x6cy:dir(rtl):not(#\#):not(#\#):not(#\#){translate:calc(100cqi - 10px - var(--_slider-fill-end) * (100cqi - 20px)) 0}
++  .xis8qvo:dir(rtl):not(#\#):not(#\#):not(#\#){translate:calc(var(--_slider-progress) * (20px - 100cqi)) 0}
++  .x1xrp5p4:first-child:not(#\#):not(#\#):not(#\#){border-end-start-radius:var(--radius-element)}
++  .xyf0ibl:first-child:not(#\#):not(#\#):not(#\#){border-inline-start-style:none}
++  .x1pjv70x:first-child:not(#\#):not(#\#):not(#\#){border-inline-start-width:0}
++  .xn58dd1:first-child:not(#\#):not(#\#):not(#\#){border-start-end-radius:var(--_list-corner-start-end,0px)}
++  .x3s3gbr:first-child:not(#\#):not(#\#):not(#\#){border-start-end-radius:var(--container-corner-start-end,0px)}
++  .x2qxyot:first-child:not(#\#):not(#\#):not(#\#){border-start-end-radius:var(--radius-element)}
++  .x1i0qwsa:first-child:not(#\#):not(#\#):not(#\#){border-start-start-radius:var(--_list-corner-start-start,0px)}
++  .x1pf40mn:first-child:not(#\#):not(#\#):not(#\#){border-start-start-radius:var(--container-corner-start-start,0px)}
++  .x8eehn2:first-child:not(#\#):not(#\#):not(#\#){border-start-start-radius:var(--radius-element)}
++  .x1pwwqoy:first-child:not(#\#):not(#\#):not(#\#){margin-inline-start:0}
++  .x5uh4xs:first-child:not(#\#):not(#\#):not(#\#){padding-inline-start:max(var(--container-padding-inline-start,var(--spacing-2)),var(--spacing-2))}
++  .x9bi00s:first-child:not(#\#):not(#\#):not(#\#){padding-inline-start:max(var(--container-padding-inline-start,var(--spacing-3)),var(--spacing-2))}
++  .x18c6q21:first-child:not(#\#):not(#\#):not(#\#){padding-inline-start:max(var(--container-padding-inline-start,var(--spacing-4)),var(--spacing-2))}
++  .x1gz0w9x:last-child:not(#\#):not(#\#):not(#\#){border-end-end-radius:var(--_list-corner-end-end,0px)}
++  .x5vugwh:last-child:not(#\#):not(#\#):not(#\#){border-end-end-radius:var(--container-corner-end-end,0px)}
++  .x747jw7:last-child:not(#\#):not(#\#):not(#\#){border-end-end-radius:var(--radius-element)}
++  .xmitzzi:last-child:not(#\#):not(#\#):not(#\#){border-end-start-radius:var(--_list-corner-end-start,0px)}
++  .xr4wx9:last-child:not(#\#):not(#\#):not(#\#){border-end-start-radius:var(--container-corner-end-start,0px)}
++  .x1qlsc9e:last-child:not(#\#):not(#\#):not(#\#){border-inline-end-width:0}
++  .x19mtlqq:last-child:not(#\#):not(#\#):not(#\#){border-inline-start-width:0}
++  .x11xp8u1:last-child:not(#\#):not(#\#):not(#\#){border-start-end-radius:var(--radius-element)}
++  .xf9a2z1:last-child:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--_table-edge-inline-end)}
++  .x189zj9d:nth-child(even of :not([data-expansion-panel])):not(#\#):not(#\#):not(#\#){background-color:var(--color-background-muted)}
++  .x1qa286i:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#){border-end-end-radius:var(--radius-element)}
++  .x1muvjzw:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#){border-end-start-radius:var(--radius-element)}
++  .x1ursdma:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#){border-start-end-radius:var(--radius-element)}
++  .xjl7jj:empty:not(#\#):not(#\#):not(#\#){display:none}
++  .x1e0d1ib:empty:not(#\#):not(#\#):not(#\#){padding-inline-start:0}
++  .x1yc0pmc:dir(rtl):focus-visible:not(#\#):not(#\#):not(#\#){mask-image:none}
++  .x1p2z2pi:focus:not(#\#):not(#\#):not(#\#){background-color:var(--_menu-row-focus-paint,var(--color-overlay-hover))}
++  .x1c52tdz:focus:not(#\#):not(#\#):not(#\#){background-color:var(--color-overlay-hover)}
++  .x1rsz1da:focus:not(#\#):not(#\#):not(#\#){clip-path:none}
++  .xb52w99:focus:not(#\#):not(#\#):not(#\#){display:flex}
++  .xodanix:focus:not(#\#):not(#\#):not(#\#){inset-inline-start:var(--spacing-2)}
++  .x1xrnuwo:focus:not(#\#):not(#\#):not(#\#){position:fixed}
++  .xv7k90b:focus:not(#\#):not(#\#):not(#\#){position:relative}
++  .x1hbpcn8:focus:not(#\#):not(#\#):not(#\#){white-space:normal}
++  .xjtnuge:active:not(#\#):not(#\#):not(#\#){background-color:var(--color-neutral)}
++  .xuqm82a:active:not(#\#):not(#\#):not(#\#){background-image:none}
++  .x1pdlv7q:active:not(#\#):not(#\#):not(#\#){transform:none}
++  @media (pointer: coarse){.xe52lmr.xe52lmr:not(#\#):not(#\#):not(#\#){-webkit-tap-highlight-color:transparent}}
++  @media (max-width: 480px){.x1q32nj3.x1q32nj3:not(#\#):not(#\#):not(#\#){align-items:stretch}}
++  @media (prefers-reduced-motion: reduce){.x14q22ui.x14q22ui:not(#\#):not(#\#):not(#\#){animation-delay:0s}}
++  @media (prefers-reduced-motion: reduce){.x4q6aw4.x4q6aw4:not(#\#):not(#\#):not(#\#){animation-direction:alternate}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.x1jq6yc9.x1jq6yc9:not(#\#):not(#\#):not(#\#){animation-duration:.2s}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.x10got5w.x10got5w:not(#\#):not(#\#):not(#\#){animation-duration:200ms}}
++  @media (prefers-reduced-motion: reduce){.x14hxw50.x14hxw50:not(#\#):not(#\#):not(#\#){animation-duration:calc(3s * 100)}}
++  @media (prefers-reduced-motion: reduce){.x1p2ibn3.x1p2ibn3:not(#\#):not(#\#):not(#\#){animation-duration:var(--_progress-bar-pulse)}}
++  @media ((prefers-reduced-motion: reduce) and (not (pointer: coarse)) and (not (prefers-reduced-motion: reduce))) or ((prefers-reduced-motion: reduce) and (not (pointer: coarse)) and (not (pointer: coarse))){.x2g3n7u.x2g3n7u:not(#\#):not(#\#):not(#\#){animation-name:none}}
++  @media (prefers-reduced-motion: reduce) and (not (pointer: coarse)){.xtuz6mp.xtuz6mp:not(#\#):not(#\#):not(#\#){animation-name:none}}
++  @media (prefers-reduced-motion: reduce){.x1aquc0h.x1aquc0h:not(#\#):not(#\#):not(#\#){animation-name:none}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.xaqowwx.xaqowwx:not(#\#):not(#\#):not(#\#){animation-name:x12p7u8f-B}}
++  @media ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not (prefers-reduced-motion: reduce))) or ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not ((not (pointer: coarse))))){.x6mpr79.x6mpr79:not(#\#):not(#\#):not(#\#){animation-name:x18re5ia-B}}
++  @media (prefers-reduced-motion: reduce){.xfqa98z.xfqa98z:not(#\#):not(#\#):not(#\#){animation-name:xml828b-B}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.xr5m3f0.xr5m3f0:not(#\#):not(#\#):not(#\#){animation-timing-function:cubic-bezier(.42,0,.58,1)}}
++  @media (prefers-reduced-motion: reduce){.x10xcq22.x10xcq22:not(#\#):not(#\#):not(#\#){animation-timing-function:var(--_progress-bar-pulse-curve)}}
++  @media (forced-colors: active){.x9yvj25.x9yvj25:not(#\#):not(#\#):not(#\#){background-color:Canvas}}
++  @media (forced-colors: active){.xwvh9j7.xwvh9j7:not(#\#):not(#\#):not(#\#){background-color:CanvasText}}
++  @media (prefers-contrast: more) and (not (forced-colors: active)){.x1j0df82.x1j0df82:not(#\#):not(#\#):not(#\#){background-color:color-mix(in srgb,var(--color-skeleton),var(--color-text-primary) 30%)}}
++  @media (forced-colors: active){.x1o55y2u.x1o55y2u:not(#\#):not(#\#):not(#\#){background-color:GrayText}}
++  @media (forced-colors: active){.x1jzqe4.x1jzqe4:not(#\#):not(#\#):not(#\#){background-color:Highlight}}
++  @media (forced-colors: active){.x1sir5s4.x1sir5s4:not(#\#):not(#\#):not(#\#){background-color:HighlightText}}
++  @media (hover: hover){.x150ydqw.x150ydqw:not(#\#):not(#\#):not(#\#){background-color:transparent}}
++  @media (forced-colors: active){.xhdp0qd.xhdp0qd:not(#\#):not(#\#):not(#\#){border-inline-end-color:ButtonText}}
++  @media (forced-colors: active)

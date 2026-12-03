@@ -1,0 +1,697 @@
+{.x1x0u81l.x1x0u81l:not(#\#):not(#\#):not(#\#){border-inline-end-color:CanvasText}}
++  @media (forced-colors: active){.xf1j0q2.xf1j0q2:not(#\#):not(#\#):not(#\#){border-inline-end-style:solid}}
++  @media (forced-colors: active){.xmzn1mo.xmzn1mo:not(#\#):not(#\#):not(#\#){border-inline-end-width:1px}}
++  @media (forced-colors: active){.x1hbxdp3.x1hbxdp3:not(#\#):not(#\#):not(#\#){border-inline-start-color:ButtonText}}
++  @media (forced-colors: active){.xjslfuv.xjslfuv:not(#\#):not(#\#):not(#\#){border-inline-start-color:CanvasText}}
++  @media (forced-colors: active){.x1gbqego.x1gbqego:not(#\#):not(#\#):not(#\#){border-inline-start-style:solid}}
++  @media (forced-colors: active){.xjg5lhu.xjg5lhu:not(#\#):not(#\#):not(#\#){border-inline-start-width:1px}}
++  @media not all and (min-width: 1024px){.x16174yq.x16174yq:not(#\#):not(#\#):not(#\#){border-start-start-radius:0}}
++  @media not all and (min-width: 1280px){.x5asj52.x5asj52:not(#\#):not(#\#):not(#\#){border-start-start-radius:0}}
++  @media not all and (min-width: 1536px){.xnnrhfx.xnnrhfx:not(#\#):not(#\#):not(#\#){border-start-start-radius:0}}
++  @media not all and (min-width: 640px){.xctd0pb.xctd0pb:not(#\#):not(#\#):not(#\#){border-start-start-radius:0}}
++  @media not all and (min-width: 768px){.xc4oep8.xc4oep8:not(#\#):not(#\#):not(#\#){border-start-start-radius:0}}
++  @media (hover: none) and (update: slow){.xgrch5n.xgrch5n:not(#\#):not(#\#):not(#\#){color:blue}}
++  @media (forced-colors: active){.xs5hli.xs5hli:not(#\#):not(#\#):not(#\#){color:CanvasText}}
++  @media (forced-colors: active){.x1xt8qih.x1xt8qih:not(#\#):not(#\#):not(#\#){color:currentColor}}
++  @media (forced-colors: active){.x1bhcspo.x1bhcspo:not(#\#):not(#\#):not(#\#){color:GrayText}}
++  @media (forced-colors: active){.x1k5gbb1.x1k5gbb1:not(#\#):not(#\#):not(#\#){color:HighlightText}}
++  @media (hover: hover) and (update: fast){.xx9zy8s.xx9zy8s:not(#\#):not(#\#):not(#\#){color:red}}
++  @media (max-width: 480px){.xedohl4.xedohl4:not(#\#):not(#\#):not(#\#){display:flex}}
++  @media (hover: hover){.xqwu39o.xqwu39o:not(#\#):not(#\#):not(#\#){display:flex}}
++  @media (pointer: coarse){.xhj50sb.xhj50sb:not(#\#):not(#\#):not(#\#){display:none}}
++  @media not all and (min-width: 1024px){.xjzer9l.xjzer9l:not(#\#):not(#\#):not(#\#){display:none}}
++  @media not all and (min-width: 1280px){.x1bwilkz.x1bwilkz:not(#\#):not(#\#):not(#\#){display:none}}
++  @media not all and (min-width: 1536px){.x1q9a9pi.x1q9a9pi:not(#\#):not(#\#):not(#\#){display:none}}
++  @media not all and (min-width: 640px){.x1d592f6.x1d592f6:not(#\#):not(#\#):not(#\#){display:none}}
++  @media not all and (min-width: 768px){.xgs58o8.xgs58o8:not(#\#):not(#\#):not(#\#){display:none}}
++  @media (max-width: 480px){.x1rpgqan.x1rpgqan:not(#\#):not(#\#):not(#\#){flex-direction:column}}
++  @media (pointer: coarse){.x16m5fjt.x16m5fjt:not(#\#):not(#\#):not(#\#){inset-inline-end:calc(50cqb - var(--_switch-thumb-width,16px) / 2)}}
++  @media (pointer: coarse){.xwqqzpe.xwqqzpe:not(#\#):not(#\#):not(#\#){inset-inline-end:calc(50cqb - var(--_switch-thumb-width,20px) / 2)}}
++  @media (pointer: coarse){.xskqmzm.xskqmzm:not(#\#):not(#\#):not(#\#){inset-inline-start:auto}}
++  @media (pointer: coarse){.x1mhib4p.x1mhib4p:not(#\#):not(#\#):not(#\#){inset-inline-start:calc(50cqb - var(--_switch-thumb-width,14px) / 2)}}
++  @media (pointer: coarse){.x1nnvw05.x1nnvw05:not(#\#):not(#\#):not(#\#){inset-inline-start:calc(50cqb - var(--_switch-thumb-width,16px) / 2)}}
++  @media (pointer: coarse){.xsmms64.xsmms64:not(#\#):not(#\#):not(#\#){isolation:isolate}}
++  @media (pointer: coarse){.x1jymrmb.x1jymrmb:not(#\#):not(#\#):not(#\#){margin-inline-start:auto}}
++  @media (pointer: coarse){.x24kw6c.x24kw6c:not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to right,transparent var(--_scroll-fade-start-0),black var(--_scroll-fade-start-1),black calc(100% - var(--_scroll-fade-end-1)),transparent calc(100% - var(--_scroll-fade-end-0)))}}
++  @media (forced-colors: active){.x1fww0mx.x1fww0mx:not(#\#):not(#\#):not(#\#){mask-image:none}}
++  @media (hover: none) and (update: slow){.x60ulxu.x60ulxu:not(#\#):not(#\#):not(#\#){opacity:.5}}
++  @media (hover: hover) and (update: fast){.xb7mq82.xb7mq82:not(#\#):not(#\#):not(#\#){opacity:0}}
++  @media (pointer: coarse){.x17di44q.x17di44q:not(#\#):not(#\#):not(#\#){opacity:0}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.x1m67veq.x1m67veq:not(#\#):not(#\#):not(#\#){opacity:0}}
++  @media (forced-colors: active){.x1tbh5bv.x1tbh5bv:not(#\#):not(#\#):not(#\#){opacity:1}}
++  @media (pointer: coarse){.xozvky.xozvky:not(#\#):not(#\#):not(#\#){order:1}}
++  @media (forced-colors: active){.x3teovq.x3teovq:not(#\#):not(#\#):not(#\#){outline-color:CanvasText}}
++  @media (forced-colors: active){.xryqv0t.xryqv0t:not(#\#):not(#\#):not(#\#){outline-color:GrayText}}
++  @media (forced-colors: active){.x1x84bn5.x1x84bn5:not(#\#):not(#\#):not(#\#){outline-color:Highlight}}
++  @media (forced-colors: active){.xvr1dqx.xvr1dqx:not(#\#):not(#\#):not(#\#){outline-offset:-1px}}
++  @media (forced-colors: active){.x815t2r.x815t2r:not(#\#):not(#\#):not(#\#){outline-style:solid}}
++  @media (forced-colors: active){.xcthrzx.xcthrzx:not(#\#):not(#\#):not(#\#){outline-width:1px}}
++  @media (forced-colors: active){.x1xvue0r.x1xvue0r:not(#\#):not(#\#):not(#\#){outline-width:var(--border-width)}}
++  @media (pointer: coarse){.x1r3kph8.x1r3kph8:not(#\#):not(#\#):not(#\#){padding-inline-end:var(--astryx-number-input-padding-inline-end,var(--astryx-number-input-padding-inline,var(--astryx-number-input-padding,var(--spacing-2))))}}
++  @media (pointer: coarse){.x1bjav06.x1bjav06:not(#\#):not(#\#):not(#\#){pointer-events:none}}
++  @media (pointer: coarse){.x8imsj1.x8imsj1:not(#\#):not(#\#):not(#\#){position:absolute}}
++  @media (pointer: coarse){.xrxqdxo.xrxqdxo:not(#\#):not(#\#):not(#\#){position:relative}}
++  @media (prefers-reduced-motion: reduce){.xg83hb1.xg83hb1:not(#\#):not(#\#):not(#\#){scroll-behavior:auto}}
++  @media (forced-colors: active){.xrih18v.xrih18v:not(#\#):not(#\#):not(#\#){scrollbar-color:auto}}
++  @media (pointer: coarse) and (not (forced-colors: active)){.xk8rjfv.xk8rjfv:not(#\#):not(#\#):not(#\#){scrollbar-color:auto}}
++  @media (forced-colors: active){.xlpb0hg.xlpb0hg:not(#\#):not(#\#):not(#\#){scrollbar-width:thin}}
++  @media (pointer: coarse){.x1xekgvp.x1xekgvp:not(#\#):not(#\#):not(#\#){touch-action:manipulation}}
++  @media (forced-colors: active){.x10rjfdt.x10rjfdt:not(#\#):not(#\#):not(#\#){transform:none}}
++  @media (pointer: coarse){.xhyyqqw.xhyyqqw:not(#\#):not(#\#):not(#\#){transform:none}}
++  @media (prefers-reduced-motion: reduce){.xuupxpy.xuupxpy:not(#\#):not(#\#):not(#\#){transform:none}}
++  @media (pointer: coarse){.x1xdvw9q.x1xdvw9q:not(#\#):not(#\#):not(#\#){transform:translate(calc(-50% + (var(--astryx-hit-inset-right,0px) - var(--astryx-hit-inset-left,0px)) / 2),calc(-50% + (var(--astryx-hit-inset-bottom,0px) - var(--astryx-hit-inset-top,0px)) / 2))}}
++  @media (pointer: coarse) and (not (forced-colors: active)){.x1ayxeub.x1ayxeub:not(#\#):not(#\#):not(#\#){transform:translateX(calc(max(var(--_progress-bar-fill,0%),var(--_progress-bar-min,0px)) - 100% + var(--_progress-bar-flip,0) * .01px))}}
++  @media (prefers-reduced-motion: reduce){.x1oe9tb1.x1oe9tb1:not(#\#):not(#\#):not(#\#){transform:translateY(0)}}
++  @media (prefers-reduced-motion: reduce){.x1k6wr6r.x1k6wr6r:not(#\#):not(#\#):not(#\#){transition-delay:0s,0s}}
++  @media (prefers-reduced-motion: reduce){.xwgk2z2.xwgk2z2:not(#\#):not(#\#):not(#\#){transition-delay:var(--_reveal-delay-reduced,0s,0s)}}
++  @media (prefers-reduced-motion: reduce){.xsagj69.xsagj69:not(#\#):not(#\#):not(#\#){transition-duration:.01ms}}
++  @media (prefers-reduced-motion: reduce){.xzg1mie.xzg1mie:not(#\#):not(#\#):not(#\#){transition-duration:.01s}}
++  @media ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not (prefers-reduced-motion: reduce))) or ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not ((not (pointer: coarse))))){.xh0ie4q.xh0ie4q:not(#\#):not(#\#):not(#\#){transition-duration:.2s}}
++  @media (prefers-reduced-motion: reduce){.xsr0bmt.xsr0bmt:not(#\#):not(#\#):not(#\#){transition-duration:0s,0s}}
++  @media (((pointer: coarse) and (not (prefers-reduced-motion: reduce)) and (not (prefers-reduced-motion: reduce))) or ((pointer: coarse) and (not (prefers-reduced-motion: reduce)) and (not ((not (pointer: coarse)))))) or (((pointer: coarse) and (not (pointer: coarse)) and (not (prefers-reduced-motion: reduce))) or ((pointer: coarse) and (not (pointer: coarse)) and (not ((not (pointer: coarse)))))){.xouc37c.xouc37c:not(#\#):not(#\#):not(#\#){transition-duration:0s}}
++  @media ((prefers-reduced-motion: reduce) and (not (pointer: coarse)) and (not (prefers-reduced-motion: reduce))) or ((prefers-reduced-motion: reduce) and (not (pointer: coarse)) and (not (pointer: coarse))){.xo2sced.xo2sced:not(#\#):not(#\#):not(#\#){transition-duration:0s}}
++  @media ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not (prefers-reduced-motion: reduce))) or ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not ((not (pointer: coarse))))){.xzwa1y6.xzwa1y6:not(#\#):not(#\#):not(#\#){transition-duration:0s}}
++  @media (pointer: coarse){.xzyh0sv.xzyh0sv:not(#\#):not(#\#):not(#\#){transition-duration:0s}}
++  @media (prefers-reduced-motion: reduce) and (not (pointer: coarse)){.xuh6ohu.xuh6ohu:not(#\#):not(#\#):not(#\#){transition-duration:0s}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.x1r9o9eb.x1r9o9eb:not(#\#):not(#\#):not(#\#){transition-duration:0s}}
++  @media (prefers-reduced-motion: reduce){.x12w9bfk.x12w9bfk:not(#\#):not(#\#):not(#\#){transition-duration:0s}}
++  @media ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not (prefers-reduced-motion: reduce))) or ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not ((not (pointer: coarse))))){.x7jh41u.x7jh41u:not(#\#):not(#\#):not(#\#){transition-duration:200ms}}
++  @media (((pointer: coarse) and (not (prefers-reduced-motion: reduce)) and (not (prefers-reduced-motion: reduce))) or ((pointer: coarse) and (not (prefers-reduced-motion: reduce)) and (not (pointer: coarse)))) or (((pointer: coarse) and (not ((not (pointer: coarse)))) and (not (prefers-reduced-motion: reduce))) or ((pointer: coarse) and (not ((not (pointer: coarse)))) and (not (pointer: coarse)))){.x1k32oa2.x1k32oa2:not(#\#):not(#\#):not(#\#){transition-duration:calc(var(--_progress-bar-move,0s) * var(--_astryx-motion-tempo,1))}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.x18etpvv.x18etpvv:not(#\#):not(#\#):not(#\#){transition-duration:min(var(--duration-exit),.2s)}}
++  @media (pointer: coarse){.xiz4dsw.xiz4dsw:not(#\#):not(#\#):not(#\#){transition-property:none}}
++  @media (prefers-reduced-motion: reduce){.x4wkmsb.x4wkmsb:not(#\#):not(#\#):not(#\#){transition-property:none}}
++  @media (prefers-reduced-motion: reduce){.x3ya4ca.x3ya4ca:not(#\#):not(#\#):not(#\#){transition-property:opacity,overlay,display}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.x1xcegdw.x1xcegdw:not(#\#):not(#\#):not(#\#){transition-property:opacity}}
++  @media (forced-colors: active){.x18hto2h.x18hto2h:not(#\#):not(#\#):not(#\#){transition-property:width}}
++  @media (pointer: coarse){.x1s1rlkj.x1s1rlkj:not(#\#):not(#\#):not(#\#){transition-timing-function:cubic-bezier(.3,0,.6,.6)}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.x19dgjhz.x19dgjhz:not(#\#):not(#\#):not(#\#){transition-timing-function:cubic-bezier(.42,0,.58,1)}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.x15tucas.x15tucas:not(#\#):not(#\#):not(#\#){transition-timing-function:cubic-bezier(0.42, 0, 0.58, 1)}}
++  @media (pointer: coarse){.x1itqrb8.x1itqrb8:not(#\#):not(#\#):not(#\#){transition-timing-function:var(--_progress-bar-curve,linear)}}
++  @media (prefers-reduced-motion: reduce) and (pointer: coarse){.xro0fum.xro0fum:not(#\#):not(#\#):not(#\#){transition-timing-function:var(--ease-exit)}}
++  @media (forced-colors: active){.x1mfxj9n.x1mfxj9n:not(#\#):not(#\#):not(#\#){will-change:auto}}
++  @media (pointer: coarse){.x1xytu5a.x1xytu5a:not(#\#):not(#\#):not(#\#){z-index:1}}
++  @media (pointer: coarse){.x1e8ofxz.x1e8ofxz:not(#\#):not(#\#):not(#\#){z-index:2}}
++  .x1anq1lc.x1anq1lc:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:var(--color-overlay-pressed)}
++  .xzmimnh.xzmimnh:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:linear-gradient(var(--color-overlay-pressed),var(--color-overlay-pressed)),linear-gradient(var(--color-neutral),var(--color-neutral))}
++  .x7uyq82.x7uyq82:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:linear-gradient(var(--color-overlay-pressed),var(--color-overlay-pressed))}
++  @media (hover: hover) and (forced-colors: none){.xcgwt1n.xcgwt1n.xcgwt1n:where(.x1iwu4tg:hover *):not(#\#):not(#\#):not(#\#){background-color:color-mix(in srgb,var(--color-accent),var(--color-tint-hover) 15%)}}
++  @media (hover: hover){.x17srpfb.x17srpfb.x17srpfb:where(.x1odsvnm:hover *):not(#\#):not(#\#):not(#\#){background-color:color-mix(in srgb,var(--color-accent),var(--color-tint-hover) 15%)}}
++  @media (hover: hover) and (forced-colors: none){.x1a8ae7b.x1a8ae7b.x1a8ae7b:where(.x1iwu4tg:hover *):not(#\#):not(#\#):not(#\#){background-color:color-mix(in srgb,var(--color-background-gray),var(--color-tint-hover) 5%)}}
++  @media (hover: hover){.xeultfy.xeultfy.xeultfy:where(.x1odsvnm:hover *):not(#\#):not(#\#):not(#\#){background-color:color-mix(in srgb,var(--color-background-surface),var(--color-tint-hover) 5%)}}
++  @media (hover: hover){.xqxnq6d.xqxnq6d.xqxnq6d:where(.x1odsvnm:hover *):not(#\#):not(#\#):not(#\#){background-color:var(--color-background-muted)}}
++  @media (hover: hover){.x1pe4z86.x1pe4z86.x1pe4z86:where(.x-default-marker:hover *):not(#\#):not(#\#):not(#\#){background-color:var(--color-icon-primary)}}
++  @media (hover: hover){.x1a1zr74.x1a1zr74.x1a1zr74:where(.x1u3b27q:hover *):not(#\#):not(#\#):not(#\#){background-color:var(--color-overlay-hover)}}
++  @media (hover: hover){.x1t9gxa6.x1t9gxa6.x1t9gxa6:where(.x-default-marker:hover *):not(#\#):not(#\#):not(#\#){color:var(--color-text-primary)}}
++  @media (hover: hover){.xcwhr9z.xcwhr9z.xcwhr9z:where(.x84s7jz:hover *):not(#\#):not(#\#):not(#\#){opacity:1}}
++  @media (hover: hover){.x8ydxbz.x8ydxbz.x8ydxbz:where(.x84s7jz:hover *):not(#\#):not(#\#):not(#\#){pointer-events:auto}}
++  @media (hover: hover){.x17hxqr7.x17hxqr7.x17hxqr7:where(.x84s7jz:hover *):not(#\#):not(#\#):not(#\#){transform:translateY(0)}}
++  @media (hover: hover){.xneequu.xneequu.xneequu:where(.x84s7jz:hover *):not(#\#):not(#\#):not(#\#){visibility:visible}}
++  @media (pointer: coarse){.x1brxl7n.x1brxl7n.x1brxl7n:where(.x1u3b27q:active *):not(#\#):not(#\#):not(#\#){background-color:transparent}}
++  @media (hover: hover) and (not (pointer: coarse)){.xvy5t78.xvy5t78.xvy5t78:where(.x1u3b27q:active *):not(#\#):not(#\#):not(#\#){background-color:var(--color-overlay-pressed)}}
++  @media (forced-colors: none){.x1xm682w.x1xm682w.x1xm682w:where(.x1iwu4tg:active *):not(#\#):not(#\#):not(#\#){background-image:linear-gradient(var(--color-overlay-pressed),var(--color-overlay-pressed))}}
++  @supports (animation-timeline: view()){@media (prefers-reduced-motion: reduce){.x1pljy2o.x1pljy2o.x1pljy2o:not(#\#):not(#\#):not(#\#){animation-name:none}}}
++  @supports (animation-timeline: view()){@media (prefers-reduced-motion: reduce){.xk3h8ob.xk3h8ob.xk3h8ob:not(#\#):not(#\#):not(#\#){animation-name:xuvekqa-B}}}
++  @supports (-webkit-touch-callout: none){@media (pointer: coarse){.xf9zqsd.xf9zqsd.xf9zqsd:not(#\#):not(#\#):not(#\#){font-size:max(1rem,var(--text-body-size))}}}
++  @supports (-webkit-touch-callout: none){@media (pointer: coarse){.x1w61h2b.x1w61h2b.x1w61h2b:not(#\#):not(#\#):not(#\#){font-size:max(1rem,var(--text-label-size))}}}
++  @media (prefers-reduced-motion: reduce){.x1a94pi7.x1a94pi7:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){animation-name:xml828b-B}}
++  @media (hover: hover){.xvxo0qp.xvxo0qp.xvxo0qp:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:color-mix(in srgb,var(--color-accent),var(--color-tint-hover) 15%)}}
++  @media (forced-colors: active){.xjzh4q2.xjzh4q2:is([aria-pressed="true"]):not(#\#):not(#\#):not(#\#){background-color:Highlight}}
++  @media (hover: hover){.x1pfkqlk.x1pfkqlk.x1pfkqlk:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:transparent}}
++  @media (hover: hover){.x17hk9mh.x17hk9mh.x17hk9mh:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:var(--_menu-row-active-paint,var(--color-overlay-pressed))}}
++  @media (hover: hover){.xcu6dpe.xcu6dpe.xcu6dpe:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:var(--color-neutral)}}
++  @media (hover: hover){.xoevpu5.xoevpu5.xoevpu5:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:var(--color-overlay-hover)}}
++  @media (hover: hover){.xmvprkv.xmvprkv.xmvprkv:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:linear-gradient(var(--color-overlay-hover),var(--color-overlay-hover))}}
++  @media (hover: hover){.x1bm8j9m.x1bm8j9m.x1bm8j9m:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:none}}
++  @media (pointer: coarse){.x1xp12g4.x1xp12g4.x1xp12g4:where(.x1u3b27q[data-astryx-press="fading"] *):not(#\#):not(#\#):not(#\#){background-image:var(--_press-paint-image)}}
++  @media (pointer: coarse){.x80uhwv.x80uhwv.x80uhwv:where(.x1u3b27q[data-astryx-press="on"] *):not(#\#):not(#\#):not(#\#){background-image:var(--_press-paint-image)}}
++  @media (hover: hover){.x1telqz2.x1telqz2.x1telqz2:hover:not(:focus-within):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--color-accent) 20%,transparent)}}
++  @media (hover: hover){.x1v5wwkd.x1v5wwkd.x1v5wwkd:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--color-accent) 20%,transparent)}}
++  @media (hover: hover){.x1xqjsvb.x1xqjsvb.x1xqjsvb:hover:not(:focus-within):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--color-border-emphasized) 30%,transparent)}}
++  @media (hover: hover){.x1s17dad.x1s17dad.x1s17dad:hover:not(:focus-within):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:none}}
++  @media (hover: hover){.x1bgmis8.x1bgmis8.x1bgmis8:hover:not(:focus-within):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:var(--shadow-inset-error)}}
++  @media (hover: hover){.x8wp45d.x8wp45d.x8wp45d:hover:not(:focus-within):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:var(--shadow-inset-success)}}
++  @media (hover: hover){.x9156jc.x9156jc.x9156jc:hover:not(:focus-within):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:var(--shadow-inset-warning)}}
++  @media (hover: hover){.x1ymidup.x1ymidup.x1ymidup:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:var(--shadow-med)}}
++  @media (hover: hover){.xcunlro.xcunlro.xcunlro:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){color:color-mix(in srgb,var(--color-text-primary),var(--color-tint-hover) 15%)}}
++  @media (hover: hover){.x7jm8ul.x7jm8ul.x7jm8ul:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){color:color-mix(in srgb,var(--color-text-secondary),var(--color-tint-hover) 15%)}}
++  @media (forced-colors: active){.xhp0glu.xhp0glu:is([aria-pressed="true"]):not(#\#):not(#\#):not(#\#){color:HighlightText}}
++  @media (hover: hover){.x10ue8fs.x10ue8fs.x10ue8fs:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){color:var(--color-icon-primary)}}
++  @media (hover: hover){.xo5jvnm.xo5jvnm.xo5jvnm:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){color:var(--color-text-primary)}}
++  @media (hover: hover){.xg8kd7y.xg8kd7y.xg8kd7y:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){color:var(--link-hover-color,color-mix(in srgb,var(--color-text-accent),var(--color-tint-hover) 15%))}}
++  @media (pointer: coarse){.xrqzsdu.xrqzsdu:is([data-astryx-press="on"],[data-astryx-press="fading"]):not(#\#):not(#\#):not(#\#){isolation:auto}}
++  @media (pointer: coarse){.xif6eam.xif6eam:is([data-astryx-press="on"],[data-astryx-press="fading"]):not(#\#):not(#\#):not(#\#){isolation:isolate}}
++  @media (pointer: coarse){.x3eit0z.x3eit0z:focus-visible:not(#\#):not(#\#):not(#\#){mask-image:none}}
++  @media (pointer: coarse){.x1pxz8w1.x1pxz8w1:is([dir="rtl"] *):not(#\#):not(#\#):not(#\#){transform:none}}
++  @media (((pointer: coarse) and (not (prefers-reduced-motion: reduce)) and (not (prefers-reduced-motion: reduce))) or ((pointer: coarse) and (not (prefers-reduced-motion: reduce)) and (not ((not (pointer: coarse)))))) or (((pointer: coarse) and (not (pointer: coarse)) and (not (prefers-reduced-motion: reduce))) or ((pointer: coarse) and (not (pointer: coarse)) and (not ((not (pointer: coarse)))))){.x1pcrg6r.x1pcrg6r.x1pcrg6r:active:where(:not(:disabled,[aria-disabled="true"],[aria-expanded="true"][aria-haspopup]:not([aria-haspopup="false"]))):not(#\#):not(#\#):not(#\#){transform:scale(1)}}
++  @media ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not (prefers-reduced-motion: reduce))) or ((prefers-reduced-motion: reduce) and (pointer: coarse) and (not ((not (pointer: coarse))))){.xhr8rl2.xhr8rl2.xhr8rl2:active:where(:not(:disabled,[aria-disabled="true"],[aria-expanded="true"][aria-haspopup]:not([aria-haspopup="false"]))):not(#\#):not(#\#):not(#\#){transform:scale(1)}}
++  @media (pointer: coarse){.x182m0z6.x182m0z6:active:not(:has([aria-expanded="true"])):not(#\#):not(#\#):not(#\#){transform:scale(1)}}
++  @media (prefers-reduced-motion: reduce) and (not (pointer: coarse)){.x1ua7476.x1ua7476.x1ua7476:active:where(:not(:disabled,[aria-disabled="true"],[aria-expanded="true"][aria-haspopup]:not([aria-haspopup="false"]))):not(#\#):not(#\#):not(#\#){transform:scale(1)}}
++  @media (pointer: coarse){.x1mrddfy.x1mrddfy:is([data-astryx-press="on"],[data-astryx-press="fading"]):not(#\#):not(#\#):not(#\#){will-change:transform}}
++  .x1gmmbal.x1gmmbal:active:not(:first-child):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:0 calc(-1 * var(--border-width)) 0 0 var(--color-overlay-pressed),var(--_travelling-surface,0 0 transparent)}
++  @media (pointer: coarse){.x130plbu.x130plbu:dir(rtl):not(#\#):not(#\#):not(#\#){mask-image:linear-gradient(to left,transparent var(--_scroll-fade-start-0),black var(--_scroll-fade-start-1),black calc(100% - var(--_scroll-fade-end-1)),transparent calc(100% - var(--_scroll-fade-end-0)))}}
++  @media (forced-colors: active){.xjml3p3.xjml3p3:dir(rtl):not(#\#):not(#\#):not(#\#){mask-image:none}}
++  @media (forced-colors: active){.x1xwfpud.x1xwfpud:dir(rtl):not(#\#):not(#\#):not(#\#){transform:none}}
++  @media (pointer: coarse) and (not (forced-colors: active)){.x1rvio82.x1rvio82:dir(rtl):not(#\#):not(#\#):not(#\#){transform:translateX(calc(min(calc(100% - var(--_progress-bar-fill,0%)),calc(100% - var(--_progress-bar-min,0px))) - var(--_progress-bar-flip,0) * .01px))}}
++  @media (forced-colors: active){.x1jd14un.x1jd14un:first-child:not(#\#):not(#\#):not(#\#){border-inline-start-style:solid}}
++  @media (forced-colors: active){.xnvtw6h.xnvtw6h:first-child:not(#\#):not(#\#):not(#\#){border-inline-start-width:1px}}
++  @media (forced-colors: active){.xcy1b24.xcy1b24:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#){border-inline-end-color:ButtonText}}
++  @media (forced-colors: active){.x1nw5ucf.x1nw5ucf:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#){border-inline-end-color:CanvasText}}
++  @media (forced-colors: active){.x1nzwmfm.x1nzwmfm:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#){border-inline-end-style:solid}}
++  @media (forced-colors: active){.x1s1fdp0.x1s1fdp0:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#){border-inline-end-width:1px}}
++  @media (pointer: coarse){.x465lc8.x465lc8:dir(rtl):focus-visible:not(#\#):not(#\#):not(#\#){mask-image:none}}
++  @container (max-width: 399px){.x1alyx8p.x1alyx8p:not(#\#):not(#\#):not(#\#){flex-wrap:wrap}}
++  @media (forced-colors: active){.x1vo6n7o.x1vo6n7o:active:not(#\#):not(#\#):not(#\#){background-color:Highlight}}
++  @media (hover: hover){.x1otsd3y.x1otsd3y.x1otsd3y:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:linear-gradient(var(--color-overlay-hover),var(--color-overlay-hover)),linear-gradient(var(--color-neutral),var(--color-neutral))}}
++  @media (pointer: coarse){@media (forced-colors: active){.xn6jknh.xn6jknh.xn6jknh:not(#\#):not(#\#):not(#\#){mask-image:none}}}
++  @media (prefers-reduced-motion: reduce){@media (pointer: coarse){.x1qzunnh.x1qzunnh.x1qzunnh:not(#\#):not(#\#):not(#\#){transition-duration:.01s,.2s}}}
++  @media (forced-colors: active){@media (((pointer: coarse) and (not (prefers-reduced-motion: reduce)) and (not (prefers-reduced-motion: reduce))) or ((pointer: coarse) and (not (prefers-reduced-motion: reduce)) and (not (pointer: coarse)))) or (((pointer: coarse) and (not ((not (pointer: coarse)))) and (not (prefers-reduced-motion: reduce))) or ((pointer: coarse) and (not ((not (pointer: coarse)))) and (not (pointer: coarse)))){.x11y4s09.x11y4s09.x11y4s09:not(#\#):not(#\#):not(#\#){transition-duration:0s}}}
++  @media (pointer: coarse){.x1s5nr2v.x1s5nr2v.x1s5nr2v:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:transparent}}
++  @media (hover: hover){.xprvw0a.xprvw0a.xprvw0a:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:var(--color-overlay-pressed)}}
++  @media (pointer: coarse){.xvbnuu.xvbnuu.xvbnuu:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:linear-gradient(var(--color-neutral),var(--color-neutral))}}
++  @media (hover: hover){.xo3fi6e.xo3fi6e.xo3fi6e:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:linear-gradient(var(--color-overlay-pressed),var(--color-overlay-pressed)),linear-gradient(var(--color-neutral),var(--color-neutral))}}
++  @media (hover: hover){.xetgvay.xetgvay.xetgvay:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:linear-gradient(var(--color-overlay-pressed),var(--color-overlay-pressed))}}
++  @media (pointer: coarse){.x3f84ok.x3f84ok.x3f84ok:active:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-image:none}}
++  @media (hover: hover){.xv3779j.xv3779j.xv3779j:hover:not(:first-child):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:0 calc(-1 * var(--border-width)) 0 0 var(--color-overlay-hover),var(--_travelling-surface,0 0 transparent)}}
++  @media (pointer: coarse){@media (forced-colors: none){.xowtp19.xowtp19.xowtp19.xowtp19:where(.x1iwu4tg:active *):not(#\#):not(#\#):not(#\#){background-image:none}}}
++  @media (hover: hover){@media (forced-colors: active){.x1d42zcn.x1d42zcn.x1d42zcn.x1d42zcn:hover:where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){background-color:Highlight}}}
++  @media (hover: hover){.xrpmvov.xrpmvov.xrpmvov:active:not(:first-child):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:0 calc(-1 * var(--border-width)) 0 0 var(--color-overlay-pressed),var(--_travelling-surface,0 0 transparent)}}
++  @media (pointer: coarse){.xnwmnb6.xnwmnb6.xnwmnb6:active:not(:first-child):where(:not(:disabled,[aria-disabled="true"])):not(#\#):not(#\#):not(#\#){box-shadow:var(--_travelling-surface,none)}}
++  @media (pointer: coarse){@media (forced-colors: active){.x1o7cvts.x1o7cvts.x1o7cvts:dir(rtl):not(#\#):not(#\#):not(#\#){mask-image:none}}}
++  .x1gu98mf:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-color:var(--_table-panel-divider-color,var(--color-border))}
++  .xib2hle:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-color:var(--color-border-emphasized)}
++  .xw8gpjh:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-color:var(--color-border)}
++  .x1q0q8m5:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-style:solid}
++  .xytfs1h:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-style:var(--_table-panel-divider-style,solid)}
++  .x1qhh985:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:0}
++  .xso031l:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:1px}
++  .xlxy82:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:2px}
++  .xkm11vt:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:var(--_table-panel-divider-width,var(--border-width))}
++  .x92x3c3:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:var(--border-width)}
++  .x1mly77v:not(#\#):not(#\#):not(#\#):not(#\#){border-top-color:var(--color-border-emphasized)}
++  .x1pc3f07:not(#\#):not(#\#):not(#\#):not(#\#){border-top-color:var(--color-border)}
++  .x11npmm7:not(#\#):not(#\#):not(#\#):not(#\#){border-top-color:var(--color-on-accent)}
++  .x13fuv20:not(#\#):not(#\#):not(#\#):not(#\#){border-top-style:solid}
++  .x178xt8z:not(#\#):not(#\#):not(#\#):not(#\#){border-top-width:1px}
++  .x11xkdxz:not(#\#):not(#\#):not(#\#):not(#\#){border-top-width:var(--border-width)}
++  .x1ey2m1c:not(#\#):not(#\#):not(#\#):not(#\#){bottom:0}
++  .x1c7jfne:not(#\#):not(#\#):not(#\#):not(#\#){bottom:2px}
++  .xdd4er5:not(#\#):not(#\#):not(#\#):not(#\#){bottom:auto}
++  .xbmjlmh:not(#\#):not(#\#):not(#\#):not(#\#){bottom:calc(anchor(inside) + var(--_astryx-layer-lift,0px))}
++  .x1dkbz8d:not(#\#):not(#\#):not(#\#):not(#\#){bottom:calc(anchor(outside) + var(--_astryx-layer-lift,0px))}
++  .x1lalo65:not(#\#):not(#\#):not(#\#):not(#\#){bottom:calc(max(calc(var(--spacing-4) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px))),anchor(inside)) + var(--_astryx-layer-lift,0px));bottom:calc(max(calc(max(var(--spacing-4), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px))),anchor(inside)) + var(--_astryx-layer-lift,0px))}
++  .x1ihzn68:not(#\#):not(#\#):not(#\#):not(#\#){bottom:calc(var(--_astryx-layer-lift,0px))}
++  .x9lp3we:not(#\#):not(#\#):not(#\#):not(#\#){bottom:calc(var(--_slider-progress) * (100cqb - 20px))}
++  .xyi47jn:not(#\#):not(#\#):not(#\#):not(#\#){bottom:var(--_tab-indicator-bottom,-1px)}
++  .xvxfwfv:not(#\#):not(#\#):not(#\#):not(#\#){bottom:var(--astryx-layer-inset-block-end,0px)}
++  .x112dmjn:not(#\#):not(#\#):not(#\#):not(#\#){bottom:var(--spacing-1)}
++  .x1nqzi6q:not(#\#):not(#\#):not(#\#):not(#\#){bottom:var(--x-bottom)}
++  .xvle69y:not(#\#):not(#\#):not(#\#):not(#\#){height:.75rem}
++  .xqtp20y:not(#\#):not(#\#):not(#\#):not(#\#){height:0}
++  .xmll18r:not(#\#):not(#\#):not(#\#):not(#\#){height:1.25rem}
++  .xam5rvr:not(#\#):not(#\#):not(#\#):not(#\#){height:1.5rem}
++  .x5yr21d:not(#\#):not(#\#):not(#\#):not(#\#){height:100%}
++  .xtdtrs8:not(#\#):not(#\#):not(#\#):not(#\#){height:100dvh}
++  .xpyat2d:not(#\#):not(#\#):not(#\#):not(#\#){height:100px}
++  .x1gvbg2u:not(#\#):not(#\#):not(#\#):not(#\#){height:100vh;height:100dvh}
++  .x1wkxgih:not(#\#):not(#\#):not(#\#):not(#\#){height:120px}
++  .x1kpxq89:not(#\#):not(#\#):not(#\#):not(#\#){height:12px}
++  .xhjk10j:not(#\#):not(#\#):not(#\#):not(#\#){height:140px}
++  .x1v9usgg:not(#\#):not(#\#):not(#\#):not(#\#){height:14px}
++  .x1ymw6g:not(#\#):not(#\#):not(#\#):not(#\#){height:160px}
++  .xlup9mm:not(#\#):not(#\#):not(#\#):not(#\#){height:16px}
++  .xmix8c7:not(#\#):not(#\#):not(#\#):not(#\#){height:18px}
++  .xlzyvqe:not(#\#):not(#\#):not(#\#):not(#\#){height:1em}
++  .xg2ss61:not(#\#):not(#\#):not(#\#):not(#\#){height:1lh}
++  .xjm9jq1:not(#\#):not(#\#):not(#\#):not(#\#){height:1px}
++  .x1l36t39:not(#\#):not(#\#):not(#\#):not(#\#){height:1rem}
++  .x1qx5ct2:not(#\#):not(#\#):not(#\#):not(#\#){height:20px}
++  .x1u5z0ei:not(#\#):not(#\#):not(#\#):not(#\#){height:240px}
++  .xxk0z11:not(#\#):not(#\#):not(#\#):not(#\#){height:24px}
++  .x1fgtraw:not(#\#):not(#\#):not(#\#):not(#\#){height:28px}
++  .x6hpsvf:not(#\#):not(#\#):not(#\#):not(#\#){height:28px}
++  .x36qwtl:not(#\#):not(#\#):not(#\#):not(#\#){height:2px}
++  .x10w6t97:not(#\#):not(#\#):not(#\#):not(#\#){height:32px}
++  .xuoj239:not(#\#):not(#\#):not(#\#):not(#\#){height:3px}
++  .x1vqgdyp:not(#\#):not(#\#):not(#\#):not(#\#){height:40px}
++  .xsdox4t:not(#\#):not(#\#):not(#\#):not(#\#){height:48px}
++  .xqu0tyb:not(#\#):not(#\#):not(#\#):not(#\#){height:4px}
++  .xols6we:not(#\#):not(#\#):not(#\#):not(#\#){height:6px}
++  .xwzfr38:not(#\#):not(#\#):not(#\#):not(#\#){height:80px}
++  .xdk7pt:not(#\#):not(#\#):not(#\#):not(#\#){height:8px}
++  .x1qjb5ga:not(#\#):not(#\#):not(#\#):not(#\#){height:anchor-size(--outline-active height,0px)}
++  .xt7dq6l:not(#\#):not(#\#):not(#\#):not(#\#){height:auto}
++  .x1hjxuft:not(#\#):not(#\#):not(#\#):not(#\#){height:calc((100% + 2 * var(--border-width)) * 10 / 24)}
++  .xk0hz3e:not(#\#):not(#\#):not(#\#):not(#\#){height:calc((100% + 2 * var(--border-width)) * 12 / 20)}
++  .xf5mu3m:not(#\#):not(#\#):not(#\#):not(#\#){height:calc((100% + 2 * var(--border-width)) * 14 / 24)}
++  .x1cgj10n:not(#\#):not(#\#):not(#\#):not(#\#){height:calc((100% + 2 * var(--border-width)) * 8 / 20)}
++  .xuk38ov:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(100% - var(--tree-list-row-gap,0px) / 2)}
++  .xs02d24:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(100% + 1px)}
++  .xzymg9v:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(100% + var(--_table-bleed-block-start) + var(--_table-bleed-block-end))}
++  .x12qplqi:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(100% + var(--container-padding-block-start,0px) + var(--container-padding-block-end,0px))}
++  .xpa73km:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(100dvh - var(--_app-shell-header-height,0px))}
++  .xuhift9:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(1em * var(--text-body-leading))}
++  .xlgwz2i:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(2 * var(--spacing-3) + var(--text-code-size) * var(--text-code-leading))}
++  .x166xdbf:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(2 * var(--spacing-3) + var(--text-supporting-size) * var(--text-code-leading))}
++  .xw1wawg:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(44px - 8px)}
++  .xm8gem:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(6 * 44px)}
++  .x1fqcpoh:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--_sheet-budget) + var(--_sheet-reserve,48px))}
++  .x1uiybsj:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--size-element-lg) - 4px)}
++  .x102lyln:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--size-element-lg) - 8px)}
++  .x184gfjb:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--size-element-md) - 4px)}
++  .xrmxcn7:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--size-element-md) - 8px)}
++  .x1u5rhrp:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--size-element-md) + var(--spacing-1))}
++  .xzj98nu:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--size-element-sm) - 4px)}
++  .xzydfjl:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--size-element-sm) - 8px)}
++  .xdvjn3b:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--spacing-2) + 2lh)}
++  .xdya1qv:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--table-resize-height,100%) - var(--table-resize-offset,0px))}
++  .x1mutkkf:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--text-body-size) * var(--text-body-leading));height:1lh}
++  .x1q370uo:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--text-body-size) * var(--text-body-leading))}
++  .x14o5nre:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(var(--text-supporting-size) * var(--text-supporting-leading))}
++  .xg7h5cd:not(#\#):not(#\#):not(#\#):not(#\#){height:fit-content}
++  .xbswrv2:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-lg),1lh)}
++  .xyh7n01:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-lg),calc(var(--text-body-size) * var(--text-body-leading) + 2 * var(--border-width)))}
++  .x11l75t8:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-md),1lh)}
++  .x1qa3r4f:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-md),calc(var(--text-body-size) * var(--text-body-leading) + 2 * var(--border-width)))}
++  .x7xd7g3:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-sm),1lh)}
++  .x1ij70fj:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-sm),calc(var(--text-body-size) * var(--text-body-leading) + 2 * var(--border-width)))}
++  .xcuarzx:not(#\#):not(#\#):not(#\#):not(#\#){height:min(var(--resize-handle-hit-area,16px),50%)}
++  .x1tvnn7s:not(#\#):not(#\#):not(#\#):not(#\#){height:min(var(--spacing-4),100%)}
++  .xsbjeu0:not(#\#):not(#\#):not(#\#):not(#\#){height:min(var(--spacing-6),40px)}
++  .x89eeu2:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_icon-height,.75rem)}
++  .x1jxzzob:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_icon-height,1.25rem)}
++  .xol4r8t:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_icon-height,1.5rem)}
++  .x14eyxzr:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_icon-height,1rem)}
++  .xhovv34:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_progressbar-mark-height,8px)}
++  .x7yyq19:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_spinner-box-size)}
++  .xic3na1:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_switch-thumb-height,14px)}
++  .xpg3hxr:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_switch-thumb-height,16px)}
++  .xnu8iqd:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--_switch-thumb-height,20px)}
++  .xsyqizj:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--border-width)}
++  .x5kfih4:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--resize-handle-hit-area,16px)}
++  .xssyfek:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--size-element-lg)}
++  .x1ueg155:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--size-element-md)}
++  .x6k0iem:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--size-element-sm)}
++  .x1b2l0oc:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-0-5)}
++  .xcenk2v:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-1-5)}
++  .x11c6zpc:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-1)}
++  .x1k15mir:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-12)}
++  .xoqw5ej:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-2)}
++  .x9gl9lo:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-3)}
++  .x6b6gus:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-4)}
++  .x1grt7ep:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-5)}
++  .xvpftlf:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-6)}
++  .x18to7ep:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--spacing-8)}
++  .x1seg80s:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--text-large-size)}
++  .x15rwvks:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--text-supporting-size)}
++  .x16ye13r:not(#\#):not(#\#):not(#\#):not(#\#){height:var(--x-height)}
++  .x1nrll8i:not(#\#):not(#\#):not(#\#):not(#\#){left:50%}
++  .x1jyxor1:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:-1px}
++  .xat24cr:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:0}
++  .xlgak1e:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * (max(var(--_tab-strip-bleed),calc(-1 * var(--_tab-indicator-bottom,-1px)))))}
++  .x15m7wne:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--_chat-composer-radius,var(--radius-chat)))}
++  .x1z0f2p2:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--_chat-composer-radius))}
++  .xgwt18o:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--_sheet-reserve,48px))}
++  .x13i4uq0:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--astryx-number-input-padding-block-end,var(--astryx-number-input-padding,var(--spacing-1))))}
++  .xmtqr6q:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--border-width))}
++  .x6h7pi7:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--container-padding-block-end,0px))}
++  .xdrfirk:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--spacing-1-5))}
++  .x3z50q0:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(calc(var(--spacing-4) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px))));margin-bottom:calc(calc(max(var(--spacing-4), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px))))}
++  .x119uzjn:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(max(var(--spacing-4), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px)))}
++  .xlstkdb:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:var(--spacing-0-5)}
++  .x14cgwvg:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:var(--spacing-1)}
++  .x1p37lm5:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:var(--spacing-2)}
++  .xep27e5:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:var(--spacing-3)}
++  .xwh1t77:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:var(--spacing-4)}
++  .x4d5cxa:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:var(--spacing-6)}
++  .xlm3tn6:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:var(--x-marginBlockEnd)}
++  .xdj266r:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:0}
++  .xr1yuqi:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:auto}
++  .xmqyaqf:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * (var(--_tab-strip-bleed)))}
++  .xvyqdj1:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * anchor-size(height) - 8px)}
++  .xckg3cf:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--_chat-composer-radius))}
++  .x3dbumh:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--_field-status-overlap,var(--spacing-1-5)))}
++  .x5j3pgv:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--astryx-number-input-padding-block-start,var(--astryx-number-input-padding,var(--spacing-1))))}
++  .x1sa9bsh:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--container-padding-block-start,0px))}
++  .x1c40v9y:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--spacing-1-5))}
++  .x1ajqlyv:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--spacing-2))}
++  .x17ugjqu:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--spacing-6))}
++  .x1233pnv:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc((1em * var(--text-body-leading) - 6px) / 2)}
++  .x5a2k6a:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc((var(--text-body-leading) - 28px) / 2)}
++  .x1j6tnbc:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(calc(var(--spacing-4) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px))));margin-top:calc(calc(max(var(--spacing-4), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px))))}
++  .x1lhixnp:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(max(var(--spacing-4), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px)))}
++  .xb1t4hs:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--_chat-avatar-offset)}
++  .xjc2qm6:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--spacing-0-5)}
++  .xcsaf9d:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--spacing-1)}
++  .xtbrsbv:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--spacing-2)}
++  .xj6sv8s:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--spacing-3)}
++  .x1s1qpeq:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--spacing-4)}
++  .x13rv44w:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--spacing-6)}
++  .x1vhfslr:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--x-marginBlockStart)}
++  .x5rbrar:not(#\#):not(#\#):not(#\#):not(#\#){max-height:-webkit-fill-available;max-height:stretch}
++  .xmz0i5r:not(#\#):not(#\#):not(#\#):not(#\#){max-height:100%}
++  .x1wj9ous:not(#\#):not(#\#):not(#\#):not(#\#){max-height:100dvh}
++  .x18s7i0i:not(#\#):not(#\#):not(#\#):not(#\#){max-height:176px}
++  .x1xiyphd:not(#\#):not(#\#):not(#\#):not(#\#){max-height:240px}
++  .xuyqlj2:not(#\#):not(#\#):not(#\#):not(#\#){max-height:300px}
++  .x9szg3b:not(#\#):not(#\#):not(#\#):not(#\#){max-height:calc(60dvh - var(--spacing-3) - env(safe-area-inset-bottom,0px))}
++  .xkche18:not(#\#):not(#\#):not(#\#):not(#\#){max-height:calc(92dvh + var(--_sheet-reserve,48px))}
++  .x3v4n1:not(#\#):not(#\#):not(#\#):not(#\#){max-height:calc(min(calc(100vh - var(--spacing-4) - var(--spacing-4) - var(--astryx-layer-inset-block-start, 0px) - var(--astryx-layer-inset-block-end, 0px)), var(--_layer-keyboard-max-block-size, 100vh)));max-height:calc(min(calc(100dvb - calc(max(var(--spacing-4), env(safe-area-inset-top, 0px)) + var(--astryx-layer-inset-block-start, 0px)) - calc(max(var(--spacing-4), env(safe-area-inset-bottom, 0px)) + var(--astryx-layer-inset-block-end, 0px))), var(--_layer-keyboard-max-block-size, 100dvb)))}
++  .x1uh1i8a:not(#\#):not(#\#):not(#\#):not(#\#){max-height:min(300px,min(calc(100vh - var(--spacing-4) - var(--spacing-4) - var(--astryx-layer-inset-block-start, 0px) - var(--astryx-layer-inset-block-end, 0px)), var(--_layer-keyboard-max-block-size, 100vh)));max-height:min(300px,min(calc(100dvb - calc(max(var(--spacing-4), env(safe-area-inset-top, 0px)) + var(--astryx-layer-inset-block-start, 0px)) - calc(max(var(--spacing-4), env(safe-area-inset-bottom, 0px)) + var(--astryx-layer-inset-block-end, 0px))), var(--_layer-keyboard-max-block-size, 100dvb)))}
++  .xa1agwl:not(#\#):not(#\#):not(#\#):not(#\#){max-height:min(480px,min(calc(100vh - var(--spacing-4) - var(--spacing-4) - var(--astryx-layer-inset-block-start, 0px) - var(--astryx-layer-inset-block-end, 0px)), var(--_layer-keyboard-max-block-size, 100vh)));max-height:min(480px,min(calc(100dvb - calc(max(var(--spacing-4), env(safe-area-inset-top, 0px)) + var(--astryx-layer-inset-block-start, 0px)) - calc(max(var(--spacing-4), env(safe-area-inset-bottom, 0px)) + var(--astryx-layer-inset-block-end, 0px))), var(--_layer-keyboard-max-block-size, 100dvb)))}
++  .x7ab17h:not(#\#):not(#\#):not(#\#):not(#\#){max-height:none}
++  .xenllk4:not(#\#):not(#\#):not(#\#):not(#\#){max-height:var(--container-max-height,none)}
++  .xbmfmqd:not(#\#):not(#\#):not(#\#):not(#\#){max-height:var(--x-maxBlockSize)}
++  .x1jols5v:not(#\#):not(#\#):not(#\#):not(#\#){max-height:var(--x-maxHeight)}
++  .x1m189uc:not(#\#):not(#\#):not(#\#):not(#\#){max-width:0}
++  .x193iq5w:not(#\#):not(#\#):not(#\#):not(#\#){max-width:100%}
++  .xlbgzzq:not(#\#):not(#\#):not(#\#):not(#\#){max-width:100dvw}
++  .x55n99s:not(#\#):not(#\#):not(#\#):not(#\#){max-width:15em}
++  .x1ncir08:not(#\#):not(#\#):not(#\#):not(#\#){max-width:200px}
++  .xw5ewwj:not(#\#):not(#\#):not(#\#):not(#\#){max-width:300px}
++  .xxc7z9f:not(#\#):not(#\#):not(#\#):not(#\#){max-width:360px}
++  .x1j9u4d2:not(#\#):not(#\#):not(#\#):not(#\#){max-width:400px}
++  .x17fpy1y:not(#\#):not(#\#):not(#\#):not(#\#){max-width:480px}
++  .xrlsmeg:not(#\#):not(#\#):not(#\#):not(#\#){max-width:600px}
++  .x11gisft:not(#\#):not(#\#):not(#\#):not(#\#){max-width:640px}
++  .x1ap80js:not(#\#):not(#\#):not(#\#):not(#\#){max-width:800px}
++  .x1jrhgas:not(#\#):not(#\#):not(#\#):not(#\#){max-width:85vw}
++  .xq8v1hd:not(#\#):not(#\#):not(#\#):not(#\#){max-width:90%}
++  .x1t6qtqz:not(#\#):not(#\#):not(#\#):not(#\#){max-width:calc(100% + var(--_table-header-end-room,0px))}
++  .x1rfgw7b:not(#\#):not(#\#):not(#\#):not(#\#){max-width:calc(100% + var(--container-padding-inline-start,0px) + var(--container-padding-inline-end,0px))}
++  .xc0b1yq:not(#\#):not(#\#):not(#\#):not(#\#){max-width:calc(calc(100vw - var(--spacing-4) - var(--spacing-4) - var(--astryx-layer-inset-inline-start, 0px) - var(--astryx-layer-inset-inline-end, 0px)));max-width:calc(calc(100vi - calc(max(var(--spacing-4), env(safe-area-inset-left, 0px)) + var(--astryx-layer-inset-inline-start, 0px)) - calc(max(var(--spacing-4), env(safe-area-inset-right, 0px)) + var(--astryx-layer-inset-inline-end, 0px))))}
++  .x1t8xbu:not(#\#):not(#\#):not(#\#):not(#\#){max-width:max-content}
++  .xl6temz:not(#\#):not(#\#):not(#\#):not(#\#){max-width:max(80%,280px)}
++  .x1m1aaou:not(#\#):not(#\#):not(#\#):not(#\#){max-width:min(960px,calc(100dvw - var(--spacing-4)))}
++  .x1x1rfll:not(#\#):not(#\#):not(#\#):not(#\#){max-width:none}
++  .xjl2t3p:not(#\#):not(#\#):not(#\#):not(#\#){max-width:var(--layout-content-width,none)}
++  .x1jys5uj:not(#\#):not(#\#):not(#\#):not(#\#){max-width:var(--size-element-md)}
++  .xf68679:not(#\#):not(#\#):not(#\#):not(#\#){max-width:var(--x-maxWidth)}
++  .x2lwn1j:not(#\#):not(#\#):not(#\#):not(#\#){min-height:0}
++  .x1us19tq:not(#\#):not(#\#):not(#\#):not(#\#){min-height:100%}
++  .x1ov3xa9:not(#\#):not(#\#):not(#\#):not(#\#){min-height:100dvh}
++  .xg6iff7:not(#\#):not(#\#):not(#\#):not(#\#){min-height:100vh}
++  .x1tn5z8q:not(#\#):not(#\#):not(#\#):not(#\#){min-height:1lh}
++  .xz65tgg:not(#\#):not(#\#):not(#\#):not(#\#){min-height:200px}
++  .xisnujt:not(#\#):not(#\#):not(#\#):not(#\#){min-height:20px}
++  .xe0957l:not(#\#):not(#\#):not(#\#):not(#\#){min-height:22px}
++  .xjwf9q1:not(#\#):not(#\#):not(#\#):not(#\#){min-height:24px}
++  .xe0p6wg:not(#\#):not(#\#):not(#\#):not(#\#){min-height:28px}
++  .x21xpn4:not(#\#):not(#\#):not(#\#):not(#\#){min-height:32px}
++  .x1dg37ty:not(#\#):not(#\#):not(#\#):not(#\#){min-height:44px}
++  .x1gg8mnh:not(#\#):not(#\#):not(#\#):not(#\#){min-height:44px}
++  .x1lh6h5t:not(#\#):not(#\#):not(#\#):not(#\#){min-height:fit-content}
++  .x1xf4nls:not(#\#):not(#\#):not(#\#):not(#\#){min-height:var(--size-element-lg)}
++  .x1uogy3y:not(#\#):not(#\#):not(#\#):not(#\#){min-height:var(--size-element-md)}
++  .x1gdqauq:not(#\#):not(#\#):not(#\#):not(#\#){min-height:var(--size-element-sm)}
++  .x3unnv6:not(#\#):not(#\#):not(#\#):not(#\#){min-height:var(--spacing-12)}
++  .x175cymr:not(#\#):not(#\#):not(#\#):not(#\#){min-height:var(--spacing-2)}
++  .ximsjs8:not(#\#):not(#\#):not(#\#):not(#\#){min-height:var(--spacing-7)}
++  .xkoleio:not(#\#):not(#\#):not(#\#):not(#\#){min-height:var(--spacing-8)}
++  .x82snj4:not(#\#):not(#\#):not(#\#):not(#\#){min-height:var(--x-minHeight)}
++  .x9qo7ot:not(#\#):not(#\#):not(#\#):not(#\#){min-width:-webkit-fit-content;min-width:fit-content}
++  .xeuugli:not(#\#):not(#\#):not(#\#):not(#\#){min-width:0}
++  .xgqtt45:not(#\#):not(#\#):not(#\#):not(#\#){min-width:100%}
++  .x1i9suas:not(#\#):not(#\#):not(#\#):not(#\#){min-width:120px}
++  .x1d77m7x:not(#\#):not(#\#):not(#\#):not(#\#){min-width:140px}
++  .x1b27s9g:not(#\#):not(#\#):not(#\#):not(#\#){min-width:160px;min-width:min(160px,calc(100vw - var(--spacing-4) - var(--spacing-4) - var(--astryx-layer-inset-inline-start, 0px) - var(--astryx-layer-inset-inline-end, 0px)));min-width:min(160px,calc(100vi - calc(max(var(--spacing-4), env(safe-area-inset-left, 0px)) + var(--astryx-layer-inset-inline-start, 0px)) - calc(max(var(--spacing-4), env(safe-area-inset-right, 0px)) + var(--astryx-layer-inset-inline-end, 0px))))}
++  .x5w4yej:not(#\#):not(#\#):not(#\#):not(#\#){min-width:160px}
++  .xfb3i0g:not(#\#):not(#\#):not(#\#):not(#\#){min-width:180px}
++  .xgomdpo:not(#\#):not(#\#):not(#\#):not(#\#){min-width:1rem}
++  .x1jzhcrs:not(#\#):not(#\#):not(#\#):not(#\#){min-width:200px}
++  .xt4ypqs:not(#\#):not(#\#):not(#\#):not(#\#){min-width:20px}
++  .x12rczxh:not(#\#):not(#\#):not(#\#):not(#\#){min-width:220px}
++  .xlm99nl:not(#\#):not(#\#):not(#\#):not(#\#){min-width:240px}
++  .x1u2d2a2:not(#\#):not(#\#):not(#\#):not(#\#){min-width:280px}
++  .x1fns5xo:not(#\#):not(#\#):not(#\#):not(#\#){min-width:40px}
++  .x1tutbut:not(#\#):not(#\#):not(#\#):not(#\#){min-width:44px}
++  .x900493:not(#\#):not(#\#):not(#\#):not(#\#){min-width:48px}
++  .x13n9wmd:not(#\#):not(#\#):not(#\#):not(#\#){min-width:4ch}
++  .xfvyar9:not(#\#):not(#\#):not(#\#):not(#\#){min-width:60px}
++  .x187xtus:not(#\#):not(#\#):not(#\#):not(#\#){min-width:72px}
++  .xviorkc:not(#\#):not(#\#):not(#\#):not(#\#){min-width:anchor-size(width);min-width:min(anchor-size(width),calc(100vw - var(--spacing-4) - var(--spacing-4) - var(--astryx-layer-inset-inline-start, 0px) - var(--astryx-layer-inset-inline-end, 0px)));min-width:min(anchor-size(width),calc(100vi - calc(max(var(--spacing-4), env(safe-area-inset-left, 0px)) + var(--astryx-layer-inset-inline-start, 0px)) - calc(max(var(--spacing-4), env(safe-area-inset-right, 0px)) + var(--astryx-layer-inset-inline-end, 0px))))}
++  .xrzjruh:not(#\#):not(#\#):not(#\#):not(#\#){min-width:anchor-size(width)}
++  .x15x72sd:not(#\#):not(#\#):not(#\#):not(#\#){min-width:auto}
++  .x8wyhu6:not(#\#):not(#\#):not(#\#):not(#\#){min-width:calc(anchor-size(width) + 16px)}
++  .x1pshirs:not(#\#):not(#\#):not(#\#):not(#\#){min-width:fit-content}
++  .xk8lq53:not(#\#):not(#\#):not(#\#):not(#\#){min-width:max-content}
++  .xg3bzn3:not(#\#):not(#\#):not(#\#):not(#\#){min-width:min(400px,calc(100vw - var(--spacing-4) - var(--spacing-4) - var(--astryx-layer-inset-inline-start, 0px) - var(--astryx-layer-inset-inline-end, 0px)));min-width:min(400px,calc(100vi - calc(max(var(--spacing-4), env(safe-area-inset-left, 0px)) + var(--astryx-layer-inset-inline-start, 0px)) - calc(max(var(--spacing-4), env(safe-area-inset-right, 0px)) + var(--astryx-layer-inset-inline-end, 0px))))}
++  .x17ydmr0:not(#\#):not(#\#):not(#\#):not(#\#){min-width:var(--size-element-md)}
++  .x1nkkqge:not(#\#):not(#\#):not(#\#):not(#\#){min-width:var(--size-element-sm)}
++  .x18ki04u:not(#\#):not(#\#):not(#\#):not(#\#){min-width:var(--spacing-2)}
++  .x1x5mvkz:not(#\#):not(#\#):not(#\#):not(#\#){min-width:var(--spacing-4)}
++  .x16asifk:not(#\#):not(#\#):not(#\#):not(#\#){min-width:var(--spacing-5)}
++  .xy8csz5:not(#\#):not(#\#):not(#\#):not(#\#){min-width:var(--spacing-7)}
++  .xkj4a21:not(#\#):not(#\#):not(#\#):not(#\#){min-width:var(--x-minWidth)}
++  .xw2csxc:not(#\#):not(#\#):not(#\#):not(#\#){overflow-x:auto}
++  .x101abm8:not(#\#):not(#\#):not(#\#):not(#\#){overflow-x:clip}
++  .x6ikm8r:not(#\#):not(#\#):not(#\#):not(#\#){overflow-x:hidden}
++  .xyto64x:not(#\#):not(#\#):not(#\#):not(#\#){overflow-x:var(--x-overflowX)}
++  .x1plvlek:not(#\#):not(#\#):not(#\#):not(#\#){overflow-x:visible}
++  .x1odjw0f:not(#\#):not(#\#):not(#\#):not(#\#){overflow-y:auto}
++  .x10wlt62:not(#\#):not(#\#):not(#\#):not(#\#){overflow-y:hidden}
++  .x4ncuvb:not(#\#):not(#\#):not(#\#):not(#\#){overflow-y:var(--x-overflowY)}
++  .x7p5m3t:not(#\#):not(#\#):not(#\#):not(#\#){overscroll-behavior-x:contain}
++  .x1e4zzel:not(#\#):not(#\#):not(#\#):not(#\#){overscroll-behavior-y:contain}
++  .x18d9i69:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:0}
++  .xivesfc:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:1lh}
++  .x1j85h84:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:1px}
++  .x112e6ql:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(4px + var(--text-supporting-size) * var(--text-supporting-leading))}
++  .x5559hn:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(env(safe-area-inset-bottom,0px) + var(--_sheet-reserve,48px))}
++  .x9jihrk:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(var(--_chat-composer-padding) + var(--_chat-composer-radius))}
++  .xvmia7e:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(var(--container-padding-block-end,0px) + env(safe-area-inset-bottom,0px))}
++  .xbv1mwh:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(var(--container-padding-block-end) - var(--border-width))}
++  .x6h9hlj:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(var(--spacing-3) + env(safe-area-inset-bottom,0px))}
++  .xpi83pv:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(var(--spacing-3) + var(--_chat-composer-radius,var(--radius-chat)))}
++  .x1cactam:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(var(--spacing-4) + env(safe-area-inset-bottom,0px))}
++  .xwhchk8:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:max(var(--_tab-strip-bleed),calc(-1 * var(--_tab-indicator-bottom,-1px)))}
++  .xvpcij2:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--_chat-composer-padding)}
++  .x12g7ifj:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--_layout-flush-block-end,var(--layout-padding-inner-y,var(--spacing-4)))}
++  .x1rgxemn:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--astryx-dialog-padding-block-end,var(--astryx-dialog-padding,max(var(--spacing-4),env(safe-area-inset-bottom,0px))))}
++  .x3jnfsm:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--astryx-number-input-padding-block-end,var(--astryx-number-input-padding,var(--spacing-1)))}
++  .xc1wllq:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--container-padding-block-end)}
++  .xg476vw:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--layout-padding-inner-y,var(--spacing-4))}
++  .x1363qu6:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--layout-padding-own-outer-y,var(--layout-padding-outer-y,var(--spacing-4)))}
++  .xij103a:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-0-5)}
++  .x1l20ajd:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-0)}
++  .x1opdxmq:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-1-5)}
++  .xy143xn:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-1)}
++  .x2izi54:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-10)}
++  .x1wesfrj:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-2)}
++  .xvmdzux:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-3)}
++  .x1awphl8:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-4)}
++  .x1hk98q:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-5)}
++  .xjpqqx5:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-6)}
++  .xekm6fs:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-7)}
++  .x2oz4g1:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--spacing-8)}
++  .xdz27ya:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:var(--x-paddingBlockEnd)}
++  .xexx8yu:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:0}
++  .x1htvmrp:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:calc(var(--_chat-composer-padding) + var(--_chat-composer-radius))}
++  .xdgtoc0:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:calc(var(--_field-status-overlap,var(--spacing-1-5)) + var(--spacing-2))}
++  .x1enrzb7:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:calc(var(--border-width) + var(--spacing-1))}
++  .x1bwh7i5:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:calc(var(--container-padding-block-start,0px) + var(--spacing-6))}
++  .x1nex4ik:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:calc(var(--container-padding-block-start) - var(--border-width))}
++  .x1mrd0q:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:env(safe-area-inset-top,0px)}
++  .x1vjezoa:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:max(var(--spacing-4),env(safe-area-inset-top,0px))}
++  .x2gtn7z:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--_chat-composer-padding)}
++  .x1q01h0h:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--_layout-flush-block-start,var(--layout-padding-inner-y,var(--spacing-4)))}
++  .xlr2r7p:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--_tab-strip-bleed)}
++  .x15ld1ci:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--astryx-dialog-padding-block-start,var(--astryx-dialog-padding,max(var(--spacing-4),env(safe-area-inset-top,0px))))}
++  .x4kswst:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--astryx-number-input-padding-block-start,var(--astryx-number-input-padding,var(--spacing-1)))}
++  .x14m0hsi:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--container-padding-block-start)}
++  .xqty4a:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--layout-padding-inner-y,var(--spacing-4))}
++  .xuqi0w:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--layout-padding-own-outer-y,var(--layout-padding-outer-y,var(--spacing-4)))}
++  .xbx876j:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-0-5)}
++  .x1ydh6w3:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-0)}
++  .x1kwdpsa:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-1-5)}
++  .xfsso4q:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-1)}
++  .xk6660b:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-10)}
++  .x1xye8es:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-2)}
++  .x1vlblms:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-3)}
++  .x1oa1p4a:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-4)}
++  .xx7rijo:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-5)}
++  .x1adxfkp:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-6)}
++  .xoxd1wu:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-8)}
++  .x13vifvy:not(#\#):not(#\#):not(#\#):not(#\#){top:0}
++  .xuivejd:not(#\#):not(#\#):not(#\#):not(#\#){top:14px}
++  .xs7f9wi:not(#\#):not(#\#):not(#\#):not(#\#){top:2px}
++  .xwa60dl:not(#\#):not(#\#):not(#\#):not(#\#){top:50%}
++  .x1ltwjim:not(#\#):not(#\#):not(#\#):not(#\#){top:anchor(--outline-active top,0px)}
++  .xs7zcsv:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(0px - var(--_astryx-layer-lift,0px))}
++  .x7rbydg:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(50% - (28px / 2))}
++  .xsf42hv:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(50% - 10px)}
++  .x2tnmsz:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(anchor(inside) - var(--_astryx-layer-lift,0px))}
++  .x11qqqwi:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(anchor(outside) - var(--_astryx-layer-lift,0px))}
++  .x1pex6sq:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(max(calc(var(--spacing-4) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px))),anchor(inside)) - var(--_astryx-layer-lift,0px));top:calc(max(calc(max(var(--spacing-4), env(safe-area-inset-top, 0px), env(safe-area-inset-bottom, 0px)) + max(var(--astryx-layer-inset-block-start, 0px), var(--astryx-layer-inset-block-end, 0px))),anchor(inside)) - var(--_astryx-layer-lift,0px))}
++  .x1oysc8t:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(var(--size-element-lg) / 2 - 1px)}
++  .xkmsrut:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(var(--size-element-md) / 2 - 1px)}
++  .x1968x6z:not(#\#):not(#\#):not(#\#):not(#\#){top:calc(var(--size-element-sm) / 2 - 1px)}
++  .xz44ai8:not(#\#):not(#\#):not(#\#):not(#\#){top:env(safe-area-inset-top,0px)}
++  .xht72ud:not(#\#):not(#\#):not(#\#):not(#\#){top:var(--_app-shell-header-height,0px)}
++  .xawarol:not(#\#):not(#\#):not(#\#):not(#\#){top:var(--astryx-layer-inset-block-start,0px)}
++  .x8d4r5l:not(#\#):not(#\#):not(#\#):not(#\#){top:var(--spacing-1)}
++  .xctzyg:not(#\#):not(#\#):not(#\#):not(#\#){top:var(--spacing-2)}
++  .xyx6v2t:not(#\#):not(#\#):not(#\#):not(#\#){top:var(--spacing-3)}
++  .x5mnzd7:not(#\#):not(#\#):not(#\#):not(#\#){top:var(--x-insetBlockStart)}
++  .xjbys53:not(#\#):not(#\#):not(#\#):not(#\#){top:var(--x-top)}
++  .x1jw3ynk:not(#\#):not(#\#):not(#\#):not(#\#){width:.75rem}
++  .xnalus7:not(#\#):not(#\#):not(#\#):not(#\#){width:0}
++  .xwqq7k2:not(#\#):not(#\#):not(#\#):not(#\#){width:1.25rem}
++  .xp8d6y2:not(#\#):not(#\#):not(#\#):not(#\#){width:1.5rem}
++  .xh8yej3:not(#\#):not(#\#):not(#\#):not(#\#){width:100%}
++  .x1o6l61p:not(#\#):not(#\#):not(#\#):not(#\#){width:100dvw}
++  .xn9wirt:not(#\#):not(#\#):not(#\#):not(#\#){width:100vw}
++  .x6jxa94:not(#\#):not(#\#):not(#\#):not(#\#){width:14px}
++  .x1kky2od:not(#\#):not(#\#):not(#\#):not(#\#){width:16px}
++  .xzjbwwf:not(#\#):not(#\#):not(#\#):not(#\#){width:180px}
++  .x1xp8n7a:not(#\#):not(#\#):not(#\#):not(#\#){width:18px}
++  .x15vhz18:not(#\#):not(#\#):not(#\#):not(#\#){width:1em}
++  .x1i1rx1s:not(#\#):not(#\#):not(#\#):not(#\#){width:1px}
++  .xcdlrvm:not(#\#):not(#\#):not(#\#):not(#\#){width:1rem}
++  .x75ztot:not(#\#):not(#\#):not(#\#):not(#\#){width:200%}
++  .x1oysuqx:not(#\#):not(#\#):not(#\#):not(#\#){width:200px}
++  .xw4jnvo:not(#\#):not(#\#):not(#\#):not(#\#){width:20px}
++  .xafpxmx:not(#\#):not(#\#):not(#\#):not(#\#){width:240px}
++  .xvy4d1p:not(#\#):not(#\#):not(#\#):not(#\#){width:24px}
++  .x1hfn5x7:not(#\#):not(#\#):not(#\#):not(#\#){width:260px}
++  .xgd8bvy:not(#\#):not(#\#):not(#\#):not(#\#){width:28px}
++  .xfo62xy:not(#\#):not(#\#):not(#\#):not(#\#){width:2px}
++  .x1td3qas:not(#\#):not(#\#):not(#\#):not(#\#){width:32px}
++  .x1g8rjiy:not(#\#):not(#\#):not(#\#):not(#\#){width:3px}
++  .xz84dc7:not(#\#):not(#\#):not(#\#):not(#\#){width:40%}
++  .x1l2rt3b:not(#\#):not(#\#):not(#\#):not(#\#){width:400px}
++  .x100vrsf:not(#\#):not(#\#):not(#\#):not(#\#){width:40px}
++  .x51ohtg:not(#\#):not(#\#):not(#\#):not(#\#){width:4px}
++  .x1fu8urw:not(#\#):not(#\#):not(#\#):not(#\#){width:64px}
++  .x1v4s8kt:not(#\#):not(#\#):not(#\#):not(#\#){width:6px}
++  .x1xc55vz:not(#\#):not(#\#):not(#\#):not(#\#){width:8px}
++  .x1xgy17j:not(#\#):not(#\#):not(#\#):not(#\#){width:anchor-size(width)}
++  .x14atkfc:not(#\#):not(#\#):not(#\#):not(#\#){width:auto}
++  .x1p84mop:not(#\#):not(#\#):not(#\#):not(#\#){width:calc((100% + 2 * var(--border-width)) * 10 / 24)}
++  .xcseyog:not(#\#):not(#\#):not(#\#):not(#\#){width:calc((100% + 2 * var(--border-width)) * 12 / 20)}
++  .x81l6rl:not(#\#):not(#\#):not(#\#):not(#\#){width:calc((100% + 2 * var(--border-width)) * 14 / 24)}
++  .xdczmg8:not(#\#):not(#\#):not(#\#):not(#\#){width:calc((100% + 2 * var(--border-width)) * 8 / 20)}
++  .xntxx1p:not(#\#):not(#\#):not(#\#):not(#\#){width:calc((100% + 2 * var(--border-width)) / 2)}
++  .xx6qvi6:not(#\#):not(#\#):not(#\#):not(#\#){width:calc(100% + var(--container-padding-inline-start,0px) + var(--container-padding-inline-end,0px))}
++  .x1y2t9nm:not(#\#):not(#\#):not(#\#):not(#\#){width:calc(44px - 8px)}
++  .xeq5yr9:not(#\#):not(#\#):not(#\#):not(#\#){width:fit-content}
++  .xezivpi:not(#\#):not(#\#):not(#\#):not(#\#){width:max-content}
++  .x1a4a7d3:not(#\#):not(#\#):not(#\#):not(#\#){width:min(var(--resize-handle-hit-area,16px),50%)}
++  .x5wh7xo:not(#\#):not(#\#):not(#\#):not(#\#){width:min(var(--spacing-4),100%)}
++  .x17cz0of:not(#\#):not(#\#):not(#\#):not(#\#){width:min(var(--spacing-6),40px)}
++  .x13u0t82:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_icon-width,.75rem)}
++  .x1vvatio:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_icon-width,1.25rem)}
++  .x1gbskz6:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_icon-width,1.5rem)}
++  .xomy6nw:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_icon-width,1rem)}
++  .x63cpjl:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_progressbar-mark-width,2px)}
++  .x6v0vjy:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_spinner-box-size)}
++  .xyrsh3w:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_switch-thumb-width,14px)}
++  .xhxthyc:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_switch-thumb-width,16px)}
++  .x1adlmfu:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_switch-thumb-width,20px)}
++  .xjk4fl7:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--border-width)}
++  .xkhob8h:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--resize-handle-hit-area,16px)}
++  .x1m747yf:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--size-element-lg)}
++  .x805d0l:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--size-element-md)}
++  .x1fvqzum:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--size-element-sm)}
++  .x1wu31ai:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-1-5)}
++  .xx9zwd3:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-1)}
++  .xhgvbfk:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-12)}
++  .x1f0dxl5:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-2)}
++  .x1ad1g3v:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-3)}
++  .x12xnipv:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-4)}
++  .xfyiiit:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-5)}
++  .x1mtvzj0:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-6)}
++  .xgc8j7m:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--spacing-8)}
++  .xta46cu:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--text-large-size)}
++  .x5livx5:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--text-supporting-size)}
++  .x11ymkkh:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--x-1xmrurk)}
++  .x1uyokj7:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--x-inlineSize)}
++  .x5lhr3w:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--x-width)}
++  .x1wp2rvj.x1wp2rvj:where(.x139im0d:last-child *):not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:0}
++  @supports (width: round(1px, 1px)){.xgunu6i.xgunu6i:not(#\#):not(#\#):not(#\#):not(#\#){height:round(calc((100% + 2 * var(--border-width)) * 10 / 24),1px)}}
++  @supports (width: round(1px, 1px)){.x1drbojm.x1drbojm:not(#\#):not(#\#):not(#\#):not(#\#){height:round(calc((100% + 2 * var(--border-width)) * 8 / 20),1px)}}
++  @supports (width: round(1px, 1px)){.x11cc87d.x11cc87d:not(#\#):not(#\#):not(#\#):not(#\#){width:round(calc((100% + 2 * var(--border-width)) * 10 / 24),1px)}}
++  @supports (width: round(1px, 1px)){.xc1fy2.xc1fy2:not(#\#):not(#\#):not(#\#):not(#\#){width:round(calc((100% + 2 * var(--border-width)) * 8 / 20),1px)}}
++  .x1bougdg.x1bougdg:where(.x139im0d[data-table-final-row="true"] *):not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:0}
++  .x1tnk5uh.x1tnk5uh:where(.x139im0d:last-child:not([data-table-final-row="false"]) *):not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:0}
++  .x1m6kvgq:not([stylex-hack]) > *:not(#\#):not(#\#):not(#\#):not(#\#){height:100%}
++  .x1y436bp.x1y436bp:where(.astryx-input-group > [data-astryx-input-group-item]):not(#\#):not(#\#):not(#\#):not(#\#){height:100%}
++  .x132qfvm:focus-within:not(#\#):not(#\#):not(#\#):not(#\#){height:auto}
++  .xcfsnm0:placeholder-shown:is(:not(:focus), :read-only):not(#\#):not(#\#):not(#\#):not(#\#){min-width:0}
++  .x1hag6py:placeholder-shown:focus:not(:read-only):not(#\#):not(#\#):not(#\#):not(#\#){min-width:calc(calc(var(--spacing-2) - var(--spacing-1) + 1px) + 2px)}
++  .x1kw28su:focus-within:not(#\#):not(#\#):not(#\#):not(#\#){padding-top:var(--spacing-1)}
++  .xyz6fim:not([stylex-hack]) > *:not(#\#):not(#\#):not(#\#):not(#\#){width:100%}
++  .x10okhzq:focus-within:not(#\#):not(#\#):not(#\#):not(#\#){width:auto}
++  .xzzx6db:has([role="radio"]:not([aria-label])):not(#\#):not(#\#):not(#\#):not(#\#){max-width:100%}
++  .xnpzo02:has(> div > .astryx-layout-content):not(#\#):not(#\#):not(#\#):not(#\#){max-width:none}
++  .xpgkkid:has(> .astryx-layout-content):not(#\#):not(#\#):not(#\#):not(#\#){max-width:none}
++  .xmzx3xy:has([role="radio"]:not([aria-label])):not(#\#):not(#\#):not(#\#):not(#\#){min-width:0}
++  .xzv2tkz:has(> .astryx-overflow-list):not(#\#):not(#\#):not(#\#):not(#\#){min-width:0}
++  .x1d9v4yf:first-child:not(#\#):not(#\#):not(#\#):not(#\#){border-top-style:none}
++  .x1g31smg:first-child:not(#\#):not(#\#):not(#\#):not(#\#){border-top-width:0}
++  .xxlrtwf:first-child:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--_container-bleed-block-start,0px))}
++  .xkibk3:first-child:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:calc(-1 * var(--container-padding-block-start,0px))}
++  .x1vjq31q:first-child:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:0}
++  .x1t1lzn6:last-child:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:0}
++  .x1ddsecl:last-child:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--_container-bleed-block-end,0px))}
++  .xlayyun:last-child:not(#\#):not(#\#):not(#\#):not(#\#){margin-bottom:calc(-1 * var(--container-padding-block-end,0px))}
++  .xup0pd7:last-child:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:0}
++  .x15cytp8:focus:not(#\#):not(#\#):not(#\#):not(#\#){height:auto}
++  .x65r4up:focus:not(#\#):not(#\#):not(#\#):not(#\#){margin-top:var(--spacing-3)}
++  .x1rw3289:focus:not(#\#):not(#\#):not(#\#):not(#\#){top:var(--spacing-2)}
++  .x1jqxupm:focus:not(#\#):not(#\#):not(#\#):not(#\#){width:auto}
++  .xjkv29o:focus:not(#\#):not(#\#):not(#\#):not(#\#){width:fit-content}
++  @media (forced-colors: active){.xaj2e6u.xaj2e6u:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-color:ButtonText}}
++  @media (forced-colors: active){.xszdk7l.xszdk7l:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-color:CanvasText}}
++  @media (forced-colors: active){.xe3zi7u.xe3zi7u:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-style:solid}}
++  @media (forced-colors: active){.x15anc7y.x15anc7y:not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:1px}}
++  @media (forced-colors: active){.xnvbotg.xnvbotg:not(#\#):not(#\#):not(#\#):not(#\#){border-top-color:ButtonText}}
++  @media (forced-colors: active){.x19dwuzr.x19dwuzr:not(#\#):not(#\#):not(#\#):not(#\#){border-top-color:CanvasText}}
++  @media (forced-colors: active){.x4z998w.x4z998w:not(#\#):not(#\#):not(#\#):not(#\#){border-top-style:solid}}
++  @media (forced-colors: active){.x1lym3mf.x1lym3mf:not(#\#):not(#\#):not(#\#):not(#\#){border-top-width:1px}}
++  @media (any-pointer: coarse){.x1d3wnk4.x1d3wnk4:not(#\#):not(#\#):not(#\#):not(#\#){height:24px}}
++  @media (pointer: coarse){.xgjkl26.xgjkl26:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(100% + var(--astryx-hit-inset-top,0px) + var(--astryx-hit-inset-bottom,0px))}}
++  @media (pointer: coarse){.x80b3aj.x80b3aj:not(#\#):not(#\#):not(#\#):not(#\#){min-height:24px}}
++  @media (pointer: coarse){.x17aqpur.x17aqpur:not(#\#):not(#\#):not(#\#):not(#\#){min-height:44px}}
++  @media (pointer: coarse){.xygd9yz.xygd9yz:not(#\#):not(#\#):not(#\#):not(#\#){min-height:44px}}
++  @media (pointer: coarse){.xkagaj0.xkagaj0:not(#\#):not(#\#):not(#\#):not(#\#){min-width:24px}}
++  @media (pointer: coarse){.x1xrq5m.x1xrq5m:not(#\#):not(#\#):not(#\#):not(#\#){min-width:44px}}
++  @media (pointer: coarse){.xngvp7v.xngvp7v:not(#\#):not(#\#):not(#\#):not(#\#){min-width:44px}}
++  @media (pointer: coarse){.x1m8shh.x1m8shh:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(2px + var(--text-supporting-size) * var(--text-supporting-leading))}}
++  @media (pointer: coarse){.x5eatbt.x5eatbt:not(#\#):not(#\#):not(#\#):not(#\#){padding-bottom:calc(var(--spacing-4) + max(env(safe-area-inset-bottom,0px),34px))}}
++  @media (max-width: 640px){.xci7e5a.xci7e5a:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--x-fqzwsx)}}
++  @media (prefers-reduced-motion: reduce){.xie2s74.xie2s74:not(#\#):not(#\#):not(#\#):not(#\#){width:100%}}
++  @media (any-pointer: coarse){.x1c4064q.x1c4064q:not(#\#):not(#\#):not(#\#):not(#\#){width:24px}}
++  @media (pointer: coarse){.x1uj43hb.x1uj43hb:not(#\#):not(#\#):not(#\#):not(#\#){width:calc(100% + var(--astryx-hit-inset-left,0px) + var(--astryx-hit-inset-right,0px))}}
++  @media (forced-colors: active){.xtyencx.xtyencx:not(#\#):not(#\#):not(#\#):not(#\#){width:var(--_progress-bar-fill,0%)}}
++  @supports (-webkit-touch-callout: none){@media (pointer: coarse){.x9w4715.x9w4715.x9w4715:not(#\#):not(#\#):not(#\#):not(#\#){height:calc(max(1rem,var(--text-body-size)) * var(--text-body-leading));height:1lh}}}
++  @supports (-webkit-touch-callout: none){@media (pointer: coarse){.x15q4o07.x15q4o07.x15q4o07:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-lg),calc(max(1rem,var(--text-body-size)) * var(--text-body-leading) + 2 * var(--border-width)))}}}
++  @supports (-webkit-touch-callout: none){@media (pointer: coarse){.xdt6twq.xdt6twq.xdt6twq:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-md),calc(max(1rem,var(--text-body-size)) * var(--text-body-leading) + 2 * var(--border-width)))}}}
++  @supports (-webkit-touch-callout: none){@media (pointer: coarse){.xa40s40.xa40s40.xa40s40:not(#\#):not(#\#):not(#\#):not(#\#){height:max(var(--size-element-sm),calc(max(1rem,var(--text-body-size)) * var(--text-body-leading) + 2 * var(--border-width)))}}}
++  @media (forced-colors: active){.xz5oem8.xz5oem8:first-child:not(#\#):not(#\#):not(#\#):not(#\#){border-top-style:solid}}
++  @media (forced-colors: active){.x1qvjua.x1qvjua:first-child:not(#\#):not(#\#):not(#\#):not(#\#){border-top-width:1px}}
++  @media (forced-colors: active){.xlkh95r.xlkh95r:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-color:ButtonText}}
++  @media (forced-colors: active){.x2ab8f3.x2ab8f3:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-color:CanvasText}}
++  @media (forced-colors: active){.xoqbfsn.xoqbfsn:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-style:solid}}
++  @media (forced-colors: active){.x12u9vjp.x12u9vjp:nth-last-child(1 of :not([popover]):not(template):not(dialog)):not(#\#):not(#\#):not(#\#):not(#\#){border-bottom-width:1px}}
++  @media (pointer: coarse){@media (forced-colors: active){.x1j61smm.x1j61smm.x1j61smm:not(#\#):not(#\#):not(#\#):not(#\#){width:calc(max(var(--_progress-bar-fill,0%),var(--_progress-bar-min,0px)) + var(--_progress-bar-flip,0) * .01px)}}}
++  .x1tadims:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#)::after{--_hit-border-bottom:var(--border-width)}
++  .x1vz82uj:last-child:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#)::after{--_hit-border-bottom:0px}
++  .xem8lmn[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){animation-duration:var(--duration-exit)}
++  .xziyay6[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){animation-fill-mode:both}
++  .x14e4jsf[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){animation-name:x10jkm1t-B}
++  .x1t1ddl7[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){animation-timing-function:var(--ease-exit)}
++  .x7qqc7o[data-astryx-press="on"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){background-color:var(--color-neutral)}
++  .xf3x42i[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){background-color:var(--color-neutral)}
++  .x1bev2v5[data-astryx-press="on"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){background-image:none}
++  .x524tya[data-astryx-press="fading"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){background-image:none}
++  .xvoib3p[data-astryx-travelling]:not([aria-selected="true"],[aria-current="true"],[data-selected]):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){box-shadow:inset 0 0 0 100vmax var(--color-background-surface)}
++  @starting-style{.x1sopeo2.x1sopeo2:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){grid-template-rows:0fr}}
++  .xramuyw:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#)::after{inset:-4px}
++  .xarstr8:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#)::after{inset:0}
++  .xxx281p:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#)::before{inset:0}
++  .xl7hj2y:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#)::after{inset:var(--_power-search-sheet-hit-inset)}
++  .xeu5z55:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#)::after{inset:var(--_thumbnail-hit-inset)}
++  @starting-style{.x4itv7f.x4itv7f:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){opacity:0}}
++  @starting-style{.x1igigxu.x1igigxu:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){opacity:1}}
++  .xjsxhw0[data-astryx-row-gliding]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#\#){position:relative}
++  .x1ylxtyb[data-astryx-press="on"]:not(#\#):not(#\#):not(#\#):not(#\#):not(#\#):not(#

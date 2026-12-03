@@ -1,0 +1,1137 @@
+수 | 자료 폴더 | 설명 · 직전 비교 |
+-| --- | --- | --- |
+-| 1 단계 1차 | [자료](1단계/1차) | [합성 진단 총괄](1단계/1차/reports/총괄_보고서.md)<br>[최초 비교](docs/INITIAL_DIFF.md) |
+-| 2 단계 1차 | [자료](2단계/1차) | [이전 CT 준비와 실행 기록](2단계/1차/README.md)<br>[당시 전체 비교](docs/STAGE2_PREPARATION_DIFF.md) |
+-| 1 단계 2차 | [자료](1단계/2차) | [새 얼굴 모델·LFW 실측·실시간 대시보드](1단계/2차/README.md)<br>[직전 공개 기준 이후 전체 비교](docs/STAGE1_REVISION2_DIFF.md) <br>[화면 통합 비교](1단계/2차/화면통합_비교/README.md) |
+-
+-기존 AdaFace CT 실행은 사용자 요청으로 중단했고 원본·체크포인트·부분 결과를 보존합니다. 과거 문서의 실행 중 표시는 당시 시점 기록이며 현재 재개 지시가 아닙니다.
+-
+-1 단계 1차의 합성 진단 30 항목은 얼굴 정확도나 30회 학습이 아닙니다. 2 단계의 30 설정 계획을 완료된 새 모델 실험으로 집계하지 않습니다. 3 단계와 최종 본은 미완료입니다.
+-
+-<a id="-재현과-후속-연구"></a>
+-
+-## 재현과 후속 연구
+-
+-LFW는 고정 6,000 쌍·10-fold, IJB-C는 template/media와 TAR/FAR 조건을 분리해 평가합니다.
+-
+-새 정렬기와 저자 정렬 입력이 다르면 그 차이를 기록합니다.
+-
+-얼굴 성능을 직접 확인한 뒤 CT 전이의 동일 분할·전처리·학습 예산과 필터 비교를 새 차수로 수행합니다.
+-
+-환자 매핑이 확인되는 자료의 환자 그룹 검증과 매핑 미확인 탐색 자료를 혼합하지 않습니다.
+-
+-[새 차수 실행·제약](1단계/2차/README.md) · [얼굴 평가 요구사항](1단계/2차/docs/요구사항.md) · [상태 API](1단계/2차/docs/상태_API.md) · [보존한 공통 프로토콜](1단계/1차/docs/공통_실험_프로토콜.md)
+-
+-<a id="-공개-범위와-이용-조건"></a>
+-
+-## 공개 범위와 이용 조건
+-
+-코드·설정·검사·집계 기술 보고서와 글꼴 라이선스만 공개합니다. 얼굴·CT 원영상·개별 예측·임베딩·학습 가중치·비공개 운영 기록·개인 지침·실행 캐시는 제외합니다. 원모델 코드와 가중치·학습 자료의 이용 조건은 별도로 준수하며 임의의 데이터 재배포 허가를 붙이지 않습니다.
+-
+-[TopoFR 저자 코드](https://github.com/DanJun6737/TopoFR) · [원논문](https://arxiv.org/html/2410.10587v1) · [LUNA25 영상](https://zenodo.org/records/14223624) · [LUNA25 주석](https://zenodo.org/records/14673658)
+-
+-현재 자료는 연구 진행 기술 기록입니다. 논문 원고·동일 원고 PDF·임상 검증 결과는 없으며 익명성 보장이나 실제 최고 정확도를 주장하지 않습니다. 코드와 문서 작성·검사에 AI 지원을 사용했습니다.
+-
+-<a name="-검증된-준비와-실제-관측--2026-11-03"></a>
+-## 준비 시점의 검증과 관측 — 2026-11-03
+-
+-이 절은 LFW 실제 평가 전에 수행한 준비 과정과 실패 기록입니다. 이후 평가 결과는 위의 최신 실측 절을 따릅니다.
+-
+-코드 실행 전 독립 검증에서 Python72개·Node19개 검사와 프런트 빌드가 통과했습니다.
+-
+-이 공개 코드 판본은 당시 검증된 백엔드 26 파일 보존 본과 프런트 18 파일을 사용합니다.
+-
+-이후 개발 중인 제한 primitive reader와 새 검사는 포함하지 않습니다.
+-
+-코드 검사는 얼굴 성능 재현 결과가 아닙니다.
+-
+-CPU 가중치 검사는 weights_only =True·strict =True로 1,808개 텐서와 303,272,704개 파라미터를 적재했습니다.
+-
+-원 보고 IJB-C TAR97.84%@FAR=1e-4·96.71%@FAR=1e-5와 LFW99.87%는 저자 보고이며 직접 측정 값이 아닙니다.
+-
+-공개 후보의 같은 조건에서 선택한 모델로, 모든 상용·미공개 모델을 포함한 절대 최고를 주장하지 않습니다.
+-
+-첫 실제 준비는 원본 추출 뒤 한글 ONNX 파일명 로딩에서 실패했습니다.
+-
+-같은 공식 SHA의 바이트를 공식 buffer API에 전달하도록 보완했습니다.
+-
+-두 번째는 정렬 3975/7701 관측 중 상태 파일 원자 교체의 WinError5로 실패했습니다.
+-
+-제한된 일시 점유 재시도로 보완했으며 실제 점유 주체는 미확정입니다.
+-
+-과거 75초 정식 검사 시간 초과는 실패로 보존했고 후속 정식 검사는 통과했지만 당시 원인은 확정하지 않았습니다.
+-
+-세 번째 실제 준비는 14:43:39~14:45:15 전체 7,701개를 검사해 7,631개 성공·70개 실패·다중 얼굴 511개를 기록했습니다.
+-
+-검출·정렬 성공률 99.0910%는 얼굴 인식 정확도가 아닙니다.
+-
+-고정 6,000 쌍을 모두 준비하지 못해 protocol_unmet으로 종료했고 실패 쌍을 삭제하거나 임의 resize로 대체하지 않았습니다.
+-
+-TopoFR GPU 추론과 얼굴 정확도 산출은 0회입니다.
+-
+-공식 InsightFace MS1MV2 ZIP의 faces_emore/lfw.bin 한 파일을 정상 206 범위 응답으로 획득했습니다.
+-
+-해제 크기 64,738,112바이트·CRC32 2d7d0c73·DEFLATE 종료·남는 데이터 검사를 확인했습니다.
+-
+-최초 로컬 SHA-256은 9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593이며 저자의 별도 게시 SHA 대조가 아닙니다.
+-
+-실행 없는 정적 검사에서 30,044개 opcode·영상 문자열 12,000개·참/거짓 각 3,000개·GLOBAL/REDUCE0·후 행 0을 확인했습니다.
+-
+-일반 pickle 역직렬화·영상 decode·인식 평가를 완료했다는 뜻은 아닙니다.
+-
+-TopoFR 저자 평가 당시 바이트와 동일성은 미확인입니다.
+-
+-IJB-C는 외부 서비스 할당량 대기입니다.
+-
+-기존 AdaFace CT 실행은 사용자 중단·보존 상태이며 새 모델 결과로 섞지 않습니다.
+-
+-모바일·모션 축소 런 타임 검증은 미확인입니다.
+-
+-데스크톱에서는 실제 WebGL 정지/재생·단계 선택·로그·실측 빈 상태와 영상/초 레이블 및 처리량 159 관측을 접근성 트리로 확인했습니다.
+-
+-해당 상단 스크린 샷은 하단 레이블의 시각 증거와 구분합니다.
+-
+-이 자료는 코드·설정·집계 기술 진행 기록입니다. 개별 검사나 수리를 30개 연구·30회 학습으로 세지 않습니다. 논문 원고가 없으므로 논문 PDF는 적용하지 않습니다.
+-
+-당시 실제 얼굴 성능 평가와 후속 CT 연구는 미완료였습니다. 이후 LFW 평가는 완료했으며 후속 CT 연구는 미완료입니다.
+-
+-[정렬 전체 집계](1단계/2차/reports/lfw_yunet_coverage.json) · [공식 파일 획득·정적 집계](1단계/2차/reports/lfw_official_acquisition.json)
++# Face-Recognition-Benchmark-Project
++
++[English](en/README.md)
++
++**얼굴 모델의 측정·보고·대기 상태를 구분하는 조회 화면입니다.**
++1단계 3차는 기존 연구를 보존하며 탐색·테마·컨트롤·모바일 표시를 개선합니다.
++
++| 읽기 수준 | 설명 |
++|---|---|
++| [LEVEL 1 - Beginner](docs/읽기안내/레벨1.md) | 목적과 결과 |
++| [LEVEL 2 - Explorer](docs/읽기안내/레벨2.md) | 입력과 순서 |
++| [LEVEL 3 - Practitioner](docs/읽기안내/레벨3.md) | 구현과 사용 조건 |
++| [LEVEL 4 - Advanced](docs/읽기안내/레벨4.md) | 계약과 오류 처리 |
++| [LEVEL 5 - Expert](docs/읽기안내/레벨5.md) | 평가와 재현 한계 |
++
++## 전체 차수
++
++| 차수 | 자료 | 상세 | 직전 비교 |
++|---|---|---|---|
++| 1 단계 1차 | [자료](1단계/1차/) | [설명](1단계/1차/reports/총괄_보고서.md) | [비교](docs/INITIAL_DIFF.md) |
++| 2 단계 1차 | [자료](2단계/1차/) | [설명](2단계/1차/README.md) | [비교](docs/STAGE2_PREPARATION_DIFF.md) |
++| 1 단계 2차 | [자료](1단계/2차/) | [설명](1단계/2차/README.md) | [비교](docs/STAGE1_REVISION2_DIFF.md) |
++| 1 단계 3차 | [자료](1단계/3차/) | [설명](1단계/3차/docs/차수설명.md) | [비교](1단계/3차/docs/차수비교.md) |
++
++[전체 차수 목차](docs/REVISION_INDEX.md)
++
++<details>
++<summary>이전 차수의 당시 설명</summary>
++
++<a id="-face-recognition-benchmark-project"></a>
++
++<!-- readme-header32:start -->
++<a name="face-recognition-benchmark-project"></a>
++<p align="center"><img src="assets/readme/icon.svg" alt="" width="72" height="72" /></p>
++<h1 align="center" id="project-title">Face Recognition Benchmark Project</h1>
++<p align="center">얼굴 모델 평가와 CT 전이 준비</p>
++<p align="center">
++  <a href="README.md"><img src="assets/readme/language-ko-active.svg" alt="한국어 · 현재 언어" width="126" height="32" /></a>
++  <a href="en/README.md"><img src="assets/readme/language-en-link.svg" alt="English" width="126" height="32" /></a>
++</p>
++<p align="center">
++  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="assets/readme/level-1.svg" alt="LEVEL 1 - Beginner" width="92" height="32" /></a>
++  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="assets/readme/level-2.svg" alt="LEVEL 2 - Explorer" width="92" height="32" /></a>
++  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="assets/readme/level-3.svg" alt="LEVEL 3 - Practitioner" width="92" height="32" /></a>
++  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/readme/level-4.svg" alt="LEVEL 4 - Advanced" width="92" height="32" /></a>
++  <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/readme/level-5.svg" alt="LEVEL 5 - Expert" width="92" height="32" /></a>
++</p>
++<picture>
++  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/flow-ko-dark-mobile.svg" />
++  <source media="(max-width: 600px)" srcset="assets/readme/flow-ko-light-mobile.svg" />
++  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/flow-ko-dark.svg" />
++  <source media="(prefers-color-scheme: light)" srcset="assets/readme/flow-ko-light.svg" />
++  <img src="assets/readme/flow-ko-light.svg" alt="얼굴 모델·LFW: TopoFR-R200 · Glint360K → LFW 쌍 비교: 6,000쌍 · 10-fold 평가 → 실측·전이 준비: IJB-C 미측정 · CT 준비" width="100%" />
++</picture>
++<!-- readme-header32:end -->
++
++
++최신 실측: LFW 6,000 쌍·10fold 정확도 **99.9%**(소수 첫째 자리 반올림, 원값 99.85%). 저자 보고 99.87% 대비 −0.02%p이며 독립 재계산이 일치했습니다. IJB-C는 미측정이고 입력 동일성의 한계가 남아 있습니다.
++
++<!-- reading-levels17:start -->
++| 읽기 수준 | 안내 내용 |
++| --- | --- |
++| [LEVEL 1 - Beginner](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 낯선 용어를 풀고 입력부터 결과까지 구체적인 예로 읽기 |
++| [LEVEL 2 - Explorer](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 핵심 개념과 처리 흐름의 관계 이해 |
++| [LEVEL 3 - Practitioner](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 실험·사용 절차와 결과 해석 따라가기 |
++| [LEVEL 4 - Advanced](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 코드 구조·설정·설계 선택과 제약 검토 |
++| [LEVEL 5 - Expert](docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 논문·프로토콜·분모·누수·미검증 범위 대조 |
++<!-- reading-levels17:end -->
++
++[실제 평가 상세](1단계/2차/reports/TopoFR_LFW_실제_평가_결과.md) · [기계 판독 집계](1단계/2차/reports/lfw_official_result.json) · [모델 선정과 시점별 기록](1단계/2차/reports/모델_선정과_현재_진행.md)
++
++<a id="-실제-lfw-평가-결과--2026-11-03"></a>
++
++| 구분 | 내용 |
++| --- | --- |
++| 목적 | 공개 얼굴 모델의 원래 성능을 먼저 확인하고 폐 CT 분류 전이와 영상 필터 영향을 비교합니다. |
++| 입력 | 공개 사전학습 체크포인트와 공식 정렬 얼굴 평가 자료를 사용합니다. |
++| 방법 | 얼굴 특징 추출과 평가쌍 비교로 성능을 측정하고 저장 특징에서 별도로 재계산합니다. |
++| 결과 범위 | 아래 얼굴 평가 실측과 외부 자료 대기, 이후 CT 연구를 구분합니다. |
++
++## 실제 LFW 평가 결과 — 2026-11-03
++
++TopoFR-R200 Glint360K를 공식 MS1MV2 제공 정렬 LFW의 6,000 쌍으로 평가해 10fold 평균 정확도 **99.85%**를 얻었습니다.
++
++정답 5,991·오답 9(동일인 오거부 9·타인 오수락 0), fold 표준편차 0.203443%p(ddof=0)입니다. 표준 편차는 신뢰구간이 아닙니다. 저자 보고 99.87%와 차이는 −0.02%p입니다.
++
++영상 입력 12,000회는 중복을 포함하며 고유 영상·인물 12,000개를 뜻하지 않습니다.
++
++실제 GPU 평가는 15:52:20~16:01:53 한국 시각에 FP32·batch4·원본/좌우 반전 특징 합으로 완료했습니다. 시험 fold와 분리한 5,400 쌍에서 임계값을 고르고 6,000 쌍을 한 번씩 평가했습니다.
++
++재학습·삭제쌍·결과에 맞춘 전처리 변경 없이 저장 특징에서 구현자와 다른 검증자가 별도 NumPy 거리·임계값·10fold 수치를 재계산해 일치를 확인했습니다.
++
++저자 당시 bin의 전체 SHA와 MXNet/OpenCV 디코딩의 픽셀 동일성은 미확인입니다. 따라서 완전히 같은 입력 재현·통계적 동등성·세계 절대 최고를 주장하지 않습니다.
++
++주 비교 지표인 IJB-C TAR97.84%@FAR=1e-4는 계속 저자 보고이며 IJB-C는 외부 할당 량 대기입니다. LFW 실측으로 IJB-C·의료/임상·전체 단계 완료를 대체하지 않습니다.
++
++같은 1 단계 2차의 후속 수정으로 제한 primitive 로더·공식 입력 캐시·평가 실행과 관련 검사·문서를 반영했습니다.
++
++새 차수나 30회 연구를 만들지 않았습니다.
++
++원형 26 파일과 기존 YuNet70 실패 집계는 보존하고 freeze10 백엔드 28 파일·동일 프런트 18 파일을 사용합니다.
++
++실제 얼굴/CT·개별 특징·예측·점수·가중치·운영 로그는 공개하지 않습니다.
++
++논문 원고 없이 기술 진행 보고서와 익명 집계만 공개합니다.
++
++<a id="️-직전-준비-공개-시점의-기록"></a>
++
++## 직전 준비 공개 시점의 기록
++
++아래 미측정·미실행·개발 보류 문구는 준비 커밋 f221d44 시점의 기록입니다. 위 실측 및 후속 검증 결과와 구분합니다.
++
++공개 얼굴 사전학습 모델의 원래 얼굴 평가 성능을 먼저 재현하고, 이후 폐 CT 진단 분류와 영상 필터 영향을 비교합니다. 원보고·직접 측정·구현 검사·외부 대기를 구분해 코드와 기술 기록을 보존합니다.
++
++분야: 컴퓨터 비전 · 얼굴 벤치마크 · 전이학습 · 의료 영상 분류 · 실시간 상태 대시보드
++
++[전체 차수와 회차](docs/REVISION_INDEX.md) · [새 모델과 현재 진행](1단계/2차/reports/모델_선정과_현재_진행.md) · [대시보드와 실행](1단계/2차/README.md) · [이번 전체 변경](docs/STAGE1_REVISION2_DIFF.md) · [변경 기록](CHANGELOG.md)
++
++<a name="-현재-진행과-측정-범위"></a>
++## 준비 당시 모델과 측정 범위
++
++준비 당시에는 1 단계 2차의 TopoFR-R200 Glint360K에 대한 실제 LFW·IJB-C 성능이 **미측정**이었습니다. 이후 LFW는 위와 같이 측정했으며 IJB-C는 여전히 미측정입니다.
++
++저자 보고 IJB-C TAR은 FAR =1e-4에서 97.84%, FAR =1e-5에서 96.71%이며 LFW 정확도는 99.87%입니다.
++
++다른 모델 크기·학습 자료·FAR의 수치를 이 공개 체크포인트의 재현 성능으로 바꾸지 않습니다.
++
++공개 후보 비교 범위의 선정이며 모든 상용·미공개 모델을 포함한 절대 최고 주장이 아닙니다.
++
++TopoFR 가중치 1,214,223,369바이트를 받았고 최초 전체 SHA-256을 고정했습니다. 공식 전체 체크섬이 제공되지 않아 로컬 바이트 고정과 공식 체크섬 대조를 구분합니다.
++
++LFW 자료와 평가 쌍의 수신·제공된 해시 대조는 완료했습니다. 12:08의 첫 원 모델 strict CPU 적재 시도는 필수 생성 인자 문제로 실패했으나, 저자 설정의 특징 차원 512·클래스 수 360,232를 복원한 뒤 12:14:53 CPU 적재 검사가 종료 0으로 통과했습니다. 1,808개 텐서와 303,272,704개 파라미터를 weights_only =True·strict =True로 적재했고 백엔드 검사 19개를 통과했습니다.
++
++당시 실제 얼굴 추론·정확도는 미측정이었습니다.
++
++코드 실행 전 검증과 이후의 얼굴 성능 측정을 구분합니다. IJB 묶음은 Drive 할당량 초과 HTML이 반환되어 확보하지 못했으며 우회하지 않습니다.
++
++실시간 대시보드는 읽기 전용 실제 API와 WebGL 3D 작업 흐름을 연결했습니다.
++
++형식·프로세스 문구·로그 회귀 검사 19개·production build·실제 브라우저의 정지/재생·단계 선택·원 보고/실측 탭·로그 필터/갱신을 확인했습니다.
++
++이는 얼굴 정확도나 전체 시스템 독립 검증 완료가 아닙니다.
++
++모바일 크기와 모션 축소 환경의 실제 렌더 검사는 도구 제한으로 미확인입니다.
++
++<a id="️-실제-단계와-차수"></a>
++
++## 실제 단계와 차수
++
++| 차수 | 자료 폴더 | 설명 · 직전 비교 |
++| --- | --- | --- |
++| 1 단계 1차 | [자료](1단계/1차) | [합성 진단 총괄](1단계/1차/reports/총괄_보고서.md)<br>[최초 비교](docs/INITIAL_DIFF.md) |
++| 2 단계 1차 | [자료](2단계/1차) | [이전 CT 준비와 실행 기록](2단계/1차/README.md)<br>[당시 전체 비교](docs/STAGE2_PREPARATION_DIFF.md) |
++| 1 단계 2차 | [자료](1단계/2차) | [새 얼굴 모델·LFW 실측·실시간 대시보드](1단계/2차/README.md)<br>[직전 공개 기준 이후 전체 비교](docs/STAGE1_REVISION2_DIFF.md) <br>[화면 통합 비교](1단계/2차/화면통합_비교/README.md) |
++
++기존 AdaFace CT 실행은 사용자 요청으로 중단했고 원본·체크포인트·부분 결과를 보존합니다. 과거 문서의 실행 중 표시는 당시 시점 기록이며 현재 재개 지시가 아닙니다.
++
++1 단계 1차의 합성 진단 30 항목은 얼굴 정확도나 30회 학습이 아닙니다. 2 단계의 30 설정 계획을 완료된 새 모델 실험으로 집계하지 않습니다. 3 단계와 최종 본은 미완료입니다.
++
++<a id="-재현과-후속-연구"></a>
++
++## 재현과 후속 연구
++
++LFW는 고정 6,000 쌍·10-fold, IJB-C는 template/media와 TAR/FAR 조건을 분리해 평가합니다.
++
++새 정렬기와 저자 정렬 입력이 다르면 그 차이를 기록합니다.
++
++얼굴 성능을 직접 확인한 뒤 CT 전이의 동일 분할·전처리·학습 예산과 필터 비교를 새 차수로 수행합니다.
++
++환자 매핑이 확인되는 자료의 환자 그룹 검증과 매핑 미확인 탐색 자료를 혼합하지 않습니다.
++
++[새 차수 실행·제약](1단계/2차/README.md) · [얼굴 평가 요구사항](1단계/2차/docs/요구사항.md) · [상태 API](1단계/2차/docs/상태_API.md) · [보존한 공통 프로토콜](1단계/1차/docs/공통_실험_프로토콜.md)
++
++<a id="-공개-범위와-이용-조건"></a>
++
++## 공개 범위와 이용 조건
++
++코드·설정·검사·집계 기술 보고서와 글꼴 라이선스만 공개합니다. 얼굴·CT 원영상·개별 예측·임베딩·학습 가중치·비공개 운영 기록·개인 지침·실행 캐시는 제외합니다. 원모델 코드와 가중치·학습 자료의 이용 조건은 별도로 준수하며 임의의 데이터 재배포 허가를 붙이지 않습니다.
++
++[TopoFR 저자 코드](https://github.com/DanJun6737/TopoFR) · [원논문](https://arxiv.org/html/2410.10587v1) · [LUNA25 영상](https://zenodo.org/records/14223624) · [LUNA25 주석](https://zenodo.org/records/14673658)
++
++현재 자료는 연구 진행 기술 기록입니다. 논문 원고·동일 원고 PDF·임상 검증 결과는 없으며 익명성 보장이나 실제 최고 정확도를 주장하지 않습니다. 코드와 문서 작성·검사에 AI 지원을 사용했습니다.
++
++<a name="-검증된-준비와-실제-관측--2026-11-03"></a>
++## 준비 시점의 검증과 관측 — 2026-11-03
++
++이 절은 LFW 실제 평가 전에 수행한 준비 과정과 실패 기록입니다. 이후 평가 결과는 위의 최신 실측 절을 따릅니다.
++
++코드 실행 전 독립 검증에서 Python72개·Node19개 검사와 프런트 빌드가 통과했습니다.
++
++이 공개 코드 판본은 당시 검증된 백엔드 26 파일 보존 본과 프런트 18 파일을 사용합니다.
++
++이후 개발 중인 제한 primitive reader와 새 검사는 포함하지 않습니다.
++
++코드 검사는 얼굴 성능 재현 결과가 아닙니다.
++
++CPU 가중치 검사는 weights_only =True·strict =True로 1,808개 텐서와 303,272,704개 파라미터를 적재했습니다.
++
++원 보고 IJB-C TAR97.84%@FAR=1e-4·96.71%@FAR=1e-5와 LFW99.87%는 저자 보고이며 직접 측정 값이 아닙니다.
++
++공개 후보의 같은 조건에서 선택한 모델로, 모든 상용·미공개 모델을 포함한 절대 최고를 주장하지 않습니다.
++
++첫 실제 준비는 원본 추출 뒤 한글 ONNX 파일명 로딩에서 실패했습니다.
++
++같은 공식 SHA의 바이트를 공식 buffer API에 전달하도록 보완했습니다.
++
++두 번째는 정렬 3975/7701 관측 중 상태 파일 원자 교체의 WinError5로 실패했습니다.
++
++제한된 일시 점유 재시도로 보완했으며 실제 점유 주체는 미확정입니다.
++
++과거 75초 정식 검사 시간 초과는 실패로 보존했고 후속 정식 검사는 통과했지만 당시 원인은 확정하지 않았습니다.
++
++세 번째 실제 준비는 14:43:39~14:45:15 전체 7,701개를 검사해 7,631개 성공·70개 실패·다중 얼굴 511개를 기록했습니다.
++
++검출·정렬 성공률 99.0910%는 얼굴 인식 정확도가 아닙니다.
++
++고정 6,000 쌍을 모두 준비하지 못해 protocol_unmet으로 종료했고 실패 쌍을 삭제하거나 임의 resize로 대체하지 않았습니다.
++
++TopoFR GPU 추론과 얼굴 정확도 산출은 0회입니다.
++
++공식 InsightFace MS1MV2 ZIP의 faces_emore/lfw.bin 한 파일을 정상 206 범위 응답으로 획득했습니다.
++
++해제 크기 64,738,112바이트·CRC32 2d7d0c73·DEFLATE 종료·남는 데이터 검사를 확인했습니다.
++
++최초 로컬 SHA-256은 9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593이며 저자의 별도 게시 SHA 대조가 아닙니다.
++
++실행 없는 정적 검사에서 30,044개 opcode·영상 문자열 12,000개·참/거짓 각 3,000개·GLOBAL/REDUCE0·후 행 0을 확인했습니다.
++
++일반 pickle 역직렬화·영상 decode·인식 평가를 완료했다는 뜻은 아닙니다.
++
++TopoFR 저자 평가 당시 바이트와 동일성은 미확인입니다.
++
++IJB-C는 외부 서비스 할당량 대기입니다.
++
++기존 AdaFace CT 실행은 사용자 중단·보존 상태이며 새 모델 결과로 섞지 않습니다.
++
++모바일·모션 축소 런 타임 검증은 미확인입니다.
++
++데스크톱에서는 실제 WebGL 정지/재생·단계 선택·로그·실측 빈 상태와 영상/초 레이블 및 처리량 159 관측을 접근성 트리로 확인했습니다.
++
++해당 상단 스크린 샷은 하단 레이블의 시각 증거와 구분합니다.
++
++이 자료는 코드·설정·집계 기술 진행 기록입니다. 개별 검사나 수리를 30개 연구·30회 학습으로 세지 않습니다. 논문 원고가 없으므로 논문 PDF는 적용하지 않습니다.
++
++당시 실제 얼굴 성능 평가와 후속 CT 연구는 미완료였습니다. 이후 LFW 평가는 완료했으며 후속 CT 연구는 미완료입니다.
++
++[정렬 전체 집계](1단계/2차/reports/lfw_yunet_coverage.json) · [공식 파일 획득·정적 집계](1단계/2차/reports/lfw_official_acquisition.json)
++
++</details>
+diff --git a/docs/REVISION_INDEX.md b/docs/REVISION_INDEX.md
+index 2301387..7f1d2f4 100644
+--- a/docs/REVISION_INDEX.md
++++ b/docs/REVISION_INDEX.md
+@@ -1,179 +1,8 @@
+-<!-- language-choice:start -->
+-🔵 **한국어** · [English overview](../en/README.md)
+-<!-- language-choice:end -->
+-
+-<a id="️-차수와-검토-회차"></a>
+-
+-# 차수와 검토 회차
+-
+-<!-- reading-levels17:start -->
+-<details>
+-<summary>읽기 수준 선택</summary>
+-
+-| 레벨 | 읽는 목적 |
+-| --- | --- |
+-| [LEVEL 1 - Beginner](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | 목적과 입력·출력을 쉬운 말로 이해하기 |
+-| [LEVEL 2 - Explorer](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | 주요 기능과 전체 처리 흐름 살펴보기 |
+-| [LEVEL 3 - Practitioner](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | 설정·실행 순서와 결과 확인하기 |
+-| [LEVEL 4 - Advanced](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | 구현 선택과 조건·한계 비교하기 |
+-| [LEVEL 5 - Expert](%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | 세부 근거와 재현 조건 검토하기 |
+-
+-</details>
+-<!-- reading-levels17:end -->
+-
+-> **최신 실측:** LFW6,000 쌍·10fold 정확도 99.85%, 저자 보고 99.87% 대비 −0.02%p. 독립 재계산 일치. IJB-C는 미측정이며 입력 동일성의 한계가 남아 있습니다.
+-
+-[실제 평가 상세](../1단계/2차/reports/TopoFR_LFW_실제_평가_결과.md) · [기계 판독 집계](../1단계/2차/reports/lfw_official_result.json) · [모델 선정과 시점별 기록](../1단계/2차/reports/모델_선정과_현재_진행.md)
+-
+-<a id="-실제-lfw-평가-결과--2026-11-03"></a>
+-
+-## 실제 LFW 평가 결과 — 2026-11-03
+-
+-TopoFR-R200 Glint360K를 공식 MS1MV2 제공 정렬 LFW의 6,000 쌍으로 평가해 10fold 평균 정확도 **99.85%**를 얻었습니다.
+-
+-정답 5,991·오답 9(동일인 오거부 9·타인 오수락 0), fold 표준 편차 0.203443%p(ddof =0)입니다.
+-
+-표준 편차는 신뢰구간이 아닙니다.
+-
+-저자 보고 99.87%와 차이는 −0.02%p입니다.
+-
+-영상 입력 12,000회는 중복을 포함하며 고유 영상·인물 12,000개를 뜻하지 않습니다.
+-
+-실제 GPU 평가는 15:52:20~16:01:53 한국 시각에 FP32·batch4·원본/좌우반전 특징 합으로 완료했습니다. 시험 fold와 분리한 5,400 쌍에서 임계값을 고르고 6,000 쌍을 한 번씩 평가했습니다.
+-
+-재학습·삭제쌍·결과에 맞춘 전처리 변경 없이 저장 특징에서 구현자와 다른 검증자가 별도 NumPy 거리·임계값·10fold 수치를 재계산해 일치를 확인했습니다.
+-
+-저자 당시 bin의 전체 SHA와 MXNet/OpenCV 디코딩의 픽셀 동일성은 미확인입니다.
+-
+-따라서 완전히 같은 입력 재현·통계적 동등성·세계 절대 최고를 주장하지 않습니다.
+-
+-주 비교 지표인 IJB-C TAR97.84%@FAR=1e-4는 계속 저자 보고이며 IJB-C는 외부 할당 량 대기입니다.
+-
+-LFW 실측으로 IJB-C·의료/임상·전체 단계 완료를 대체하지 않습니다.
+-
+-같은 1 단계 2차의 후속 수정으로 제한 primitive 로더·공식 입력 캐시·평가 실행과 관련 검사·문서를 반영했습니다.
+-
+-새 차수나 30회 연구를 만들지 않았습니다.
+-
+-원형 26 파일과 기존 YuNet70 실패 집계는 보존하고 freeze10 백 엔드 28 파일·동일 프런트 18 파일을 사용합니다.
+-
+-실제 얼굴/CT·개별 특징·예측·점수·가중치·운영 로그는 공개하지 않습니다.
+-
+-논문 원고 없이 기술 진행 보고서와 익명 집계만 공개합니다.
+-
+-<a id="️-직전-준비-공개-시점의-기록"></a>
+-
+-## 직전 준비 공개 시점의 기록
+-
+-아래 미측정·미실행·개발 보류 문구는 준비 커밋 f221d44 시점의 기록입니다. 위 실측 및 후속 검증 결과와 구분합니다.
+-
+-1 단계 2차는 새 TopoFR 얼굴 벤치 마크 재현과 실시간 대시보드입니다.
+-
+-직접 얼굴 성능은 미측정이며 IJB 외부 할당 량 대기·CPU strict 적재 검사 통과와 GPU 얼굴 평가 미측정을 구분합니다.
+-
+-이전 AdaFace CT 실행은 사용자 중단 상태이고 과거 문서는 당시 관측입니다. 3 단계·최종 본은 미완료입니다.
+-
+-| 차수 | 자료 폴더 | 상세 설명 | 직전 비교 |
+-| --- | --- | --- | --- |
+-| 1 단계 1차 | [폴더](../1단계/1차) | [총괄 보고서](../1단계/1차/reports/총괄_보고서.md) | [최초 전체 비교](INITIAL_DIFF.md) |
+-| 2 단계 1차 | [폴더](../2단계/1차) | [학습 전 준비 검증·재시작 확인](../2단계/1차/README.md) | [직전 공개본 이후 전체 비교](STAGE2_PREPARATION_DIFF.md) |
+-| 1 단계 2차 | [폴더](../1단계/2차) | [새 얼굴 모델·LFW 실측·대시보드](../1단계/2차/README.md) | [새 차수 전체 비교](STAGE1_REVISION2_DIFF.md)  · [화면 통합 비교](../1단계/2차/화면통합_비교/README.md) |
+-
+-1 단계는 최초 산출물로 초기 README와 비교하며, 2 단계는 직전 1 단계 공개 커밋 이후의 실제 전체 변경과 비교합니다.  
+-아래 30개 회차는 보존한 1 단계 1차의 합성 검토이며 새 얼굴 모델의 재현 횟수나 2 단계 학습 완료 수가 아닙니다.
+-
+-| 검토 회차 | 보고서 | 직접 결과 |
+-| --- | --- | --- |
+-| 01 | [보고서](../1단계/1차/reports/01_rgb_endpoints.md) | [JSON](../1단계/1차/results/01_rgb_endpoints.json) |
+-| 02 | [보고서](../1단계/1차/reports/02_grayscale_replication.md) | [JSON](../1단계/1차/results/02_grayscale_replication.json) |
+-| 03 | [보고서](../1단계/1차/reports/03_resize_non_square.md) | [JSON](../1단계/1차/results/03_resize_non_square.json) |
+-| 04 | [보고서](../1단계/1차/reports/04_bgr_explicit.md) | [JSON](../1단계/1차/results/04_bgr_explicit.json) |
+-| 05 | [보고서](../1단계/1차/reports/05_float_normalization.md) | [JSON](../1단계/1차/results/05_float_normalization.json) |
+-| 06 | [보고서](../1단계/1차/reports/06_reject_nan.md) | [JSON](../1단계/1차/results/06_reject_nan.json) |
+-| 07 | [보고서](../1단계/1차/reports/07_reject_infinity.md) | [JSON](../1단계/1차/results/07_reject_infinity.json) |
+-| 08 | [보고서](../1단계/1차/reports/08_reject_range.md) | [JSON](../1단계/1차/results/08_reject_range.json) |
+-| 09 | [보고서](../1단계/1차/reports/09_reject_channels.md) | [JSON](../1단계/1차/results/09_reject_channels.json) |
+-| 10 | [보고서](../1단계/1차/reports/10_reject_shape.md) | [JSON](../1단계/1차/results/10_reject_shape.json) |
+-| 11 | [보고서](../1단계/1차/reports/11_inference_single.md) | [JSON](../1단계/1차/results/11_inference_single.json) |
+-| 12 | [보고서](../1단계/1차/reports/12_inference_batch.md) | [JSON](../1단계/1차/results/12_inference_batch.json) |
+-| 13 | [보고서](../1단계/1차/reports/13_batch_independence.md) | [JSON](../1단계/1차/results/13_batch_independence.json) |
+-| 14 | [보고서](../1단계/1차/reports/14_deterministic_repeat.md) | [JSON](../1단계/1차/results/14_deterministic_repeat.json) |
+-| 15 | [보고서](../1단계/1차/reports/15_input_sensitivity.md) | [JSON](../1단계/1차/results/15_input_sensitivity.json) |
+-| 16 | [보고서](../1단계/1차/reports/16_frozen_gradient.md) | [JSON](../1단계/1차/results/16_frozen_gradient.json) |
+-| 17 | [보고서](../1단계/1차/reports/17_frozen_bn.md) | [JSON](../1단계/1차/results/17_frozen_bn.json) |
+-| 18 | [보고서](../1단계/1차/reports/18_head_gradient.md) | [JSON](../1단계/1차/results/18_head_gradient.json) |
+-| 19 | [보고서](../1단계/1차/reports/19_head_update.md) | [JSON](../1단계/1차/results/19_head_update.json) |
+-| 20 | [보고서](../1단계/1차/reports/20_unfrozen_gradient.md) | [JSON](../1단계/1차/results/20_unfrozen_gradient.json) |
+-| 21 | [보고서](../1단계/1차/reports/21_refreeze.md) | [JSON](../1단계/1차/results/21_refreeze.json) |
+-| 22 | [보고서](../1단계/1차/reports/22_checkpoint_roundtrip.md) | [JSON](../1단계/1차/results/22_checkpoint_roundtrip.json) |
+-| 23 | [보고서](../1단계/1차/reports/23_missing_checkpoint.md) | [JSON](../1단계/1차/results/23_missing_checkpoint.json) |
+-| 24 | [보고서](../1단계/1차/reports/24_mismatch_checkpoint.md) | [JSON](../1단계/1차/results/24_mismatch_checkpoint.json) |
+-| 25 | [보고서](../1단계/1차/reports/25_seed_reproduction.md) | [JSON](../1단계/1차/results/25_seed_reproduction.json) |
+-| 26 | [보고서](../1단계/1차/reports/26_cuda_fp32.md) | [JSON](../1단계/1차/results/26_cuda_fp32.json) |
+-| 27 | [보고서](../1단계/1차/reports/27_cuda_fp16.md) | [JSON](../1단계/1차/results/27_cuda_fp16.json) |
+-| 28 | [보고서](../1단계/1차/reports/28_cuda_bfloat16.md) | [JSON](../1단계/1차/results/28_cuda_bfloat16.json) |
+-| 29 | [보고서](../1단계/1차/reports/29_channels_last.md) | [JSON](../1단계/1차/results/29_channels_last.json) |
+-| 30 | [보고서](../1단계/1차/reports/30_cpu_cuda_parity.md) | [JSON](../1단계/1차/results/30_cpu_cuda_parity.json) |
+-
+-<a id="-검증된-준비와-실제-관측--2026-11-03"></a>
+-
+-## 검증된 준비와 실제 관측 — 2026-11-03
+-
+-코드 실행 전 독립 검증에서 Python72개·Node19개 검사와 프런트 빌드가 통과했습니다.
+-
+-이 공개 코드 판본은 당시 검증된 백 엔드 26 파일 보존 본과 프런트 18 파일을 사용합니다.
+-
+-이후 개발 중인 제한 primitive reader와 새 검사는 포함하지 않습니다.
+-
+-코드 검사는 얼굴 성능 재현 결과가 아닙니다.
+-
+-CPU 가중치 검사는 weights_only =True·strict =True로 1,808개 텐서와 303,272,704개 파라미터를 적재했습니다.
+-
+-원 보고 IJB-C TAR97.84%@FAR=1e-4·96.71%@FAR=1e-5와 LFW99.87%는 저자 보고이며 직접 측정 값이 아닙니다.
+-
+-공개 후보의 같은 조건에서 선택한 모델로, 모든 상용·미공개 모델을 포함한 절대 최고를 주장하지 않습니다.
+-
+-첫 실제 준비는 원본 추출 뒤 한글 ONNX 파일명 로딩에서 실패했습니다.
+-
+-같은 공식 SHA의 바이트를 공식 buffer API에 전달하도록 보완했습니다.
+-
+-두 번째는 정렬 3975/7701 관측 중 상태 파일 원자 교체의 WinError5로 실패했습니다.
+-
+-제한된 일시 점유 재시도로 보완했으며 실제 점유 주체는 미확정입니다.
+-
+-과거 75초 정식 검사 시간 초과는 실패로 보존했고 후속 정식 검사는 통과했지만 당시 원인은 확정하지 않았습니다.
+-
+-세 번째 실제 준비는 14:43:39~14:45:15 전체 7,701개를 검사해 7,631개 성공·70개 실패·다중 얼굴 511개를 기록했습니다.
+-
+-검출·정렬 성공률 99.0910%는 얼굴 인식 정확도가 아닙니다.
+-
+-고정 6,000 쌍을 모두 준비하지 못해 protocol_unmet으로 종료했고 실패 쌍을 삭제하거나 임의 resize로 대체하지 않았습니다.
+-
+-TopoFR GPU 추론과 얼굴 정확도 산출은 0회입니다.
+-
+-공식 InsightFace MS1MV2 ZIP의 faces_emore/lfw.bin 한 파일을 정상 206 범위 응답으로 획득했습니다.
+-
+-해제 크기 64,738,112바이트·CRC32 2d7d0c73·DEFLATE 종료·남는 데이터 검사를 확인했습니다.
+-
+-최초 로컬 SHA-256은 9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593이며 저자의 별도 게시 SHA 대조가 아닙니다.
+-
+-실행 없는 정적 검사에서 30,044개 opcode·영상 문자열 12,000개·참/거짓 각 3,000개·GLOBAL/REDUCE0·후 행 0을 확인했습니다.
+-
+-일반 pickle 역직렬화·영상 decode·인식 평가를 완료했다는 뜻은 아닙니다.
+-
+-TopoFR 저자 평가 당시 바이트와 동일성은 미확인입니다.
+-
+-IJB-C는 외부 서비스 할당량 대기입니다.
+-
+-기존 AdaFace CT 실행은 사용자 중단·보존 상태이며 새 모델 결과로 섞지 않습니다.
+-
+-모바일·모션 축소 런 타임 검증은 미확인입니다.
+-
+-데스크톱에서는 실제 WebGL 정지/재생·단계 선택·로그·실측 빈 상태와 영상/초 레이블 및 처리량 159 관측을 접근성 트리로 확인했습니다.
+-
+-해당 상단 스크린 샷은 하단 레이블의 시각 증거와 구분합니다.
+-
+-이 자료는 코드·설정·집계 기술 진행 기록입니다.  
+-개별 검사나 수리를 30개 연구·30회 학습으로 세지 않습니다.  
+-논문 원고가 없으므로 논문 PDF는 적용하지 않습니다.  
+-실제 얼굴 성능 평가와 후속 CT 연구는 미완료입니다.
++# 전체 차수
++
++| 차수 | 자료 | 상세 | 직전 비교 |
++|---|---|---|---|
++| 1 단계 1차 | [자료](../1단계/1차/) | [설명](../1단계/1차/reports/총괄_보고서.md) | [비교](../docs/INITIAL_DIFF.md) |
++| 2 단계 1차 | [자료](../2단계/1차/) | [설명](../2단계/1차/README.md) | [비교](../docs/STAGE2_PREPARATION_DIFF.md) |
++| 1 단계 2차 | [자료](../1단계/2차/) | [설명](../1단계/2차/README.md) | [비교](../docs/STAGE1_REVISION2_DIFF.md) |
++| 1 단계 3차 | [자료](../1단계/3차/) | [설명](../1단계/3차/docs/차수설명.md) | [비교](../1단계/3차/docs/차수비교.md) |
+diff --git a/docs/changes/face-stage1-r3-full.md b/docs/changes/face-stage1-r3-full.md
+new file mode 100644
+index 0000000..9d45954
+--- /dev/null
++++ b/docs/changes/face-stage1-r3-full.md
+@@ -0,0 +1,76 @@
++# 전체 변경 / Full comparison
++
++Baseline `e165ab06b1601fb9dbb42f195761d92fc112ac58`. Join raw parts in order; SHA-256 `70393c5a8bbdf87ec079ac6479ec850ff9d0dc23dc91521f35b0de71d7787268`. This generated index and its parts are excluded from their own diff.
++
++| Part | Bytes | SHA-256 |
++|---|---:|---|
++| [part-001.diff](face-stage1-r3-parts/part-001.diff) | 80000 | `94fff582c467363debde89f3436d699f68dd53745311b6a927503a27f5e19294` |
++| [part-002.diff](face-stage1-r3-parts/part-002.diff) | 80000 | `22200121de18e8f8a00d377c4bbd1bbb4d74cf1dfdde369cbad515d938d035e5` |
++| [part-003.diff](face-stage1-r3-parts/part-003.diff) | 80000 | `003beab5aa32bdbbb5b853c9292431c06b436b6e91fb707ca632586e02c014b3` |
++| [part-004.diff](face-stage1-r3-parts/part-004.diff) | 80000 | `417abe4492c9a804c2f06f13f89db76c3098af703a93450f7271db267651b529` |
++| [part-005.diff](face-stage1-r3-parts/part-005.diff) | 80000 | `b5ee2e86ff54fdb4619a83a46540402860884f3feb067db686e6f90a03259440` |
++| [part-006.diff](face-stage1-r3-parts/part-006.diff) | 80000 | `90946882ff3a746e4029bd8df6ff8f4b9e67f4e0c846ca3054fcc48097578a61` |
++| [part-007.diff](face-stage1-r3-parts/part-007.diff) | 80000 | `9ea8d6e03e6dda6c71b3f8ceb487da29b1073ba1433994d66234774d323785f1` |
++| [part-008.diff](face-stage1-r3-parts/part-008.diff) | 80000 | `079d390e81eaf097aba3173936aa3ace08852f2ef4b8c09fdb441879e0855723` |
++| [part-009.diff](face-stage1-r3-parts/part-009.diff) | 80000 | `5ad6c100c30f240a1ce205a2e9c132a5d3ec940e7c833c7bfb84974b4c3c37a8` |
++| [part-010.diff](face-stage1-r3-parts/part-010.diff) | 80000 | `fef81a7e004507e8d41c3d903d1076f7bce7528e4ab1bcda7c321f9fe702c430` |
++| [part-011.diff](face-stage1-r3-parts/part-011.diff) | 80000 | `fdc2d22cb126c6ba07594fb11a4e0cbbb0c9e76a20f1c98310009625bf172762` |
++| [part-012.diff](face-stage1-r3-parts/part-012.diff) | 80000 | `31e70f35343242107223b25b90234231246e999ddada30ac12930728791f7aad` |
++| [part-013.diff](face-stage1-r3-parts/part-013.diff) | 80000 | `7c190ee1f6c11a857a5034d17893d0b13d128f048c99c6d4ed94023c19a71f9b` |
++| [part-014.diff](face-stage1-r3-parts/part-014.diff) | 80000 | `5f07cc6891cd8baa0c6e6c9d18e25d7b2d27c2d8808ab303ecff4a8314978bb0` |
++| [part-015.diff](face-stage1-r3-parts/part-015.diff) | 80000 | `e6f675739134316b9c4d267fcd489259dc6f3587314b7508649184f8bf3b75e5` |
++| [part-016.diff](face-stage1-r3-parts/part-016.diff) | 80000 | `e5e6fb86bb0119362bd4d01c9f8d3a9389d7aef860abd1aa6b45be88c619f810` |
++| [part-017.diff](face-stage1-r3-parts/part-017.diff) | 80000 | `656691ba09a53bf685072520d48699c61ae592d37209357882db0028a85401cb` |
++| [part-018.diff](face-stage1-r3-parts/part-018.diff) | 80000 | `5564e604c33e69e8fa68e2be25357fefcfb71b08faf70efbbe97603a596c5c93` |
++| [part-019.diff](face-stage1-r3-parts/part-019.diff) | 80000 | `9f7122e3ab4706ee4655d25339cb764c4c7f032fff095179de06a0eabea4eb6d` |
++| [part-020.diff](face-stage1-r3-parts/part-020.diff) | 80000 | `e105dbacc2e1f483f648944e7fe5fad7deb1efea785d9ba07152f95c80fd3059` |
++| [part-021.diff](face-stage1-r3-parts/part-021.diff) | 80000 | `96596c6d495c764d7b3e41504f5ab71d0bb7d4e9d0a49b68e3f435c5d5eca7cd` |
++| [part-022.diff](face-stage1-r3-parts/part-022.diff) | 80000 | `b5ff68457059983fd3378171d86ba19131ed36549f96ffe4fa2042d861d61d6c` |
++| [part-023.diff](face-stage1-r3-parts/part-023.diff) | 80000 | `8bdfa21b4abd16962819b46913677187199a166033f53c4e74a90dfa5565a39c` |
++| [part-024.diff](face-stage1-r3-parts/part-024.diff) | 2960 | `92ac0bc55a2f1ff38caf52928f5a40d60ef48e86dbdeb5f0bc38d1a27c7a8943` |
++
++| File | Change | Bytes | SHA-256 |
++|---|---|---:|---|
++| `1단계/3차/Astryx-MIT-LICENSE.txt` | added | 1077 | `a6855be541fc8f446acd1bc4f2f8efce1ace6dce71dba32fcd8da553ee54b473` |
++| `1단계/3차/README.md` | added | 624 | `bf0b123a3433cf47429d11b6e796ac7a7be81e9ffeff557b7af79f963d0d3476` |
++| `1단계/3차/dashboard/frontend/index.html` | added | 361 | `cc9d849907b876f605a62e608908fe0f0b4037cb7c846fff5e134bc43e6b9b9d` |
++| `1단계/3차/dashboard/frontend/package.json` | added | 498 | `694e9149a4007338f3142a1b6018fe5add90b88e9d33010842838749b0c9c44d` |
++| `1단계/3차/dashboard/frontend/public/fonts/NanumGothic-Bold.ttf` | added | 2073868 | `f96298f9fb18e364d2370f4c3ce948ac67a2b61af992d7234bc15c42b033c674` |
++| `1단계/3차/dashboard/frontend/public/fonts/OFL.txt` | added | 4534 | `eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f` |
++| `1단계/3차/dashboard/frontend/src/App.jsx` | added | 7186 | `dc2e9e9d3ba0890c51075f4e3e90b262801b37c823047a6fe4f95c18f05385ee` |
++| `1단계/3차/dashboard/frontend/src/Icon.jsx` | added | 1081 | `2056070a2dd618509f481cc02abd78dc44fd26c8e5e0a3d0af07019f08df537a` |
++| `1단계/3차/dashboard/frontend/src/Panels.jsx` | added | 11904 | `352700dd0c7461490287530eb3ccfcb6ba7d211b62bfb63a8fb61cc23ce1efff` |
++| `1단계/3차/dashboard/frontend/src/Workflow.jsx` | added | 10721 | `34cb7053b1446d0cee054f85f912cbce1bfad8e2a41c73630737fc0b80168c13` |
++| `1단계/3차/dashboard/frontend/src/astryx-adapter.css` | added | 8231 | `d1f6529bcfcbe234cac1f8192cd1f4e613e4b905647da78a2ef2718db34f4898` |
++| `1단계/3차/dashboard/frontend/src/astryx-components.css` | added | 314582 | `b58fed6956c9239d55a06937e9887cb660461070a3d56d8620f2d6016e461e17` |
++| `1단계/3차/dashboard/frontend/src/astryx-official.css` | added | 30284 | `7b87f44cf2e3000e1aa5e94cff5ccfcee9c665e886657082508854c373dc1bf5` |
++| `1단계/3차/dashboard/frontend/src/astryx-theme.css` | added | 2003 | `36b47bed13e3849aad0d41dc58655c8f4d2b831936026a5a8efcafb753dd416c` |
++| `1단계/3차/dashboard/frontend/src/format.js` | added | 3359 | `1a032d3274123288a69610f19e63f45efd983bb58b43a1b97b73d1c47e9c01e5` |
++| `1단계/3차/dashboard/frontend/src/format.test.js` | added | 4346 | `18ecfd076ae53dce6c1e314a391906288d76ea7fd7be227cbb70f5c010adf340` |
++| `1단계/3차/dashboard/frontend/src/main.jsx` | added | 319 | `9a0a3766f4b7554551d10633d2d54d4e5315eb5977328663832063112b3652c8` |
++| `1단계/3차/dashboard/frontend/src/styles.css` | added | 15395 | `2ffb89bb8a9f7d80c5d1b1a2479e03f9c0ffdc93d70faab97c82226a4e864eb4` |
++| `1단계/3차/dashboard/frontend/src/theme.js` | added | 550 | `3c340181c66600c6a934b5059d18b198949b3e2b3f0eb09108e7813d57aed844` |
++| `1단계/3차/dashboard/frontend/src/useLogs.test.js` | added | 4959 | `87ad307560da0e11446332efec1639e8cb5436246c239728692bb968ce8d53e1` |
++| `1단계/3차/dashboard/frontend/src/useStatus.js` | added | 3046 | `60ea9483d19ef4f9a2b0a847bfe9bd61432f4b8e7c5c865f74289a50277a65cb` |
++| `1단계/3차/dashboard/frontend/vite.config.js` | added | 841 | `1fe288e787bd1244bde98766b13130b53bd0805885451183e4ef126cf9671b52` |
++| `1단계/3차/docs/code-map.md` | added | 3145 | `b9d3c820c82a01130c68e10318869b9a3a1957f26e89bf17d0c20c1b70cc6a73` |
++| `1단계/3차/docs/차수비교.md` | added | 623 | `7af2331424ea0b5a39ebb620ca6467c399283a5f64778ec314be8e5295ec5d71` |
++| `1단계/3차/docs/차수설명.md` | added | 3397 | `3818753eeed7224465814de706430be51de29017f8b49dec4a93b56046be3900` |
++| `1단계/3차/server.py` | added | 10159 | `4383f69c12b40cb811af78e65881ab554b3fcc3faff2780f6b2d09d1e31f41c3` |
++| `1단계/3차/테마생성.py` | added | 1835 | `5e933b7f8724f468dfe641b1e86c589190557c8a1b81bb0786394f01ab29005e` |
++| `1단계/3차/테마설정.json` | added | 232 | `23f3fd175610c173b233aa1ddddeaec29c79f313436ef5ac2d09895c0aa4dc87` |
++| `README.md` | modified | 17454 | `a7faf86a0ba03eb1964ce4e4352e9e6224b5a2de6a0b32a6b439cb504b0c15dc` |
++| `docs/REVISION_INDEX.md` | modified | 634 | `f488876a3814d925c0d3a53ad59fb932cbb53ddbccc5feda908de9ba7022f599` |
++| `docs/changes/face-stage1-r3.md` | added | 431 | `792fce23d492f02e2a81bdedcfea403f5fd740bdfc324674599710958d2c4663` |
++| `docs/읽기안내/레벨1.md` | modified | 15900 | `12eefeed934a887aebf198066b35a32814d6fe087b65b70fdb7131ee80d4cf27` |
++| `docs/읽기안내/레벨2.md` | modified | 15658 | `33061fd5f531805e6ab8ca0c6deef86e77f51cba0b5c178856d01eb9143b3211` |
++| `docs/읽기안내/레벨3.md` | modified | 15725 | `68a84ce5e1c1ea0ec99377b24f94eafc6592984befd0e6ec54391915f12fd835` |
++| `docs/읽기안내/레벨4.md` | modified | 15797 | `95ce5ab84d907734934c695b09021af37cf9b5240bb0c8db94700e1db6b101e9` |
++| `docs/읽기안내/레벨5.md` | modified | 15957 | `3e3219c05faf7ec09adda162395a87a122c5b7f82435377d9f905e5b62e8c81b` |
++| `en/README.md` | modified | 18395 | `6cc396801ae81f11751b2100040cd00e1a20ad8388c16dfece273bc4c89ff64c` |
++| `en/docs/levels/level1.md` | added | 552 | `9e6443013486fbee3f91898701aa4a8901a6f13e76fa857d8c3e6be1db545c1a` |
++| `en/docs/levels/level2.md` | added | 552 | `03c3574d10ac12845fb700a040b033e33d5ff135c6feb52089509522ae58b510` |
++| `en/docs/levels/level3.md` | added | 556 | `f55d43c01f402adacc5c01bc75cb4f02dc6576060c7ab999f06792ab8cd063c0` |
++| `en/docs/levels/level4.md` | added | 552 | `1a5f5067546a7f4ad6f1be4a3bc5eba1d3589e84f9c9d79608312b81092c2abd` |
++| `en/docs/levels/level5.md` | added | 550 | `26c7eae056325ad996af74a2909925301a4f1d9749956a81cbe48b0c2a7e42cc` |
++| `en/docs/round3.md` | added | 3572 | `1daa13b8a228fb984e13893ae78aff14dd432ec30485e4c3dbe0a54c1292b18e` |
+diff --git a/docs/changes/face-stage1-r3-parts/part-001.diff b/docs/changes/face-stage1-r3-parts/part-001.diff
+new file mode 100644
+index 0000000..3655bd0
+--- /dev/null
++++ b/docs/changes/face-stage1-r3-parts/part-001.diff
+@@ -0,0 +1,1227 @@
++diff --git "a/1\353\213\250\352\263\204/3\354\260\250/Astryx-MIT-LICENSE.txt" "b/1\353\213\250\352\263\204/3\354\260\250/Astryx-MIT-LICENSE.txt"
++new file mode 100644
++index 0000000..72c89ba
++--- /dev/null
+++++ "b/1\353\213\250\352\263\204/3\354\260\250/Astryx-MIT-LICENSE.txt"
++@@ -0,0 +1,21 @@
+++MIT License
+++
+++Copyright (c) 2026 Meta Platforms, Inc.
+++
+++Permission is hereby granted, free of charge, to any person obtaining a copy
+++of this software and associated documentation files (the "Software"), to deal
+++in the Software without restriction, including without limitation the rights
+++to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+++copies of the Software, and to permit persons to whom the Software is
+++furnished to do so, subject to the following conditions:
+++
+++The above copyright notice and this permission notice shall be included in all
+++copies or substantial portions of the Software.
+++
+++THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+++IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+++FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+++AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+++LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+++OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+++SOFTWARE.
++diff --git "a/1\353\213\250\352\263\204/3\354\260\250/README.md" "b/1\353\213\250\352\263\204/3\354\260\250/README.md"
++new file mode 100644
++index 0000000..dacf8c0
++--- /dev/null
+++++ "b/1\353\213\250\352\263\204/3\354\260\250/README.md"
++@@ -0,0 +1,13 @@
+++# 3차 · 얼굴 모델 연구 조회 화면
+++
+++[English](../../en/docs/round3.md)
+++
+++| 읽기 수준 | 설명 |
+++|---|---|
+++| [LEVEL 1 - Beginner](docs/차수설명.md#reading-level-1) | 문제·결과 |
+++| [LEVEL 2 - Explorer](docs/차수설명.md#reading-level-2) | 자료·순서 |
+++| [LEVEL 3 - Practitioner](docs/차수설명.md#reading-level-3) | 구현·실행 조건 |
+++| [LEVEL 4 - Advanced](docs/차수설명.md#reading-level-4) | 실패·경계 |
+++| [LEVEL 5 - Expert](docs/차수설명.md#reading-level-5) | 설계·해석 한계 |
+++
+++[코드 구조](docs/code-map.md) · [직전 비교](docs/차수비교.md)
++diff --git "a/1\353\213\250\352\263\204/3\354\260\250/dashboard/frontend/index.html" "b/1\353\213\250\352\263\204/3\354\260\250/dashboard/frontend/index.html"
++new file mode 100644
++index 0000000..975479e
++--- /dev/null
+++++ "b/1\353\213\250\352\263\204/3\354\260\250/dashboard/frontend/index.html"
++@@ -0,0 +1,10 @@
+++<!doctype html>
+++<html lang="ko">
+++  <head>
+++    <meta charset="UTF-8" />
+++    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+++    <meta name="theme-color" content="#f1fbf7" />
+++    <title>얼굴 모델 연구 · 실험 현황</title>
+++  </head>
+++  <body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+++</html>
++diff --git "a/1\353\213\250\352\263\204/3\354\260\250/dashboard/frontend/package.json" "b/1\353\213\250\352\263\204/3\354\260\250/dashboard/frontend/package.json"
++new file mode 100644
++index 0000000..a1f35d4
++--- /dev/null
+++++ "b/1\353\213\250\352\263\204/3\354\260\250/dashboard/frontend/package.json"
++@@ -0,0 +1,21 @@
+++{
+++  "name": "face-benchmark-dashboard",
+++  "version": "1.0.0",
+++  "private": true,
+++  "type": "module",
+++  "scripts": {
+++    "dev": "vite --host 127.0.0.1",
+++    "build": "vite build",
+++    "test": "node --test src/format.test.js src/useLogs.test.js"
+++  },
+++  "dependencies": {
+++    "react": "19.3.1",
+++    "react-dom": "19.3.1",
+++    "three": "0.187.0",
+++    "@astryxdesign/core": "0.7.17",
+++    "@astryxdesign/theme-neutral": "0.7.17"
+++  },
+++  "devDependencies": {
+++    "vite": "8.3.5"
+++  }
+++}
++diff --git "a/1\353\213\250\352\263\204/3\354\260\250/dashboard/frontend/public/fonts/NanumGothic-Bold.ttf" "b/1\353\213\250\352\263\204/3\354\260\250/dashboard/frontend/public/fonts/NanumGothic-Bold.ttf"
++new file mode 100644
++index 0000000000000000000000000000000000000000..79a9bdc1fa190b5786b247bb5db6a00893e620fb
++GIT binary patch
++literal 2073868
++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

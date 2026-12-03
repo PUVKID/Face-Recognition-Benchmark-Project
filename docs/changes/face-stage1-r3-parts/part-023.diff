@@ -1,0 +1,1111 @@
+id="layout18-table-3-row-3"></a> 실제 추론 조건 | 2026-11-03 한국 시각15:52:20~16:01:53에 FP32·batch4·원본/좌우 반전 특징 합으로 GPU 평가를 완료했습니다.<br>FP32는 수치 정밀도,batch4는 한 번에 처리하는 묶음, 반전은 같은 사진을 좌우로 바꿔 얻은 특징을 함께 쓰는 조건입니다. |
++| <a id="layout18-table-3-row-4"></a> 별도 재계산 | 재학습·실패 쌍 삭제·결과에 맞춘 전처리 변경 없이 저장 특징에서 다른 검증자가 NumPy 거리·임계값·10fold를 재계산해 일치를 확인했습니다. |
++
++
++<a id="semantic-errors-level-4"></a>
++
++### LEVEL 4 · 정확도·오거부·표준편차의 서로 다른 의미
++
++높은 정답률에서 전체 정확도만 보면 오류 비대칭을 놓칠 수 있습니다.
++
++오수락 0은 이 고정 시험 쌍에서의 관측이며 모든 사람을 안전하게 구분한다는 보장은 아닙니다.fold 분산과 저자 대비 차이를 같은 불확실성 지표로 합치지 않습니다.
++
++| 조건·자료 | 의미와 확인 방법 |
++| --- | --- |
++| <a id="layout18-table-4-row-1"></a> 정답과 오 답 | 6,000 쌍 중 정답 5,991·오답 9입니다.<br>동일인을 다른 사람으로 본 오거부 9, 다른 사람을 같은 사람으로 본 오수락 0입니다.<br>두 오류는 다른 위험을 뜻합니다. |
++| <a id="layout18-table-4-row-2"></a> 정확도 표시 | 원값 99.85%를 기본 요약에서는 소수 첫째 자리 반올림 99.9%로 표시합니다.<br>저장 원비율과 전체 정밀도 집계는 결과 JSON에서 확인합니다.<br>원값을 바꾸지 않습니다. |
++| <a id="layout18-table-4-row-3"></a> fold 표준 편차 | 0.203443%p(ddof =0)는 열 fold 정확도의 퍼짐을 나타냅니다.<br>모집단 모양의 추정이나 95% 신뢰 구간으로 바꾸지 않습니다. |
++| <a id="layout18-table-4-row-4"></a> 저자 보고와 차이 | 저자 LFW99.87%와 직접 측정 99.85%의 차이는 −0.02%p입니다.<br>백분율 포인트 차이이며 통계적 동등성이나 우열을 입증하는 검정 결과가 아닙니다. |
++
++
++<a id="semantic-ijb-level-4"></a>
++
++### LEVEL 4·IJB-C와 후속 CT는 별도 평가
++
++얼굴 검증과 의료 전이의 평가 경계를 유지합니다.
++
++FAR 조건이 다른 TAR는 같은 수치로 직접 비교할 수 없으며 데이터 매핑 수준도 다릅니다.
++
++중단 기록·계획 30 설정·실제 실행을 별도 상태로 다뤄야합니다.
++
++| 조건·자료 | 의미와 확인 방법 |
++| --- | --- |
++| <a id="layout18-table-5-row-1"></a> IJB-C 원 보고 | TAR97.84%@FAR=1e-4,96.71%@FAR=1e-5는 저자 보고입니다.<br>FAR는 다른 사람을 잘못 받아들이는 비율의 허용 조건이고,TAR는 그 조건에서 같은 사람을 받아들이는 비율입니다. |
++| <a id="layout18-table-5-row-2"></a> 현재 상태 | IJB-C는 외부 할당량으로 자료 확보 대기이며 직접 미측정입니다.<br>LFW의 쌍 평가와 IJB-C의 template/media 프로토콜을 같은 시험으로 합치지 않습니다. |
++| <a id="layout18-table-5-row-3"></a> CT 전이와 환자분리 | 후속 CT 연구에는 별도 라벨·분할·전처리·학습예산이 필요합니다.환자 매핑이 확인되는 자료의 환자그룹 검증과 매핑 미확인 탐색자료를 섞지 않습니다. |
++| <a id="layout18-table-5-row-4"></a> 다른 단계의 의미 | 1 단계 1차 합성 진단 30 항목은 얼굴 정확도나 30회 학습이 아닙니다. 2 단계 30 설정은 계획이며 새 모델 실험 완료가 아닙니다.<br>기존 AdaFace CT 실행은 사용자 중단·보존 상태이고 3 단계/최종 본은 미완료입니다. |
++
++
++<a id="semantic-preparation-level-4"></a>
++
++### LEVEL 4 · CPU 적재·실패한 정렬·실측의 시점 구분
++
++strict loading은 모델 구조와 파라미터 대응을 확인하지만 입력 동일성·정렬 완전성·정확도를 보장하지 않습니다.
++
++원자 교체 실패의 재시도 보완과 점유 원인 미확정도 분리해야 하며 준비 기록을 현재 상태로 덮어 쓰지 않습니다.
++
++| 조건·자료 | 의미와 확인 방법 |
++| --- | --- |
++| <a id="layout18-table-6-row-1"></a> CPU strict 적재 | 12:08 첫 시도는 필수 생성 인자 문제로 실패했습니다.<br>특징 차원 512·클래스 360,232를 복원해12:14:53에 1,808 텐서·303,272,704 파라미터를 weights_only =True·strict =True로 적재했습니다.<br>당시 얼굴 추론·정확도는 미측정입니다. |
++| <a id="layout18-table-6-row-2"></a> 가중치·입력 동일성 | 가중치 1,214,223,369바이트의 최초 로컬 SHA는 고정했으나 공식 전체 체크섬 대조는 아닙니다.<br>저자 당시 bin 전체 SHA와 MXNet/OpenCV 픽셀 동일성은 미확인입니다. |
++| <a id="layout18-table-6-row-3"></a> 이전 준비 실패 | 한글 ONNX 경로 문제는 같은 공식 바이트의 buffer API로 보완했습니다.<br>원자적 상태 교체 WinError5는 제한 재시도로 보완했으나 점유 주체는 미확정입니다.<br>과거 75초 검사 시간 초과 도 원인 미확정 실패로 보존합니다. |
++| <a id="layout18-table-6-row-4"></a> YuNet 정렬 준비 | 7,701개 중 7,631 성공·70 실패·다중 얼굴 511을 관측했습니다.<br>정렬 성공률 원값 99.0910%(요약 99.1%, 반올림)는 얼굴 인식 정확도가 아닙니다. 6,000 쌍을 다 준비하지 못해 protocol_unmet으로 종료했고 실패 쌍 삭제/임의 resize는 하지 않았습니다. |
++| <a id="layout18-table-6-row-5"></a> 공식 입력 수신과 이후 평가 | lfw.bin64,738,112 바이트·CRC32 2d7d0c73·압축 종료·정적 opcode 검사는 수신/형식 검사입니다.<br>일반 pickle 실행·디코딩·정확도 산출과 구분합니다.<br>그 이후 별도 GPU 평가로 LFW 실측이 완료됐습니다. |
++
++
++<!-- semantic-explanation17:end -->
++
++[프로젝트 전체 구성과 공통 설정](../../README.md)
++
++<a id="facts-section-0"></a><a id="facts-section-1"></a><a id="facts-section-2"></a><a id="facts-section-3"></a><a id="facts-section-4"></a><a id="facts-section-5"></a><a id="facts-section-6"></a><a id="facts-section-7"></a>
++
++
++## 1단계 2차 · 화면 보완
++
++| 구성 | 연결 |
++| --- | --- |
++| 화면과 실행 | Astryx 버튼·라이트/다크와 기존 읽기 전용 상태 화면을 [같은 수준 설명](../../1단계/2차/README.md#user-content-reading-level-4)에서 확인합니다. |
++| 결과와 제한 | LFW 직접 측정과 IJB-C 저자 보고를 구분하며 화면 변경을 새 평가 성과로 취급하지 않습니다. |
+diff --git "a/docs/\354\235\275\352\270\260\354\225\210\353\202\264/\353\240\210\353\262\2505.md" "b/docs/\354\235\275\352\270\260\354\225\210\353\202\264/\353\240\210\353\262\2505.md"
+index 66c92fd..abc6c6a 100644
+--- "a/docs/\354\235\275\352\270\260\354\225\210\353\202\264/\353\240\210\353\262\2505.md"
++++ "b/docs/\354\235\275\352\270\260\354\225\210\353\202\264/\353\240\210\353\262\2505.md"
+@@ -1,225 +1,230 @@
+-<!-- language-choice:start -->
+-🔵 **한국어** · [English overview](../../en/README.md)
+-<!-- language-choice:end -->
+-
+-# Face-CT-Transfer-Project — LEVEL 5 - Expert
+-
+-<details>
+-<summary>다른 읽기 수준 선택</summary>
+-
+-| 읽기 수준 | 설명의 초점 |
+-| --- | --- |
+-| [LEVEL 1 · Beginner](%EB%A0%88%EB%B2%A81.md) | 목적과 동작부터 |
+-| [LEVEL 2 · Explorer](%EB%A0%88%EB%B2%A82.md) | 구성과 연결 원리 |
+-| [LEVEL 3 · Practitioner](%EB%A0%88%EB%B2%A83.md) | 준비·실행·결과 확인 |
+-| [LEVEL 4 · Advanced](%EB%A0%88%EB%B2%A84.md) | 구현·설계·실패 처리 |
+-| LEVEL 5 · Expert 현재 | 근거·프로토콜·한계 검토 |
+-
+-</details>
+-
+-[같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md) · [저장소 첫 화면](../../README.md)
+-
+-<a id="guide-intro"></a>
+-
+-## 프로젝트 소개
+-
+-검토 축은 가중치·입력 동일성, 얼굴 프로토콜, 의료 라벨·분할·선택, 실행 예산과 중단 계보입니다.
+-
+-LFW 실측의 독립 재계산은 확인됐지만 IJB-C·의료 성능·모든 입력 바이트의 저자 당시 동일성을 대체하지 않습니다.
+-
+-
+-<a id="guide-problem"></a>
+-
+-## 문제와 주요 기능
+-
+-| 확인 대상 | 설명 |
+-| --- | --- |
+-| LUNA25 단위 | LUNA25의 6,163개 주석·검사 시점과 환자·고유 결절의 표본 단위를 구분합니다. |
+-| IQ 자료 | IQ 보유 1,097JPG의 고정 Git 배포 일치와 환자 매핑·Mendeley ZIP 검증은 별개입니다. |
+-| 소개와 확정 분모 | 데이터 소개의 1,190 영상·110명을 보유 자료의 확정 분모로 쓰지 않습니다. |
+-
+-<a id="guide-flow"></a>
+-
+-## 입력·처리·출력
+-
+-| 확인 대상 | 설명 |
+-| --- | --- |
+-| 환자 불확실성 | LUNA25 환자 cluster bootstrap과 IQ 환자 신뢰구간 부재를 구분합니다. |
+-| 5시드 분산 | 5 시드 분산은 학습 난수 변동이며 환자 표본 불확실성이 아닙니다. |
+-| 내부 선택 편향 | 내부 검증 재사용에 따른 선택 편향도 후속 외부 임상 확인으로 대체해야 할 제약입니다. |
+-
+-<a id="guide-practice"></a>
+-
+-## 실험과 사용 흐름
+-
+-| 확인 대상 | 설명 |
+-| --- | --- |
+-| LFW 임계값·평가 | LFW는 시험 fold와 분리한 5,400 쌍에서 임계값을 선택하고 6,000 쌍을 한 번씩 평가했습니다. |
+-| 추론·재계산 | FP32·batch4·원본/좌우 반전 특징 합의 조건과 독립 NumPy 재계산을 확인합니다. |
+-| 분모 보존 | 실패 쌍 삭제나 사후 전처리 변경으로 분모를 조정하지 않았습니다. |
+-
+-<a id="guide-results"></a>
+-
+-## 관측 결과와 해석
+-
+-| LFW 정확도 근거 | 평균 정확도 |
+-| --- | --- |
+-| 직접 측정 | **99.85%** |
+-| 저자 보고 | 99.87% |
+-
+-직접 측정은 정답 5,991/6,000이며 표준 편차는 ddof0를 사용합니다.
+-
+-12,000 입력은 중복 포함입니다.
+-
+-저자 당시 bin SHA 및 MXNet/OpenCV 픽셀 동일성 미확인 때문에 입력 완전 동일·통계 동등·절대 최고를 주장하지 않습니다.
+-
+-<a id="guide-architecture"></a>
+-
+-## 구현과 핵심 파일
+-
+-| 확인 대상 | 설명 |
+-| --- | --- |
+-| 가중치·입력 계보 | 가중치·소스·공식 입력 캐시·실행 상태의 계보를 추적합니다. |
+-| 공식·로컬 체크섬 | 전체 공식 체크섬 미제공과 최초 로컬 SHA 고정은 다른 증거입니다. |
+-| 검사 범위 | Python·Node 검사 수나 빌드를 얼굴 벤치마크·의료 평가 완료로 집계하지 않습니다. |
+-
+-<a id="guide-paper"></a>
+-
+-## 실제 논문과 원고
+-
+-| 확인 대상 | 설명 |
+-| --- | --- |
+-| 제공물 성격 | 제공물은 익명 집계와 기술 진행 문서입니다. |
+-| 완료 범위 | 논문 원고·임상 결과·전 단계 완료로 재분류하지 않습니다. |
+-| 인용 조건 | 참조 논문의 조건과 직접 실측의 입력·분모·평가법을 구분해 인용합니다. |
+-
+-<a id="guide-limits"></a>
+-
+-## 조건·실패·미검증 한계
+-
+-| 확인 대상 | 설명 |
+-| --- | --- |
+-| 해석 제약 | IQ 환자 불확실성·LUNA25 라벨 시점·계산 예산·사후 선택·입력 동등성을 검토합니다. |
+-| 평가 경계 | LFW 실측으로 IJB-C나 의료/임상 검증을 대체하지 않습니다. |
+-| 미확인 런타임 | 모바일·모션축소 런타임과 일부 과거 실패 원인의 미확정도 남깁니다. |
+-
+-## 전체 차수
+-
+-차수는 아래의 실제 자료 구분을 따릅니다.
+-
+-설명은 현재 선택한 수준으로 열리며, 자료 폴더와 당시 전체 비교도 함께 확인할 수 있습니다.
+-
+-| 차수·단계 | 같은 수준 설명 | 자료 폴더 | 직전 비교·구성 |
+-| --- | --- | --- | --- |
+-| 1 단계 1차 | [LEVEL 5 - Expert](../../1%EB%8B%A8%EA%B3%84/1%EC%B0%A8/reports/%EC%B4%9D%EA%B4%84_%EB%B3%B4%EA%B3%A0%EC%84%9C.md#user-content-reading-level-5) | [자료](../../1%EB%8B%A8%EA%B3%84/1%EC%B0%A8) | [전체 비교](../INITIAL_DIFF.md) |
+-| 2 단계 1차 | [LEVEL 5 - Expert](../../2%EB%8B%A8%EA%B3%84/1%EC%B0%A8/README.md#user-content-reading-level-5) | [자료](../../2%EB%8B%A8%EA%B3%84/1%EC%B0%A8) | [전체 비교](../STAGE2_PREPARATION_DIFF.md) |
+-| 1 단계 2차 | [LEVEL 5 - Expert](../../1%EB%8B%A8%EA%B3%84/2%EC%B0%A8/README.md#user-content-reading-level-5) | [자료](../../1%EB%8B%A8%EA%B3%84/2%EC%B0%A8) | [전체 비교](../STAGE1_REVISION2_DIFF.md) |
+-
+-## 첫 화면의 모든 설명과 공통 근거
+-
+-아래는 기존 첫 화면의 실질 구성 전체입니다.
+-
+-각 항목의 개념은 이 페이지의 풀이와 연결하고, 실제 표·코드·그림·상세 조건은 원문 공통 근거에서 확인합니다.
+-
+-기존 전체 비교는 문장·주석·파일 단위의 작은 변화까지 보존하는 자료입니다.
+-
+-| 첫 화면 구성 | 이 수준의 풀이 | 원문 공통 근거 |
+-| --- | --- | --- |
+-| 실제 LFW 평가 결과 — 2026-11-03 | [6,000쌍과 10fold 임계값 선택](#semantic-protocol-level-5) | [전체 설명·표·그림](../../README.md#-%EC%8B%A4%EC%A0%9C-lfw-%ED%8F%89%EA%B0%80-%EA%B2%B0%EA%B3%BC--2026-11-03) |
+-| 직전 준비 공개 시점의 기록 | [CPU 적재·실패한 정렬·실측의 시점 구분](#semantic-preparation-level-5) | [전체 설명·표·그림](../../README.md#%EF%B8%8F-%EC%A7%81%EC%A0%84-%EC%A4%80%EB%B9%84-%EA%B3%B5%EA%B0%9C-%EC%8B%9C%EC%A0%90%EC%9D%98-%EA%B8%B0%EB%A1%9D) |
+-| 준비 당시 모델과 측정 범위 | [IJB-C와 후속 CT는 별도 평가](#semantic-ijb-level-5) | [전체 설명·표·그림](../../README.md#-%ED%98%84%EC%9E%AC-%EC%A7%84%ED%96%89%EA%B3%BC-%EC%B8%A1%EC%A0%95-%EB%B2%94%EC%9C%84) |
+-| 실제 단계와 차수 | [IJB-C와 후속 CT는 별도 평가](#semantic-ijb-level-5) | [전체 설명·표·그림](../../README.md#%EF%B8%8F-%EC%8B%A4%EC%A0%9C-%EB%8B%A8%EA%B3%84%EC%99%80-%EC%B0%A8%EC%88%98) |
+-| 재현과 후속 연구 | [6,000쌍과 10fold 임계값 선택](#semantic-protocol-level-5) | [전체 설명·표·그림](../../README.md#-%EC%9E%AC%ED%98%84%EA%B3%BC-%ED%9B%84%EC%86%8D-%EC%97%B0%EA%B5%AC) |
+-| 공개 범위와 이용 조건 | [프로젝트 소개](#guide-intro) | [전체 설명·표·그림](../../README.md#-%EA%B3%B5%EA%B0%9C-%EB%B2%94%EC%9C%84%EC%99%80-%EC%9D%B4%EC%9A%A9-%EC%A1%B0%EA%B1%B4) |
+-| 준비 시점의 검증과 관측 — 2026-11-03 | [CPU 적재·실패한 정렬·실측의 시점 구분](#semantic-preparation-level-5) | [전체 설명·표·그림](../../README.md#-%EA%B2%80%EC%A6%9D%EB%90%9C-%EC%A4%80%EB%B9%84%EC%99%80-%EC%8B%A4%EC%A0%9C-%EA%B4%80%EC%B8%A1--2026-11-03) |
+-
+-## 이어 읽기
+-
+-같은 난이도로 다른 프로젝트를 찾으려면 [프로필의 LEVEL 5 - Expert](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md)를 엽니다.
+-
+-이 저장소 안에서는 위 전체 차수 표의 같은 수준 설명으로 이동하세요.
+-
+-단계별 선택표에서 깊이를 바꿀 수 있으며, LEVEL 5 아래에는 기존 상세 전체가 보존되어 있습니다.
+-
+-<!-- semantic-explanation17:start -->
+-
+-## LEVEL 5 · 조건과 절차를 상세히 읽기
+-
+-<a id="semantic-protocol-level-5"></a>
+-
+-### LEVEL 5·6,000 쌍과 10fold 임계 값 선택
+-
+-고정 6,000 쌍·각 fold 외 5,400 쌍 임계값 추정·FP32/batch4/flip 합·저장 특징 독립 재계산을 분리해 명세화합니다.
+-
+-입력 12,000회는 독립 표본 수가 아니며 저자 bin/디코더 동일성까지 확인된 재현이라고 확대하지 않습니다.
+-
+-| 조건·자료 | 의미와 확인 방법 |
+-| --- | --- |
+-| <a id="layout18-table-3-row-1"></a> 시험 단위 | TopoFR-R200 Glint360K를 공식 MS1MV2 제공 정렬 LFW의 6,000 쌍으로 평가했습니다.<br>영상 입력 12,000회는 같은 사진의 재사용을 포함하며 고유 사진이나 인물 12,000개를 뜻하지 않습니다. |
+-| <a id="layout18-table-3-row-2"></a> 10fold | 평가 쌍을 열 묶음으로 나눕니다.<br>매번 시험할 묶음과 분리된 5,400 쌍에서 같은 사람으로 판단할 거리 임계값을 고르고, 남긴 쌍을 평가해 6,000 쌍을 한 번씩 시험합니다. |
+-| <a id="layout18-table-3-row-3"></a> 실제 추론 조건 | 2026-11-03 한국 시각15:52:20~16:01:53에 FP32·batch4·원본/좌우 반전 특징 합으로 GPU 평가를 완료했습니다.<br>FP32는 수치 정밀도,batch4는 한 번에 처리하는 묶음, 반전은 같은 사진을 좌우로 바꿔 얻은 특징을 함께 쓰는 조건입니다. |
+-| <a id="layout18-table-3-row-4"></a> 별도 재계산 | 재학습·실패 쌍 삭제·결과에 맞춘 전처리 변경 없이 저장 특징에서 다른 검증자가 NumPy 거리·임계값·10fold를 재계산해 일치를 확인했습니다. |
+-
+-
+-<a id="semantic-errors-level-5"></a>
+-
+-### LEVEL 5 · 정확도·오거부·표준편차의 서로 다른 의미
+-
+-정답/오거부/오수락 분모·정확도 원값·표시정밀도·population fold std(ddof0)를 유지합니다.
+-
+-저자 대비 −0.02%p는 입력 동일성 미확인 조건의 단순 차이이며 등가성 검정이나 유의성 결과로 해석할 수 없습니다.
+-
+-| 조건·자료 | 의미와 확인 방법 |
+-| --- | --- |
+-| <a id="layout18-table-4-row-1"></a> 정답과 오 답 | 6,000 쌍 중 정답 5,991·오답 9입니다.<br>동일인을 다른 사람으로 본 오거부 9, 다른 사람을 같은 사람으로 본 오수락 0입니다.<br>두 오류는 다른 위험을 뜻합니다. |
+-| <a id="layout18-table-4-row-2"></a> 정확도 표시 | 원값 99.85%를 기본 요약에서는 소수 첫째 자리 반올림 99.9%로 표시합니다.<br>저장 원비율과 전체 정밀도 집계는 결과 JSON에서 확인합니다.<br>원값을 바꾸지 않습니다. |
+-| <a id="layout18-table-4-row-3"></a> fold 표준 편차 | 0.203443%p(ddof =0)는 열 fold 정확도의 퍼짐을 나타냅니다.<br>모집단 모양의 추정이나 95% 신뢰 구간으로 바꾸지 않습니다. |
+-| <a id="layout18-table-4-row-4"></a> 저자 보고와 차이 | 저자 LFW99.87%와 직접 측정 99.85%의 차이는 −0.02%p입니다.<br>백분율 포인트 차이이며 통계적 동등성이나 우열을 입증하는 검정 결과가 아닙니다. |
+-
+-
+-<a id="semantic-ijb-level-5"></a>
+-
+-### LEVEL 5·IJB-C와 후속 CT는 별도 평가
+-
+-IJB-C 저자 TAR/FAR·미확보 할당량·LFW 실측·CT 미완료를 프로토콜과 시점별로 분리합니다.
+-
+-임상 성능·세계 절대 최고·전체 단계 완료 주장을 하지 않으며 저자/상용/비공개 모델 전체를 평가한 선정으로 확대하지 않습니다.
+-
+-| 조건·자료 | 의미와 확인 방법 |
+-| --- | --- |
+-| <a id="layout18-table-5-row-1"></a> IJB-C 원 보고 | TAR97.84%@FAR=1e-4,96.71%@FAR=1e-5는 저자 보고입니다.<br>FAR는 다른 사람을 잘못 받아들이는 비율의 허용 조건이고,TAR는 그 조건에서 같은 사람을 받아들이는 비율입니다. |
+-| <a id="layout18-table-5-row-2"></a> 현재 상태 | IJB-C는 외부 할당량으로 자료 확보 대기이며 직접 미측정입니다.<br>LFW의 쌍 평가와 IJB-C의 template/media 프로토콜을 같은 시험으로 합치지 않습니다. |
+-| <a id="layout18-table-5-row-3"></a> CT 전이와 환자분리 | 후속 CT 연구에는 별도 라벨·분할·전처리·학습예산이 필요합니다.환자 매핑이 확인되는 자료의 환자그룹 검증과 매핑 미확인 탐색자료를 섞지 않습니다. |
+-| <a id="layout18-table-5-row-4"></a> 다른 단계의 의미 | 1 단계 1차 합성 진단 30 항목은 얼굴 정확도나 30회 학습이 아닙니다. 2 단계 30 설정은 계획이며 새 모델 실험 완료가 아닙니다.<br>기존 AdaFace CT 실행은 사용자 중단·보존 상태이고 3 단계/최종 본은 미완료입니다. |
+-
+-
+-<a id="semantic-preparation-level-5"></a>
+-
+-### LEVEL 5 · CPU 적재·실패한 정렬·실측의 시점 구분
+-
+-12:08실패/12:14:53CPU 통과/이전 YuNet protocol_unmet/공식 입력 획득/15:52GPU 실 측을 시점별 증거로 유지합니다.
+-
+-로컬 SHA와 공식 체크섬, 정렬 성공과 인식 정확도, 정적 검사와 안전 디코딩을 구분하며 과거 실패를 성공으로 재분류하지 않습니다.
+-
+-| 조건·자료 | 의미와 확인 방법 |
+-| --- | --- |
+-| <a id="layout18-table-6-row-1"></a> CPU strict 적재 | 12:08 첫 시도는 필수 생성 인자 문제로 실패했습니다.<br>특징 차원 512·클래스 360,232를 복원해12:14:53에 1,808 텐서·303,272,704 파라미터를 weights_only =True·strict =True로 적재했습니다.<br>당시 얼굴 추론·정확도는 미측정입니다. |
+-| <a id="layout18-table-6-row-2"></a> 가중치·입력 동일성 | 가중치 1,214,223,369바이트의 최초 로컬 SHA는 고정했으나 공식 전체 체크섬 대조는 아닙니다.<br>저자 당시 bin 전체 SHA와 MXNet/OpenCV 픽셀 동일성은 미확인입니다. |
+-| <a id="layout18-table-6-row-3"></a> 이전 준비 실패 | 한글 ONNX 경로 문제는 같은 공식 바이트의 buffer API로 보완했습니다.<br>원자적 상태 교체 WinError5는 제한 재시도로 보완했으나 점유 주체는 미확정입니다.<br>과거 75초 검사 시간 초과 도 원인 미확정 실패로 보존합니다. |
+-| <a id="layout18-table-6-row-4"></a> YuNet 정렬 준비 | 7,701개 중 7,631 성공·70 실패·다중 얼굴 511을 관측했습니다.<br>정렬 성공률 원값 99.0910%(요약 99.1%, 반올림)는 얼굴 인식 정확도가 아닙니다. 6,000 쌍을 다 준비하지 못해 protocol_unmet으로 종료했고 실패 쌍 삭제/임의 resize는 하지 않았습니다. |
+-| <a id="layout18-table-6-row-5"></a> 공식 입력 수신과 이후 평가 | lfw.bin64,738,112 바이트·CRC32 2d7d0c73·압축 종료·정적 opcode 검사는 수신/형식 검사입니다.<br>일반 pickle 실행·디코딩·정확도 산출과 구분합니다.<br>그 이후 별도 GPU 평가로 LFW 실측이 완료됐습니다. |
+-
+-
+-<!-- semantic-explanation17:end -->
+-
+-[프로젝트 전체 구성과 공통 설정](../../README.md)
+-
+-<a id="facts-section-0"></a><a id="facts-section-1"></a><a id="facts-section-2"></a><a id="facts-section-3"></a><a id="facts-section-4"></a><a id="facts-section-5"></a><a id="facts-section-6"></a><a id="facts-section-7"></a>
+-
+-
+-## 1단계 2차 · 화면 보완
+-
+-| 구성 | 연결 |
+-| --- | --- |
+-| 화면과 실행 | Astryx 버튼·라이트/다크와 기존 읽기 전용 상태 화면을 [같은 수준 설명](../../1단계/2차/README.md#user-content-reading-level-5)에서 확인합니다. |
+-| 결과와 제한 | LFW 직접 측정과 IJB-C 저자 보고를 구분하며 화면 변경을 새 평가 성과로 취급하지 않습니다. |
++# LEVEL 5 - Expert
++
++| 새 차수 | 같은 수준 상세 |
++|---|---|
++| 1 단계 3차 | [설명](../../1단계/3차/docs/차수설명.md#reading-level-5) |
++
++<!-- language-choice:start -->
++🔵 **한국어** · [English overview](../../en/README.md)
++<!-- language-choice:end -->
++
++
++<details>
++<summary>다른 읽기 수준 선택</summary>
++
++| 읽기 수준 | 설명의 초점 |
++| --- | --- |
++| [LEVEL 1 · Beginner](%EB%A0%88%EB%B2%A81.md) | 목적과 동작부터 |
++| [LEVEL 2 · Explorer](%EB%A0%88%EB%B2%A82.md) | 구성과 연결 원리 |
++| [LEVEL 3 · Practitioner](%EB%A0%88%EB%B2%A83.md) | 준비·실행·결과 확인 |
++| [LEVEL 4 · Advanced](%EB%A0%88%EB%B2%A84.md) | 구현·설계·실패 처리 |
++| LEVEL 5 · Expert 현재 | 근거·프로토콜·한계 검토 |
++
++</details>
++
++[같은 수준 프로필](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md) · [저장소 첫 화면](../../README.md)
++
++<a id="guide-intro"></a>
++
++## 프로젝트 소개
++
++검토 축은 가중치·입력 동일성, 얼굴 프로토콜, 의료 라벨·분할·선택, 실행 예산과 중단 계보입니다.
++
++LFW 실측의 독립 재계산은 확인됐지만 IJB-C·의료 성능·모든 입력 바이트의 저자 당시 동일성을 대체하지 않습니다.
++
++
++<a id="guide-problem"></a>
++
++## 문제와 주요 기능
++
++| 확인 대상 | 설명 |
++| --- | --- |
++| LUNA25 단위 | LUNA25의 6,163개 주석·검사 시점과 환자·고유 결절의 표본 단위를 구분합니다. |
++| IQ 자료 | IQ 보유 1,097JPG의 고정 Git 배포 일치와 환자 매핑·Mendeley ZIP 검증은 별개입니다. |
++| 소개와 확정 분모 | 데이터 소개의 1,190 영상·110명을 보유 자료의 확정 분모로 쓰지 않습니다. |
++
++<a id="guide-flow"></a>
++
++## 입력·처리·출력
++
++| 확인 대상 | 설명 |
++| --- | --- |
++| 환자 불확실성 | LUNA25 환자 cluster bootstrap과 IQ 환자 신뢰구간 부재를 구분합니다. |
++| 5시드 분산 | 5 시드 분산은 학습 난수 변동이며 환자 표본 불확실성이 아닙니다. |
++| 내부 선택 편향 | 내부 검증 재사용에 따른 선택 편향도 후속 외부 임상 확인으로 대체해야 할 제약입니다. |
++
++<a id="guide-practice"></a>
++
++## 실험과 사용 흐름
++
++| 확인 대상 | 설명 |
++| --- | --- |
++| LFW 임계값·평가 | LFW는 시험 fold와 분리한 5,400 쌍에서 임계값을 선택하고 6,000 쌍을 한 번씩 평가했습니다. |
++| 추론·재계산 | FP32·batch4·원본/좌우 반전 특징 합의 조건과 독립 NumPy 재계산을 확인합니다. |
++| 분모 보존 | 실패 쌍 삭제나 사후 전처리 변경으로 분모를 조정하지 않았습니다. |
++
++<a id="guide-results"></a>
++
++## 관측 결과와 해석
++
++| LFW 정확도 근거 | 평균 정확도 |
++| --- | --- |
++| 직접 측정 | **99.85%** |
++| 저자 보고 | 99.87% |
++
++직접 측정은 정답 5,991/6,000이며 표준 편차는 ddof0를 사용합니다.
++
++12,000 입력은 중복 포함입니다.
++
++저자 당시 bin SHA 및 MXNet/OpenCV 픽셀 동일성 미확인 때문에 입력 완전 동일·통계 동등·절대 최고를 주장하지 않습니다.
++
++<a id="guide-architecture"></a>
++
++## 구현과 핵심 파일
++
++| 확인 대상 | 설명 |
++| --- | --- |
++| 가중치·입력 계보 | 가중치·소스·공식 입력 캐시·실행 상태의 계보를 추적합니다. |
++| 공식·로컬 체크섬 | 전체 공식 체크섬 미제공과 최초 로컬 SHA 고정은 다른 증거입니다. |
++| 검사 범위 | Python·Node 검사 수나 빌드를 얼굴 벤치마크·의료 평가 완료로 집계하지 않습니다. |
++
++<a id="guide-paper"></a>
++
++## 실제 논문과 원고
++
++| 확인 대상 | 설명 |
++| --- | --- |
++| 제공물 성격 | 제공물은 익명 집계와 기술 진행 문서입니다. |
++| 완료 범위 | 논문 원고·임상 결과·전 단계 완료로 재분류하지 않습니다. |
++| 인용 조건 | 참조 논문의 조건과 직접 실측의 입력·분모·평가법을 구분해 인용합니다. |
++
++<a id="guide-limits"></a>
++
++## 조건·실패·미검증 한계
++
++| 확인 대상 | 설명 |
++| --- | --- |
++| 해석 제약 | IQ 환자 불확실성·LUNA25 라벨 시점·계산 예산·사후 선택·입력 동등성을 검토합니다. |
++| 평가 경계 | LFW 실측으로 IJB-C나 의료/임상 검증을 대체하지 않습니다. |
++| 미확인 런타임 | 모바일·모션축소 런타임과 일부 과거 실패 원인의 미확정도 남깁니다. |
++
++## 전체 차수
++
++차수는 아래의 실제 자료 구분을 따릅니다.
++
++설명은 현재 선택한 수준으로 열리며, 자료 폴더와 당시 전체 비교도 함께 확인할 수 있습니다.
++
++| 차수·단계 | 같은 수준 설명 | 자료 폴더 | 직전 비교·구성 |
++| --- | --- | --- | --- |
++| 1 단계 1차 | [LEVEL 5 - Expert](../../1%EB%8B%A8%EA%B3%84/1%EC%B0%A8/reports/%EC%B4%9D%EA%B4%84_%EB%B3%B4%EA%B3%A0%EC%84%9C.md#user-content-reading-level-5) | [자료](../../1%EB%8B%A8%EA%B3%84/1%EC%B0%A8) | [전체 비교](../INITIAL_DIFF.md) |
++| 2 단계 1차 | [LEVEL 5 - Expert](../../2%EB%8B%A8%EA%B3%84/1%EC%B0%A8/README.md#user-content-reading-level-5) | [자료](../../2%EB%8B%A8%EA%B3%84/1%EC%B0%A8) | [전체 비교](../STAGE2_PREPARATION_DIFF.md) |
++| 1 단계 2차 | [LEVEL 5 - Expert](../../1%EB%8B%A8%EA%B3%84/2%EC%B0%A8/README.md#user-content-reading-level-5) | [자료](../../1%EB%8B%A8%EA%B3%84/2%EC%B0%A8) | [전체 비교](../STAGE1_REVISION2_DIFF.md) |
++
++## 첫 화면의 모든 설명과 공통 근거
++
++아래는 기존 첫 화면의 실질 구성 전체입니다.
++
++각 항목의 개념은 이 페이지의 풀이와 연결하고, 실제 표·코드·그림·상세 조건은 원문 공통 근거에서 확인합니다.
++
++기존 전체 비교는 문장·주석·파일 단위의 작은 변화까지 보존하는 자료입니다.
++
++| 첫 화면 구성 | 이 수준의 풀이 | 원문 공통 근거 |
++| --- | --- | --- |
++| 실제 LFW 평가 결과 — 2026-11-03 | [6,000쌍과 10fold 임계값 선택](#semantic-protocol-level-5) | [전체 설명·표·그림](../../README.md#-%EC%8B%A4%EC%A0%9C-lfw-%ED%8F%89%EA%B0%80-%EA%B2%B0%EA%B3%BC--2026-11-03) |
++| 직전 준비 공개 시점의 기록 | [CPU 적재·실패한 정렬·실측의 시점 구분](#semantic-preparation-level-5) | [전체 설명·표·그림](../../README.md#%EF%B8%8F-%EC%A7%81%EC%A0%84-%EC%A4%80%EB%B9%84-%EA%B3%B5%EA%B0%9C-%EC%8B%9C%EC%A0%90%EC%9D%98-%EA%B8%B0%EB%A1%9D) |
++| 준비 당시 모델과 측정 범위 | [IJB-C와 후속 CT는 별도 평가](#semantic-ijb-level-5) | [전체 설명·표·그림](../../README.md#-%ED%98%84%EC%9E%AC-%EC%A7%84%ED%96%89%EA%B3%BC-%EC%B8%A1%EC%A0%95-%EB%B2%94%EC%9C%84) |
++| 실제 단계와 차수 | [IJB-C와 후속 CT는 별도 평가](#semantic-ijb-level-5) | [전체 설명·표·그림](../../README.md#%EF%B8%8F-%EC%8B%A4%EC%A0%9C-%EB%8B%A8%EA%B3%84%EC%99%80-%EC%B0%A8%EC%88%98) |
++| 재현과 후속 연구 | [6,000쌍과 10fold 임계값 선택](#semantic-protocol-level-5) | [전체 설명·표·그림](../../README.md#-%EC%9E%AC%ED%98%84%EA%B3%BC-%ED%9B%84%EC%86%8D-%EC%97%B0%EA%B5%AC) |
++| 공개 범위와 이용 조건 | [프로젝트 소개](#guide-intro) | [전체 설명·표·그림](../../README.md#-%EA%B3%B5%EA%B0%9C-%EB%B2%94%EC%9C%84%EC%99%80-%EC%9D%B4%EC%9A%A9-%EC%A1%B0%EA%B1%B4) |
++| 준비 시점의 검증과 관측 — 2026-11-03 | [CPU 적재·실패한 정렬·실측의 시점 구분](#semantic-preparation-level-5) | [전체 설명·표·그림](../../README.md#-%EA%B2%80%EC%A6%9D%EB%90%9C-%EC%A4%80%EB%B9%84%EC%99%80-%EC%8B%A4%EC%A0%9C-%EA%B4%80%EC%B8%A1--2026-11-03) |
++
++## 이어 읽기
++
++같은 난이도로 다른 프로젝트를 찾으려면 [프로필의 LEVEL 5 - Expert](https://github.com/PUVKID/PUVKID/blob/main/docs/읽기안내/레벨5.md)를 엽니다.
++
++이 저장소 안에서는 위 전체 차수 표의 같은 수준 설명으로 이동하세요.
++
++단계별 선택표에서 깊이를 바꿀 수 있으며, LEVEL 5 아래에는 기존 상세 전체가 보존되어 있습니다.
++
++<!-- semantic-explanation17:start -->
++
++## LEVEL 5 · 조건과 절차를 상세히 읽기
++
++<a id="semantic-protocol-level-5"></a>
++
++### LEVEL 5·6,000 쌍과 10fold 임계 값 선택
++
++고정 6,000 쌍·각 fold 외 5,400 쌍 임계값 추정·FP32/batch4/flip 합·저장 특징 독립 재계산을 분리해 명세화합니다.
++
++입력 12,000회는 독립 표본 수가 아니며 저자 bin/디코더 동일성까지 확인된 재현이라고 확대하지 않습니다.
++
++| 조건·자료 | 의미와 확인 방법 |
++| --- | --- |
++| <a id="layout18-table-3-row-1"></a> 시험 단위 | TopoFR-R200 Glint360K를 공식 MS1MV2 제공 정렬 LFW의 6,000 쌍으로 평가했습니다.<br>영상 입력 12,000회는 같은 사진의 재사용을 포함하며 고유 사진이나 인물 12,000개를 뜻하지 않습니다. |
++| <a id="layout18-table-3-row-2"></a> 10fold | 평가 쌍을 열 묶음으로 나눕니다.<br>매번 시험할 묶음과 분리된 5,400 쌍에서 같은 사람으로 판단할 거리 임계값을 고르고, 남긴 쌍을 평가해 6,000 쌍을 한 번씩 시험합니다. |
++| <a id="layout18-table-3-row-3"></a> 실제 추론 조건 | 2026-11-03 한국 시각15:52:20~16:01:53에 FP32·batch4·원본/좌우 반전 특징 합으로 GPU 평가를 완료했습니다.<br>FP32는 수치 정밀도,batch4는 한 번에 처리하는 묶음, 반전은 같은 사진을 좌우로 바꿔 얻은 특징을 함께 쓰는 조건입니다. |
++| <a id="layout18-table-3-row-4"></a> 별도 재계산 | 재학습·실패 쌍 삭제·결과에 맞춘 전처리 변경 없이 저장 특징에서 다른 검증자가 NumPy 거리·임계값·10fold를 재계산해 일치를 확인했습니다. |
++
++
++<a id="semantic-errors-level-5"></a>
++
++### LEVEL 5 · 정확도·오거부·표준편차의 서로 다른 의미
++
++정답/오거부/오수락 분모·정확도 원값·표시정밀도·population fold std(ddof0)를 유지합니다.
++
++저자 대비 −0.02%p는 입력 동일성 미확인 조건의 단순 차이이며 등가성 검정이나 유의성 결과로 해석할 수 없습니다.
++
++| 조건·자료 | 의미와 확인 방법 |
++| --- | --- |
++| <a id="layout18-table-4-row-1"></a> 정답과 오 답 | 6,000 쌍 중 정답 5,991·오답 9입니다.<br>동일인을 다른 사람으로 본 오거부 9, 다른 사람을 같은 사람으로 본 오수락 0입니다.<br>두 오류는 다른 위험을 뜻합니다. |
++| <a id="layout18-table-4-row-2"></a> 정확도 표시 | 원값 99.85%를 기본 요약에서는 소수 첫째 자리 반올림 99.9%로 표시합니다.<br>저장 원비율과 전체 정밀도 집계는 결과 JSON에서 확인합니다.<br>원값을 바꾸지 않습니다. |
++| <a id="layout18-table-4-row-3"></a> fold 표준 편차 | 0.203443%p(ddof =0)는 열 fold 정확도의 퍼짐을 나타냅니다.<br>모집단 모양의 추정이나 95% 신뢰 구간으로 바꾸지 않습니다. |
++| <a id="layout18-table-4-row-4"></a> 저자 보고와 차이 | 저자 LFW99.87%와 직접 측정 99.85%의 차이는 −0.02%p입니다.<br>백분율 포인트 차이이며 통계적 동등성이나 우열을 입증하는 검정 결과가 아닙니다. |
++
++
++<a id="semantic-ijb-level-5"></a>
++
++### LEVEL 5·IJB-C와 후속 CT는 별도 평가
++
++IJB-C 저자 TAR/FAR·미확보 할당량·LFW 실측·CT 미완료를 프로토콜과 시점별로 분리합니다.
++
++임상 성능·세계 절대 최고·전체 단계 완료 주장을 하지 않으며 저자/상용/비공개 모델 전체를 평가한 선정으로 확대하지 않습니다.
++
++| 조건·자료 | 의미와 확인 방법 |
++| --- | --- |
++| <a id="layout18-table-5-row-1"></a> IJB-C 원 보고 | TAR97.84%@FAR=1e-4,96.71%@FAR=1e-5는 저자 보고입니다.<br>FAR는 다른 사람을 잘못 받아들이는 비율의 허용 조건이고,TAR는 그 조건에서 같은 사람을 받아들이는 비율입니다. |
++| <a id="layout18-table-5-row-2"></a> 현재 상태 | IJB-C는 외부 할당량으로 자료 확보 대기이며 직접 미측정입니다.<br>LFW의 쌍 평가와 IJB-C의 template/media 프로토콜을 같은 시험으로 합치지 않습니다. |
++| <a id="layout18-table-5-row-3"></a> CT 전이와 환자분리 | 후속 CT 연구에는 별도 라벨·분할·전처리·학습예산이 필요합니다.환자 매핑이 확인되는 자료의 환자그룹 검증과 매핑 미확인 탐색자료를 섞지 않습니다. |
++| <a id="layout18-table-5-row-4"></a> 다른 단계의 의미 | 1 단계 1차 합성 진단 30 항목은 얼굴 정확도나 30회 학습이 아닙니다. 2 단계 30 설정은 계획이며 새 모델 실험 완료가 아닙니다.<br>기존 AdaFace CT 실행은 사용자 중단·보존 상태이고 3 단계/최종 본은 미완료입니다. |
++
++
++<a id="semantic-preparation-level-5"></a>
++
++### LEVEL 5 · CPU 적재·실패한 정렬·실측의 시점 구분
++
++12:08실패/12:14:53CPU 통과/이전 YuNet protocol_unmet/공식 입력 획득/15:52GPU 실 측을 시점별 증거로 유지합니다.
++
++로컬 SHA와 공식 체크섬, 정렬 성공과 인식 정확도, 정적 검사와 안전 디코딩을 구분하며 과거 실패를 성공으로 재분류하지 않습니다.
++
++| 조건·자료 | 의미와 확인 방법 |
++| --- | --- |
++| <a id="layout18-table-6-row-1"></a> CPU strict 적재 | 12:08 첫 시도는 필수 생성 인자 문제로 실패했습니다.<br>특징 차원 512·클래스 360,232를 복원해12:14:53에 1,808 텐서·303,272,704 파라미터를 weights_only =True·strict =True로 적재했습니다.<br>당시 얼굴 추론·정확도는 미측정입니다. |
++| <a id="layout18-table-6-row-2"></a> 가중치·입력 동일성 | 가중치 1,214,223,369바이트의 최초 로컬 SHA는 고정했으나 공식 전체 체크섬 대조는 아닙니다.<br>저자 당시 bin 전체 SHA와 MXNet/OpenCV 픽셀 동일성은 미확인입니다. |
++| <a id="layout18-table-6-row-3"></a> 이전 준비 실패 | 한글 ONNX 경로 문제는 같은 공식 바이트의 buffer API로 보완했습니다.<br>원자적 상태 교체 WinError5는 제한 재시도로 보완했으나 점유 주체는 미확정입니다.<br>과거 75초 검사 시간 초과 도 원인 미확정 실패로 보존합니다. |
++| <a id="layout18-table-6-row-4"></a> YuNet 정렬 준비 | 7,701개 중 7,631 성공·70 실패·다중 얼굴 511을 관측했습니다.<br>정렬 성공률 원값 99.0910%(요약 99.1%, 반올림)는 얼굴 인식 정확도가 아닙니다. 6,000 쌍을 다 준비하지 못해 protocol_unmet으로 종료했고 실패 쌍 삭제/임의 resize는 하지 않았습니다. |
++| <a id="layout18-table-6-row-5"></a> 공식 입력 수신과 이후 평가 | lfw.bin64,738,112 바이트·CRC32 2d7d0c73·압축 종료·정적 opcode 검사는 수신/형식 검사입니다.<br>일반 pickle 실행·디코딩·정확도 산출과 구분합니다.<br>그 이후 별도 GPU 평가로 LFW 실측이 완료됐습니다. |
++
++
++<!-- semantic-explanation17:end -->
++
++[프로젝트 전체 구성과 공통 설정](../../README.md)
++
++<a id="facts-section-0"></a><a id="facts-section-1"></a><a id="facts-section-2"></a><a id="facts-section-3"></a><a id="facts-section-4"></a><a id="facts-section-5"></a><a id="facts-section-6"></a><a id="facts-section-7"></a>
++
++
++## 1단계 2차 · 화면 보완
++
++| 구성 | 연결 |
++| --- | --- |
++| 화면과 실행 | Astryx 버튼·라이트/다크와 기존 읽기 전용 상태 화면을 [같은 수준 설명](../../1단계/2차/README.md#user-content-reading-level-5)에서 확인합니다. |
++| 결과와 제한 | LFW 직접 측정과 IJB-C 저자 보고를 구분하며 화면 변경을 새 평가 성과로 취급하지 않습니다. |
+diff --git a/en/README.md b/en/README.md
+index af2b8c9..e8d64f4 100644
+--- a/en/README.md
++++ b/en/README.md
+@@ -1,219 +1,243 @@
+-<a id="-face-ct-transfer-project"></a>
+-
+-<!-- readme-header32:start -->
+-<a name="face-ct-transfer-project"></a>
+-<p align="center"><img src="../assets/readme/icon.svg" alt="" width="72" height="72" /></p>
+-<h1 align="center" id="project-title">Face CT Transfer Project</h1>
+-<p align="center">Face-model evaluation and preparation for CT transfer</p>
+-<p align="center">
+-  <a href="../README.md"><img src="../assets/readme/language-ko-link.svg" alt="한국어" width="126" height="32" /></a>
+-  <a href="README.md"><img src="../assets/readme/language-en-active.svg" alt="English · current language" width="126" height="32" /></a>
+-</p>
+-<p align="center">
+-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../assets/readme/level-1.svg" alt="LEVEL 1 - Beginner (Korean source)" width="92" height="32" /></a>
+-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../assets/readme/level-2.svg" alt="LEVEL 2 - Explorer (Korean source)" width="92" height="32" /></a>
+-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../assets/readme/level-3.svg" alt="LEVEL 3 - Practitioner (Korean source)" width="92" height="32" /></a>
+-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../assets/readme/level-4.svg" alt="LEVEL 4 - Advanced (Korean source)" width="92" height="32" /></a>
+-  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../assets/readme/level-5.svg" alt="LEVEL 5 - Expert (Korean source)" width="92" height="32" /></a>
+-</p>
+-<p align="center"><small>LEVEL links open the Korean source at the same reading level.</small></p>
+-<picture>
+-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark-mobile.svg" />
+-  <source media="(max-width: 600px)" srcset="../assets/readme/flow-en-light-mobile.svg" />
+-  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark.svg" />
+-  <source media="(prefers-color-scheme: light)" srcset="../assets/readme/flow-en-light.svg" />
+-  <img src="../assets/readme/flow-en-light.svg" alt="Face models and LFW: TopoFR-R200 · Glint360K → LFW pair evaluation: 6,000 pairs · 10-fold evaluation → Measurements and transfer: IJB-C not measured; CT in preparation" width="100%" />
+-</picture>
+-<!-- readme-header32:end -->
+-
+-
+-Latest measurement: LFW accuracy over 6,000 pairs·10fold is **99.9%** (rounded to one decimal place; original value 99.85%). This is −0.02%p from the authors' reported 99.87%, and an independent recalculation agreed. IJB-C remains unmeasured, and input-identity limitations remain.
+-
+-<!-- reading-levels17:start -->
+-| Reading level | What the guide covers |
+-| --- | --- |
+-| [LEVEL 1 - Beginner (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | Unfamiliar terms and concrete examples from input to result |
+-| [LEVEL 2 - Explorer (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | The relationships between key concepts and processing steps |
+-| [LEVEL 3 - Practitioner (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | Experiment and usage procedures, and how to interpret results |
+-| [LEVEL 4 - Advanced (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | Code structure, settings, design choices, and constraints |
+-| [LEVEL 5 - Expert (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | Papers, protocols, denominators, leakage, and unverified scope |
+-<!-- reading-levels17:end -->
+-
+-[Actual evaluation details (Korean source)](../1단계/2차/reports/TopoFR_LFW_실제_평가_결과.md) · [Machine-readable aggregate](../1단계/2차/reports/lfw_official_result.json) · [Model selection and dated progress records (Korean source)](../1단계/2차/reports/모델_선정과_현재_진행.md)
+-
+-<a id="-실제-lfw-평가-결과--2026-11-03"></a>
+-
+-| Component | Description |
+-| --- | --- |
+-| Purpose | First verify the original performance of a public face model, then compare transfer to lung CT classification and the effects of image filters. |
+-| Input | A public pretrained checkpoint and officially supplied aligned face-evaluation materials. |
+-| Method | Measure performance through face-feature extraction and evaluation-pair comparisons, then recalculate independently from saved features. |
+-| Result scope | Distinguish the measured face results below, pending external materials, and subsequent CT research. |
+-
+-## Actual LFW evaluation — 2026-11-03
+-
+-TopoFR-R200 Glint360K was evaluated on 6,000 pairs from the aligned LFW supplied with official MS1MV2, yielding a 10fold mean accuracy of **99.85%**.
+-
+-There were 5,991 correct and 9 incorrect decisions (9 false rejections of the same person·0 false acceptances of different people), with fold standard deviation 0.203443%p (ddof=0). Standard deviation is not a confidence interval. The difference from the authors' reported 99.87% is −0.02%p.
+-
+-The 12,000 image inputs include repetitions and do not mean 12,000 unique images or individuals.
+-
+-The actual GPU evaluation completed at 15:52:20~16:01:53 Korean time using FP32·batch4 and summed original/horizontally flipped features. Thresholds were selected on 5,400 pairs separate from each test fold, and each of the 6,000 pairs was evaluated once.
+-
+-Without retraining, deleting pairs, or changing preprocessing to fit the results, an independent verifier other than the implementer recalculated NumPy distances, thresholds, and 10fold figures from saved features and confirmed agreement.
+-
+-The complete SHA of the bin used by the authors at their evaluation time, and pixel identity between MXNet/OpenCV decoding, are unverified. Therefore, this does not claim exactly identical input reproduction, statistical equivalence, or absolute world-best performance.
+-
+-The main comparison metric, IJB-C TAR97.84%@FAR=1e-4, remains an author-reported value; IJB-C is awaiting external service quota. The LFW measurement does not establish IJB-C, medical/clinical, or all-stage completion.
+-
+-A subsequent update within the same Stage 1 Revision 2 incorporated a restricted primitive loader, an official-input cache, evaluation execution, and related tests and documents.
+-
+-No new revision or set of 30 studies was created.
+-
+-The original 26 files and the earlier YuNet70 failure aggregate are preserved; the working version uses 28 freeze10 backend files and the same 18 frontend files.
+-
+-Actual face/CT images, individual features, predictions, scores, weights, and operational logs are not public.
+-
+-Only technical progress reports and anonymous aggregates are published; there is no paper manuscript.
+-
+-<a id="️-직전-준비-공개-시점의-기록"></a>
+-
+-## Record from the previous preparation release
+-
+-The unmeasured, unexecuted, and deferred-development statements below describe preparation commit f221d44. They are distinct from the measurements and subsequent validation above.
+-
+-The plan first reproduces a public pretrained model's original face-evaluation performance, then compares lung CT diagnostic classification and image-filter effects. Code and technical records distinguish original reports, direct measurements, implementation checks, and external dependencies awaiting access.
+-
+-Fields: Computer vision · Face benchmarks · Transfer learning · Medical image classification · Live status dashboard
+-
+-[All stages and revisions (Korean source)](../docs/REVISION_INDEX.md) · [New model and current progress (Korean source)](../1단계/2차/reports/모델_선정과_현재_진행.md) · [Dashboard and execution (Korean source)](../1단계/2차/README.md) · [Full changes in this update (Korean source)](../docs/STAGE1_REVISION2_DIFF.md) · [Change history (Korean source)](../CHANGELOG.md)
+-
+-<a name="-현재-진행과-측정-범위"></a>
+-## Model and measurement scope at preparation time
+-
+-At preparation time, actual LFW and IJB-C performance of TopoFR-R200 Glint360K in Stage 1 Revision 2 was **unmeasured**. LFW was subsequently measured as described above; IJB-C remains unmeasured.
+-
+-Author-reported IJB-C TAR is 97.84% at FAR =1e-4 and 96.71% at FAR =1e-5; reported LFW accuracy is 99.87%.
+-
+-Values for other model sizes, training materials, or FAR conditions are not treated as reproduced performance of this public checkpoint.
+-
+-The model was selected within the compared public candidates; this is not an absolute-best claim covering all commercial and unreleased models.
+-
+-The 1,214,223,369-byte TopoFR weights were downloaded and their initial complete SHA-256 was fixed. No official complete checksum was supplied, so fixing local bytes is distinguished from matching an official checksum.
+-
+-LFW materials and evaluation pairs were received and checked against the supplied hashes. The first strict CPU loading attempt on the original model at 12:08 failed because required constructor arguments were missing. After restoring the authors' feature dimension 512 and class count 360,232, the CPU loading check passed with exit 0 at 12:14:53. It loaded 1,808 tensors and 303,272,704 parameters with weights_only =True·strict =True, and 19 backend tests passed.
+-
+-Actual face inference and accuracy were unmeasured at that time.
+-
+-Pre-execution validation is distinct from later face-performance measurement. The IJB archive could not be obtained because Drive returned a quota-exceeded HTML page; this restriction is not bypassed.
+-
+-The live dashboard connects an actual read-only API with a WebGL 3D workflow.
+-
+-Checks covered formatting, process wording, 19 log regression tests, a production build, and actual browser controls for pause/play, stage selection, original-report/measured-result tabs, and log filtering/refresh.
+-
+-These do not establish face accuracy or completion of independent validation of the entire system.
+-
+-Actual runtime rendering at mobile sizes and with reduced motion remained unverified because of tool limitations.
+-
+-<a id="️-실제-단계와-차수"></a>
+-
+-## Actual stages and revisions
+-
+-| Revision | Material folder | Description and previous comparison |
+-| --- | --- | --- |
+-| Stage 1 Revision 1 | [Materials](../1단계/1차) | [Synthetic-diagnostic overview (Korean source)](../1단계/1차/reports/총괄_보고서.md)<br>[Initial comparison (Korean source)](../docs/INITIAL_DIFF.md) |
+-| Stage 2 Revision 1 | [Materials](../2단계/1차) | [Earlier CT preparation and execution record (Korean source)](../2단계/1차/README.md)<br>[Full comparison at that time (Korean source)](../docs/STAGE2_PREPARATION_DIFF.md) |
+-| Stage 1 Revision 2 | [Materials](../1단계/2차) | [New face model, measured LFW results, and live dashboard (Korean source)](../1단계/2차/README.md)<br>[Full comparison since the previous public baseline (Korean source)](../docs/STAGE1_REVISION2_DIFF.md) <br>[Dashboard update comparison (Korean source)](../1단계/2차/화면통합_비교/README.md) |
+-
+-The earlier AdaFace CT run was stopped at the user's request; originals, checkpoints, and partial results are preserved. “Running” labels in historical documents describe their own time and do not instruct a current resume.
+-
+-The 30 synthetic-diagnostic items in Stage 1 Revision 1 are neither face accuracy nor 30 training runs. The planned 30 configurations for Stage 2 are not counted as completed experiments with the new model. Stage 3 and the final version are incomplete.
+-
+-<a id="-재현과-후속-연구"></a>
+-
+-## Reproduction and follow-up research
+-
+-LFW uses the fixed 6,000 pairs·10-fold; IJB-C evaluation distinguishes template/media handling and TAR/FAR conditions.
+-
+-Differences between a new aligner and the authors' aligned inputs must be recorded.
+-
+-After directly verifying face performance, CT transfer will compare identical splits, preprocessing, training budgets, and filters in a new revision.
+-
+-Patient-group validation on materials with verified patient mappings is kept separate from exploratory materials whose mappings are unverified.
+-
+-[Execution and constraints for the new revision (Korean source)](../1단계/2차/README.md) · [Face-evaluation requirements (Korean source)](../1단계/2차/docs/요구사항.md) · [Status API (Korean source)](../1단계/2차/docs/상태_API.md) · [Preserved common protocol (Korean source)](../1단계/1차/docs/공통_실험_프로토콜.md)
+-
+-<a id="-공개-범위와-이용-조건"></a>
+-
+-## Public scope and usage conditions
+-
+-Only code, settings, tests, aggregate technical reports, and font licenses are public. Original face/CT images, individual predictions, embeddings, training weights, private operational records, personal instructions, and execution caches are excluded. Original-model code, weights, and training materials remain subject to their own terms; no arbitrary permission to redistribute data is added.
+-
+-[TopoFR author code](https://github.com/DanJun6737/TopoFR) · [Original paper](https://arxiv.org/html/2410.10587v1) · [LUNA25 images](https://zenodo.org/records/14223624) · [LUNA25 annotations](https://zenodo.org/records/14673658)
+-
+-These materials are technical progress records. There is no paper manuscript, corresponding manuscript PDF, or clinical-validation result, and no claim of guaranteed anonymity or actual best accuracy. AI assistance was used in writing and checking code and documents.
+-
+-<a name="-검증된-준비와-실제-관측--2026-11-03"></a>
+-## Preparation-time checks and observations — 2026-11-03
+-
+-This section records preparation and failures before the actual LFW evaluation. See the latest-measurement section above for subsequent evaluation results.
+-
+-Independent pre-execution validation passed 72 Python tests, 19 Node tests, and the frontend build.
+-
+-That public code version uses the preserved 26-file backend validated at the time and 18 frontend files.
+-
+-It does not include the restricted primitive reader or new tests then under development.
+-
+-Code tests are not face-performance reproduction results.
+-
+-The CPU weights check loaded 1,808 tensors and 303,272,704 parameters with weights_only =True·strict =True.
+-
+-IJB-C TAR97.84%@FAR=1e-4·96.71%@FAR=1e-5 and LFW99.87% were author-reported, not direct measurements at that time.
+-
+-The model was selected among public candidates under comparable conditions; this does not claim absolute superiority over all commercial and unreleased models.
+-
+-The first actual preparation failed after original extraction when loading a Korean-named ONNX file.
+-
+-The loading path was changed to pass the bytes with the same official SHA through the official buffer API.
+-
+-The second preparation failed with WinError5 during atomic status-file replacement while alignment progress was 3975/7701.
+-
+-A bounded retry for temporary file contention was added; the actual process holding the file was not identified.
+-
+-The earlier 75-second formal-check timeout is preserved as a failure. A later formal check passed, but the original cause was not established.
+-
+-The third preparation checked all 7,701 images at 14:43:39~14:45:15, recording 7,631 successes·70 failures·511 multiple-face cases.
+-
+-The 99.0910% detection/alignment success rate is not face-recognition accuracy.
+-
+-Because all fixed 6,000 pairs could not be prepared, it ended with protocol_unmet. Failed pairs were not deleted or replaced through arbitrary resizing.
+-
+-There were 0 TopoFR GPU-inference runs or face-accuracy calculations at this stage.
+-
+-The single faces_emore/lfw.bin file was obtained from the official InsightFace MS1MV2 ZIP through normal 206 range responses.
+-
+-Checks confirmed the decompressed size of 64,738,112 bytes, CRC32 2d7d0c73, DEFLATE termination, and trailing data.
+-
+-The initial local SHA-256 is 9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593; it was not matched against a separately published author SHA.
+-
+-Non-executing static inspection found 30,044 opcodes·12,000 image strings·3,000 true and 3,000 false values·GLOBAL/REDUCE0·0 trailing bytes.
+-
+-This does not mean general pickle deserialization, image decoding, or recognition evaluation had been completed.
+-
+-Identity with the bytes used in the authors' TopoFR evaluation remains unverified.
+-
+-IJB-C is awaiting external service quota.
+-
+-The earlier AdaFace CT run remains stopped and preserved at the user's request and is not mixed into results for the new model.
+-
+-Mobile and reduced-motion runtime checks are unverified.
+-
+-On desktop, the accessibility tree confirmed actual WebGL pause/play, stage selection, logs, the empty measured-results state, the images/second label, and a throughput observation of 159.
+-
+-The screenshot of the upper screen is distinct from visual evidence for the lower label.
+-
+-These materials record technical progress in code, settings, and aggregates. Individual checks or repairs are not counted as 30 studies or 30 training runs. A paper PDF is not applicable because there is no paper manuscript.
+-
+-At that time, actual face evaluation and subsequent CT research were incomplete. LFW evaluation has since completed; follow-up CT research remains incomplete.
+-
+-[Complete alignment aggregate](../1단계/2차/reports/lfw_yunet_coverage.json) · [Official-file acquisition and static aggregate](../1단계/2차/reports/lfw_official_acquisition.json)
++# Face-CT-Transfer-Project
++
++[한국어](../README.md)
++
++**A viewer that separates measured, reported and pending face-model results.**
++Stage-1 revision3 improves navigation, themes, controls and mobile layout while preserving the existing research.
++
++| Reading level | Focus |
++|---|---|
++| [LEVEL 1 - Beginner](docs/levels/level1.md) | Purpose and outcome |
++| [LEVEL 2 - Explorer](docs/levels/level2.md) | Data and flow |
++| [LEVEL 3 - Practitioner](docs/levels/level3.md) | Implementation and setup |
++| [LEVEL 4 - Advanced](docs/levels/level4.md) | Contracts and failure boundaries |
++| [LEVEL 5 - Expert](docs/levels/level5.md) | Evaluation and reproduction limits |
++
++| Revision | Detailed explanation |
++|---|---|
++| 1 단계 3차 | [Read](docs/round3.md) |
++
++<details>
++<summary>Earlier revision descriptions</summary>
++
++<a id="-face-ct-transfer-project"></a>
++
++<!-- readme-header32:start -->
++<a name="face-ct-transfer-project"></a>
++<p align="center"><img src="../assets/readme/icon.svg" alt="" width="72" height="72" /></p>
++<h1 align="center" id="project-title">Face CT Transfer Project</h1>
++<p align="center">Face-model evaluation and preparation for CT transfer</p>
++<p align="center">
++  <a href="../README.md"><img src="../assets/readme/language-ko-link.svg" alt="한국어" width="126" height="32" /></a>
++  <a href="README.md"><img src="../assets/readme/language-en-active.svg" alt="English · current language" width="126" height="32" /></a>
++</p>
++<p align="center">
++  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md"><img src="../assets/readme/level-1.svg" alt="LEVEL 1 - Beginner (Korean source)" width="92" height="32" /></a>
++  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md"><img src="../assets/readme/level-2.svg" alt="LEVEL 2 - Explorer (Korean source)" width="92" height="32" /></a>
++  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md"><img src="../assets/readme/level-3.svg" alt="LEVEL 3 - Practitioner (Korean source)" width="92" height="32" /></a>
++  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="../assets/readme/level-4.svg" alt="LEVEL 4 - Advanced (Korean source)" width="92" height="32" /></a>
++  <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../assets/readme/level-5.svg" alt="LEVEL 5 - Expert (Korean source)" width="92" height="32" /></a>
++</p>
++<p align="center"><small>LEVEL links open the Korean source at the same reading level.</small></p>
++<picture>
++  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark-mobile.svg" />
++  <source media="(max-width: 600px)" srcset="../assets/readme/flow-en-light-mobile.svg" />
++  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark.svg" />
++  <source media="(prefers-color-scheme: light)" srcset="../assets/readme/flow-en-light.svg" />
++  <img src="../assets/readme/flow-en-light.svg" alt="Face models and LFW: TopoFR-R200 · Glint360K → LFW pair evaluation: 6,000 pairs · 10-fold evaluation → Measurements and transfer: IJB-C not measured; CT in preparation" width="100%" />
++</picture>
++<!-- readme-header32:end -->
++
++
++Latest measurement: LFW accuracy over 6,000 pairs·10fold is **99.9%** (rounded to one decimal place; original value 99.85%). This is −0.02%p from the authors' reported 99.87%, and an independent recalculation agreed. IJB-C remains unmeasured, and input-identity limitations remain.
++
++<!-- reading-levels17:start -->
++| Reading level | What the guide covers |
++| --- | --- |
++| [LEVEL 1 - Beginner (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A81.md) | Unfamiliar terms and concrete examples from input to result |
++| [LEVEL 2 - Explorer (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A82.md) | The relationships between key concepts and processing steps |
++| [LEVEL 3 - Practitioner (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A83.md) | Experiment and usage procedures, and how to interpret results |
++| [LEVEL 4 - Advanced (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md) | Code structure, settings, design choices, and constraints |
++| [LEVEL 5 - Expert (Korean source)](../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md) | Papers, protocols, denominators, leakage, and unverified scope |
++<!-- reading-levels17:end -->
++
++[Actual evaluation details (Korean source)](../1단계/2차/reports/TopoFR_LFW_실제_평가_결과.md) · [Machine-readable aggregate](../1단계/2차/reports/lfw_official_result.json) · [Model selection and dated progress records (Korean source)](../1단계/2차/reports/모델_선정과_현재_진행.md)
++
++<a id="-실제-lfw-평가-결과--2026-11-03"></a>
++
++| Component | Description |
++| --- | --- |
++| Purpose | First verify the original performance of a public face model, then compare transfer to lung CT classification and the effects of image filters. |
++| Input | A public pretrained checkpoint and officially supplied aligned face-evaluation materials. |
++| Method | Measure performance through face-feature extraction and evaluation-pair comparisons, then recalculate independently from saved features. |
++| Result scope | Distinguish the measured face results below, pending external materials, and subsequent CT research. |
++
++## Actual LFW evaluation — 2026-11-03
++
++TopoFR-R200 Glint360K was evaluated on 6,000 pairs from the aligned LFW supplied with official MS1MV2, yielding a 10fold mean accuracy of **99.85%**.
++
++There were 5,991 correct and 9 incorrect decisions (9 false rejections of the same person·0 false acceptances of different people), with fold standard deviation 0.203443%p (ddof=0). Standard deviation is not a confidence interval. The difference from the authors' reported 99.87% is −0.02%p.
++
++The 12,000 image inputs include repetitions and do not mean 12,000 unique images or individuals.
++
++The actual GPU evaluation completed at 15:52:20~16:01:53 Korean time using FP32·batch4 and summed original/horizontally flipped features. Thresholds were selected on 5,400 pairs separate from each test fold, and each of the 6,000 pairs was evaluated once.
++
++Without retraining, deleting pairs, or changing preprocessing to fit the results, an independent verifier other than the implementer recalculated NumPy distances, thresholds, and 10fold figures from saved features and confirmed agreement.
++
++The complete SHA of the bin used by the authors at their evaluation time, and pixel identity between MXNet/OpenCV decoding, are unverified. Therefore, this does not claim exactly identical input reproduction, statistical equivalence, or absolute world-best performance.
++
++The main comparison metric, IJB-C TAR97.84%@FAR=1e-4, remains an author-reported value; IJB-C is awaiting external service quota. The LFW measurement does not establish IJB-C, medical/clinical, or all-stage completion.
++
++A subsequent update within the same Stage 1 Revision 2 incorporated a restricted primitive loader, an official-input cache, evaluation execution, and related tests and documents.
++
++No new revision or set of 30 studies was created.
++
++The original 26 files and the earlier YuNet70 failure aggregate are preserved; the working version uses 28 freeze10 backend files and the same 18 frontend files.
++
++Actual face/CT images, individual features, predictions, scores, weights, and operational logs are not public.
++
++Only technical progress reports and anonymous aggregates are published; there is no paper manuscript.
++
++<a id="️-직전-준비-공개-시점의-기록"></a>
++
++## Record from the previous preparation release
++
++The unmeasured, unexecuted, and deferred-development statements below describe preparation commit f221d44. They are distinct from the measurements and subsequent validation above.
++
++The plan first reproduces a public pretrained model's original face-evaluation performance, then compares lung CT diagnostic classification and image-filter effects. Code and technical records distinguish original reports, direct measurements, implementation checks, and external dependencies awaiting access.
++
++Fields: Computer vision · Face benchmarks · Transfer learning · Medical image classification · Live status dashboard
++
++[All stages and revisions (Korean source)](../docs/REVISION_INDEX.md) · [New model and current progress (Korean source)](../1단계/2차/reports/모델_선정과_현재_진행.md) · [Dashboard and execution (Korean source)](../1단계/2차/README.md) · [Full changes in this update (Korean source)](../docs/STAGE1_REVISION2_DIFF.md) · [Change history (Korean source)](../CHANGELOG.md)
++
++<a name="-현재-진행과-측정-범위"></a>
++## Model and measurement scope at preparation time
++
++At preparation time, actual LFW and IJB-C performance of TopoFR-R200 Glint360K in Stage 1 Revision 2 was **unmeasured**. LFW was subsequently measured as described above; IJB-C remains unmeasured.
++
++Author-reported IJB-C TAR is 97.84% at FAR =1e-4 and 96.71% at FAR =1e-5; reported LFW accuracy is 99.87%.
++
++Values for other model sizes, training materials, or FAR conditions are not treated as reproduced performance of this public checkpoint.
++
++The model was selected within the compared public candidates; this is not an absolute-best claim covering all commercial and unreleased models.
++
++The 1,214,223,369-byte TopoFR weights were downloaded and their initial complete SHA-256 was fixed. No official complete checksum was supplied, so fixing local bytes is distinguished from matching an official checksum.
++
++LFW materials and evaluation pairs were received and checked against the supplied hashes. The first strict CPU loading attempt on the original model at 12:08 failed because required constructor arguments were missing. After restoring the authors' feature dimension 512 and class count 360,232, the CPU loading check passed with exit 0 at 12:14:53. It loaded 1,808 tensors and 303,272,704 parameters with weights_only =True·strict =True, and 19 backend tests passed.
++
++Actual face inference and accuracy were unmeasured at that time.
++
++Pre-execution validation is distinct from later face-performance measurement. The IJB archive could not be obtained because Drive returned a quota-exceeded HTML page; this restriction is not bypassed.
++
++The live dashboard connects an actual read-only API with a WebGL 3D workflow.
++
++Checks covered formatting, process wording, 19 log regression tests, a production build, and actual browser controls for pause/play, stage selection, original-report/measured-result tabs, and log filtering/refresh.
++
++These do not establish face accuracy or completion of independent validation of the entire system.
++
++Actual runtime rendering at mobile sizes and with reduced motion remained unverified because of tool limitations.
++
++<a id="️-실제-단계와-차수"></a>
++
++## Actual stages and revisions
++
++| Revision | Material folder | Description and previous comparison |
++| --- | --- | --- |
++| Stage 1 Revision 1 | [Materials](../1단계/1차) | [Synthetic-diagnostic overview (Korean source)](../1단계/1차/reports/총괄_보고서.md)<br>[Initial comparison (Korean source)](../docs/INITIAL_DIFF.md) |
++| Stage 2 Revision 1 | [Materials](../2단계/1차) | [Earlier CT preparation and execution record (Korean source)](../2단계/1차/README.md)<br>[Full comparison at that time (Korean source)](../docs/STAGE2_PREPARATION_DIFF.md) |
++| Stage 1 Revision 2 | [Materials](../1단계/2차) | [New face model, measured LFW results, and live dashboard (Korean source)](../1단계/2차/README.md)<br>[Full comparison since the previous public baseline (Korean source)](../docs/STAGE1_REVISION2_DIFF.md) <br>[Dashboard update comparison (Korean source)](../1단계/2차/화면통합_비교/README.md) |
++
++The earlier AdaFace CT run was stopped at the user's request; originals, checkpoints, and partial results are preserved. “Running” labels in historical documents describe their own time and do not instruct a current resume.
++
++The 30 synthetic-diagnostic items in Stage 1 Revision 1 are neither face accuracy nor 30 training runs. The planned 30 configurations for Stage 2 are not counted as completed experiments with the new model. Stage 3 and the final version are incomplete.
++
++<a id="-재현과-후속-연구"></a>
++
++## Reproduction and follow-up research
++
++LFW uses the fixed 6,000 pairs·10-fold; IJB-C evaluation distinguishes template/media handling and TAR/FAR conditions.
++
++Differences between a new aligner and the authors' aligned inputs must be recorded.
++
++After directly verifying face performance, CT transfer will compare identical splits, preprocessing, training budgets, and filters in a new revision.
++
++Patient-group validation on materials with verified patient mappings is kept separate from exploratory materials whose mappings are unverified.
++
++[Execution and constraints for the new revision (Korean source)](../1단계/2차/README.md) · [Face-evaluation requirements (Korean source)](../1단계/2차/docs/요구사항.md) · [Status API (Korean source)](../1단계/2차/docs/상태_API.md) · [Preserved common protocol (Korean source)](../1단계/1차/docs/공통_실험_프로토콜.md)
++
++<a id="-공개-범위와-이용-조건"></a>
++
++## Public scope and usage conditions
++
++Only code, settings, tests, aggregate technical reports, and font licenses are public. Original face/CT images, individual predictions, embeddings, training weights, private operational records, personal instructions, and execution caches are excluded. Original-model code, weights, and training materials remain subject to their own terms; no arbitrary permission to redistribute data is added.
++
++[TopoFR author code](https://github.com/DanJun6737/TopoFR) · [Original paper](https://arxiv.org/html/2410.10587v1) · [LUNA25 images](https://zenodo.org/records/14223624) · [LUNA25 annotations](https://zenodo.org/records/14673658)
++
++These materials are technical progress records. There is no paper manuscript, corresponding manuscript PDF, or clinical-validation result, and no claim of guaranteed anonymity or actual best accuracy. AI assistance was used in writing and checking code and documents.
++
++<a name="-검증된-준비와-실제-관측--2026-11-03"></a>
++## Preparation-time checks and observations — 2026-11-03
++
++This section records preparation and failures before the actual LFW evaluation. See the latest-measurement section above for subsequent evaluation results.
++
++Independent pre-execution validation passed 72 Python tests, 19 Node tests, and the frontend build.
++
++That public code version uses the preserved 26-file backend validated at the time and 18 frontend files.
++
++It does not include the restricted primitive reader or new tests then under development.
++
++Code tests are not face-performance reproduction results.
++
++The CPU weights check loaded 1,808 tensors and 303,272,704 parameters with weights_only =True·strict =True.
++
++IJB-C TAR97.84%@FAR=1e-4·96.71%@FAR=1e-5 and LFW99.87% were author-reported, not direct measurements at that time.
++
++The model was selected among public candidates under comparable conditions; this does not claim absolute superiority over all commercial and unreleased models.
++
++The first actual preparation failed after original extraction when loading a Korean-named ONNX file.
++
++The loading path was changed to pass the bytes with the same official SHA through the official buffer API.
++
++The second preparation failed with WinError5 during atomic status-file replacement while alignment progress was 3975/7701.
++
++A bounded retry for temporary file contention was added; the actual process holding the file was not identified.
++
++The earlier 75-second formal-check timeout is preserved as a failure. A later formal check passed, but the original cause was not established.
++
++The third preparation checked all 7,701 images at 14:43:39~14:45:15, recording 7,631 successes·70 failures·511 multiple-face cases.
++
++The 99.0910% detection/alignment success rate is not face-recognition accuracy.
++
++Because all fixed 6,000 pairs could not be prepared, it ended with protocol_unmet. Failed pairs were not deleted or replaced through arbitrary resizing.
++
++There were 0 TopoFR GPU-inference runs or face-accuracy calculations at this stage.
++
++The single faces_emore/lfw.bin file was obtained from the official InsightFace MS1MV2 ZIP through normal 206 range responses.
++
++Checks confirmed the decompressed size of 64,738,112 bytes, CRC32 2d7d0c73, DEFLATE termination, and trailing data.
++
++The initial local SHA-256 is 9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593; it was not matched against a separately published author SHA.
++
++Non-executing static inspection found 30,044 opcodes·12,000 image strings·3,000 true and 3,000 false values·GLOBAL/REDUCE0·0 trailing bytes.
++
++This does not mean general pickle deserialization, image decoding, or recognition evaluation had been completed.
++
++Identity with the bytes used in the authors' TopoFR evaluation remains unverified.
++
++IJB-C is awaiting external service quota.
++
++The earlier AdaFace CT run remains stopped and preserved at the user's request and is not mixed into results for the new model.
++
++Mobile and reduced-motion runtime checks are unverified.
++
++On desktop, the accessibility tree confirmed actual WebGL pause/play, stage selection, logs, the empty measured-results state, the images/second label, and a throughput observation of 159.
++
++The screenshot of the upper screen is distinct from visual evidence for the lower label.
++
++These materials record technical progress in code, settings, and aggregates. Individual checks or repairs are not counted as 30 studies or 30 training runs. A paper PDF is not applicable because there is no paper manuscript.
++
++At that time, actual face evaluation and subsequent CT research were incomplete. LFW evaluation has since completed; follow-up CT research remains incomplete.
++
++[Complete alignment aggregate](../1단계/2차/reports/lfw_yunet_coverage.json) · [Official-file acquisition and static aggregate](../1단계/2차/reports/lfw_official_acquisition.json)
++
++</details>
+diff --git a/en/docs/levels/level1.md b/en/docs/levels/level1.md
+new file mode 100644
+index 0000000..026e9c6
+--- /dev/null
++++ b/en/docs/levels/level1.md
+@@ -0,0 +1,13 @@
++# LEVEL 1 - Beginner
++
++[Project home](../../README.md) · [한국어](../../../docs/읽기안내/레벨1.md)
++
++[LEVEL 2](level2.md) · [LEVEL 3](level3.md) · [LEVEL 4](level4.md) · [LEVEL 5](level5.md)
++
++**Read the new revisions at the selected level.**
++
++| Revision | Same-level explanation |
++|---|---|
++| 1 단계 3차 | [Read](../round3.md#reading-level-1) |
++
++Earlier revisions remain available in the [Korean historical guide](../../../docs/읽기안내/레벨1.md). New source validation is distinct from completed research performance.
+diff --git a/en/docs/levels/level2.md b/en/docs/levels/level2.md
+new file mode 100644
+index 0000000..56c4081
+--- /dev/null
++++ b/en/docs/levels/level2.md
+@@ -0,0 +1,13 @@
++# LEVEL 2 - Explorer
++
++[Project home](../../README.md) · [한국어](../../../docs/읽기안내/레벨2.md)
++
++[LEVEL 1](level1.md) · [LEVEL 3](level3.md) · [LEVEL 4](level4.md) · [LEVEL 5](level5.md)
++
++**Read the new revisions at the selected level.**
++
++| Revision | Same-level explanation |
++|---|---|
++| 1 단계 3차 | [Read](../round3.md#reading-level-2) |
++
++Earlier revisions remain available in the [Korean historical guide](../../../docs/읽기안내/레벨2.md). New source validation is distinct from completed research performance.
+diff --git a/en/docs/levels/level3.md b/en/docs/levels/level3.md
+new file mode 100644
+index 0000000..65423b3
+--- /dev/null
++++ b/en/docs/levels/level3.md
+@@ -0,0 +1,13 @@
++# LEVEL 3 - Practitioner
++
++[Project home](../../README.md) · [한국어](../../../docs/읽기안내/레벨3.md)
++
++[LEVEL 1](level1.md) · [LEVEL 2](level2.md) · [LEVEL 4](level4.md) · [LEVEL 5](level5.md)
++
++**Read the new revisions at the selected level.**
++
++| Revision | Same-level explanation |
++|---|---|
++| 1 단계 3차 | [Read](../round3.md#reading-level-3) |
++
++Earlier revisions remain available in the [Korean historical guide](../../../docs/읽기안내/레벨3.md). New source validation is distinct from completed research performance.
+diff --git a/en/docs/levels/level4.md b/en/docs/levels/level4.md
+new file mode 100644
+index 0000000..ba0a9b7
+--- /dev/null
++++ b/en/docs/levels/level4.md
+@@ -0,0 +1,13 @@
++# LEVEL 4 - Advanced
++
++[Project home](../../README.md) · [한국어](../../../docs/읽기안내/레벨4.md)
++
++[LEVEL 1](level1.md) · [LEVEL 2](level2.md) · [LEVEL 3](level3.md) · [LEVEL 5](level5.md)
++
++**Read the new revisions at the selected level.**
++
++| Revision | Same-level explanation |
++|---|---|
++| 1 단계 3차 | [Read](../round3.md#reading-level-4) |
++
++Earlier revisions remain available in the [Korean historical guide](../../../docs/읽기안내/레벨4.md). New source validation is distinct from completed research performance.
+diff --git a/en/docs/levels/level5.md b/en/docs/levels/level5.md
+new file mode 100644
+index 0000000..1148771
+--- /dev/null
++++ b/en/docs/levels/level5.md
+@@ -0,0 +1,13 @@
++# LEVEL 5 - Expert
++
++[Project home](../../README.md) · [한국어](../../../docs/읽기안내/레벨5.md)
++
++[LEVEL 1](level1.md) · [LEVEL 2](level2.md) · [LEVEL 3](level3.md) · [LEVEL 4](level4.md)
++
++**Read the new revisions at the selected level.**
++
++| Revision | Same-level explanation |
++|---|---|
++| 1 단계 3차 | [Read](../round3.md#reading-level-5) |
++
++Earlier revisions remain available in the [Korean historical guide](../../../docs/읽기안내/레벨5.md). New source validation is distinct from completed research performance.
+diff --git a/en/docs/round3.md b/en/docs/round3.md
+new file mode 100644
+index 0000000..f713723
+--- /dev/null
++++ b/en/docs/round3.md
+@@ -0,0 +1,65 @@
++# Round 3 · Face-model research viewer
++
++[한국어](../../1단계/3차/docs/차수설명.md)
++
++<a id="reading-level-1"></a>
++
++## LEVEL 1 - Beginner
++
++**UI improvements and research outcomes are distinct.**
++
++| Item | Implementation and behavior | Evidence and limit |
++|---|---|---|
++| Purpose | Improve the viewer for face-model research status | No new training, face originals or GPU evaluation |
++| Navigation | Overview, models/benchmarks, downloads, techniques/settings and logs | Navigation and next-step selection do not start an experiment |
++| Display | White/mint palette, Nanum Gothic Bold700, persistent light/dark mode | Retain unmeasured va
