@@ -1,3 +1,6 @@
+> **Publication on hold — not a personally performed experiment.**
+> This repository contains planning and generated development records. Its saved outputs are not presented as research performed or validated by Kwak Yunsuk. Scheduled publication has been cancelled and the project removed from the portfolio.
+
 <a id="-face-recognition-benchmark-project"></a>
 
 <!-- readme-header32:start -->
@@ -17,13 +20,6 @@
   <a href="../docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="../assets/readme/level-5.svg" alt="LEVEL 5 - Expert (Korean source)" width="92" height="32" /></a>
 </p>
 <p align="center"><small>LEVEL links open the Korean source at the same reading level.</small></p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark-mobile.svg" />
-  <source media="(max-width: 600px)" srcset="../assets/readme/flow-en-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/readme/flow-en-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="../assets/readme/flow-en-light.svg" />
-  <img src="../assets/readme/flow-en-light.svg" alt="Face models and LFW: TopoFR-R200 · Glint360K → LFW pair evaluation: 6,000 pairs · 10-fold evaluation → Measurements and transfer: IJB-C not measured; CT in preparation" width="100%" />
-</picture>
 <!-- readme-header32:end -->
 
 

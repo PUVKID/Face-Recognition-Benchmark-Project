@@ -1,3 +1,6 @@
+> **공개 반영 보류 · 본인이 수행한 실험으로 소개하지 않습니다.**
+> 이 저장소에는 기획·개발 과정의 기록이 포함되어 있습니다. 저장된 출력은 곽윤석이 직접 수행·확인한 연구 성과로 소개하지 않습니다. 게시 예약을 취소하고 프로필의 프로젝트 목록에서 제외했습니다.
+
 <a id="-face-recognition-benchmark-project"></a>
 
 <!-- readme-header32:start -->
@@ -16,13 +19,6 @@
   <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A84.md"><img src="assets/readme/level-4.svg" alt="LEVEL 4 - Advanced" width="92" height="32" /></a>
   <a href="docs/%EC%9D%BD%EA%B8%B0%EC%95%88%EB%82%B4/%EB%A0%88%EB%B2%A85.md"><img src="assets/readme/level-5.svg" alt="LEVEL 5 - Expert" width="92" height="32" /></a>
 </p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/readme/flow-ko-dark-mobile.svg" />
-  <source media="(max-width: 600px)" srcset="assets/readme/flow-ko-light-mobile.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/flow-ko-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/readme/flow-ko-light.svg" />
-  <img src="assets/readme/flow-ko-light.svg" alt="얼굴 모델·LFW: TopoFR-R200 · Glint360K → LFW 쌍 비교: 6,000쌍 · 10-fold 평가 → 실측·전이 준비: IJB-C 미측정 · CT 준비" width="100%" />
-</picture>
 <!-- readme-header32:end -->
 
 
