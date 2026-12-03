@@ -1,9 +1,9 @@
-<a id="-face-ct-transfer-project"></a>
+<a id="-face-recognition-benchmark-project"></a>
 
 <!-- readme-header32:start -->
-<a name="face-ct-transfer-project"></a>
+<a name="face-recognition-benchmark-project"></a>
 <p align="center"><img src="../assets/readme/icon.svg" alt="" width="72" height="72" /></p>
-<h1 align="center" id="project-title">Face CT Transfer Project</h1>
+<h1 align="center" id="project-title">Face Recognition Benchmark Project</h1>
 <p align="center">Face-model evaluation and preparation for CT transfer</p>
 <p align="center">
   <a href="../README.md"><img src="../assets/readme/language-ko-link.svg" alt="한국어" width="126" height="32" /></a>
