@@ -1,3 +1,25 @@
+# Face-CT-Transfer-Project
+
+[한국어](../README.md)
+
+**A viewer that separates measured, reported and pending face-model results.**
+Stage-1 revision3 improves navigation, themes, controls and mobile layout while preserving the existing research.
+
+| Reading level | Focus |
+|---|---|
+| [LEVEL 1 - Beginner](docs/levels/level1.md) | Purpose and outcome |
+| [LEVEL 2 - Explorer](docs/levels/level2.md) | Data and flow |
+| [LEVEL 3 - Practitioner](docs/levels/level3.md) | Implementation and setup |
+| [LEVEL 4 - Advanced](docs/levels/level4.md) | Contracts and failure boundaries |
+| [LEVEL 5 - Expert](docs/levels/level5.md) | Evaluation and reproduction limits |
+
+| Revision | Detailed explanation |
+|---|---|
+| 1 단계 3차 | [Read](docs/round3.md) |
+
+<details>
+<summary>Earlier revision descriptions</summary>
+
 <a id="-face-ct-transfer-project"></a>
 
 <!-- readme-header32:start -->
@@ -217,3 +239,5 @@ These materials record technical progress in code, settings, and aggregates. Ind
 At that time, actual face evaluation and subsequent CT research were incomplete. LFW evaluation has since completed; follow-up CT research remains incomplete.
 
 [Complete alignment aggregate](../1단계/2차/reports/lfw_yunet_coverage.json) · [Official-file acquisition and static aggregate](../1단계/2차/reports/lfw_official_acquisition.json)
+
+</details>

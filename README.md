@@ -1,3 +1,32 @@
+# Face-CT-Transfer-Project
+
+[English](en/README.md)
+
+**얼굴 모델의 측정·보고·대기 상태를 구분하는 조회 화면입니다.**
+1단계 3차는 기존 연구를 보존하며 탐색·테마·컨트롤·모바일 표시를 개선합니다.
+
+| 읽기 수준 | 설명 |
+|---|---|
+| [LEVEL 1 - Beginner](docs/읽기안내/레벨1.md) | 목적과 결과 |
+| [LEVEL 2 - Explorer](docs/읽기안내/레벨2.md) | 입력과 순서 |
+| [LEVEL 3 - Practitioner](docs/읽기안내/레벨3.md) | 구현과 사용 조건 |
+| [LEVEL 4 - Advanced](docs/읽기안내/레벨4.md) | 계약과 오류 처리 |
+| [LEVEL 5 - Expert](docs/읽기안내/레벨5.md) | 평가와 재현 한계 |
+
+## 전체 차수
+
+| 차수 | 자료 | 상세 | 직전 비교 |
+|---|---|---|---|
+| 1 단계 1차 | [자료](1단계/1차/) | [설명](1단계/1차/reports/총괄_보고서.md) | [비교](docs/INITIAL_DIFF.md) |
+| 2 단계 1차 | [자료](2단계/1차/) | [설명](2단계/1차/README.md) | [비교](docs/STAGE2_PREPARATION_DIFF.md) |
+| 1 단계 2차 | [자료](1단계/2차/) | [설명](1단계/2차/README.md) | [비교](docs/STAGE1_REVISION2_DIFF.md) |
+| 1 단계 3차 | [자료](1단계/3차/) | [설명](1단계/3차/docs/차수설명.md) | [비교](1단계/3차/docs/차수비교.md) |
+
+[전체 차수 목차](docs/REVISION_INDEX.md)
+
+<details>
+<summary>이전 차수의 당시 설명</summary>
+
 <a id="-face-ct-transfer-project"></a>
 
 <!-- readme-header32:start -->
@@ -216,3 +245,5 @@ IJB-C는 외부 서비스 할당량 대기입니다.
 당시 실제 얼굴 성능 평가와 후속 CT 연구는 미완료였습니다. 이후 LFW 평가는 완료했으며 후속 CT 연구는 미완료입니다.
 
 [정렬 전체 집계](1단계/2차/reports/lfw_yunet_coverage.json) · [공식 파일 획득·정적 집계](1단계/2차/reports/lfw_official_acquisition.json)
+
+</details>
